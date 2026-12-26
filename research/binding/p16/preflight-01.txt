@@ -1,0 +1,44 @@
+robot-1 VK Read the record. Answer with just the requested attribute word.
+
+Each robot has a unique letter. Sally picked robot V.
+
+Robot K is available.
+Robot P is available.
+Robot V is available.
+Robot V is yellow.
+Robot K is red.
+Robot P is blue.
+ {'letter': 'What is the letter of the robot Sally picked?', 'color': 'What is the color of the robot Sally picked?', 'second': 'What is the color of robot K?', 'named': 'What is the color of robot V?'}
+gate-0 WD Read the record. Answer with just the requested attribute word.
+
+Each gate has a unique letter. Tina chose gate W.
+
+Gate R is available.
+Gate W is available.
+Gate D is available.
+Gate R is purple.
+Gate W is white.
+Gate D is pink.
+ {'letter': 'What is the letter of the gate Tina chose?', 'color': 'What is the color of the gate Tina chose?', 'second': 'What is the color of gate D?', 'named': 'What is the color of gate W?'}
+watch-2 HB Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Steve picked watch H.
+
+Watch H is available.
+Watch B is available.
+Watch M is available.
+Watch B is black.
+Watch M is green.
+Watch H is orange.
+ {'letter': 'What is the letter of the watch Steve picked?', 'color': 'What is the color of the watch Steve picked?', 'second': 'What is the color of watch B?', 'named': 'What is the color of watch H?'}
+gift-1 FQ Read the record. Answer with just the requested attribute word.
+
+Each gift has a unique letter. Julia chose gift F.
+
+Gift Q is available.
+Gift L is available.
+Gift F is available.
+Gift F is brown.
+Gift Q is gray.
+Gift L is gold.
+ {'letter': 'What is the letter of the gift Julia chose?', 'color': 'What is the color of the gift Julia chose?', 'second': 'What is the color of gift Q?', 'named': 'What is the color of gift F?'}

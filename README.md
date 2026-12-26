@@ -2,7 +2,7 @@
 
 **Can two words remember a color?** In one Qwen3-4B example, swapping the cached states for “did too” left both answers alone. Swapping the states for the color itself changed **both** answers, even with the next 20 positions left untouched.
 
-**[Follow-up experiments](research/README.md)** · Can a temporary choice change the answer to a question about colors the model hasn't seen yet? In [P11](research/morning/p11/RESULTS.md), Qwen gave the temporary choice’s color in 33 of 48 comparisons when it could use an altered list only while reading the colors, and 0 of 48 when it could use the list only while answering. [Download the offline replay](research/morning/p11/attempt-01.html) to explore all four stories.
+**[Explore the 31 experiments](research/README.md)** · In [P28](research/repair/README.md#p28--timing-one-generation-after-the-edit), Qwen could name a corrected choice and both colors correctly, yet gave the old choice’s color in 38 of 48 layouts when we reused an outdated list. The colors arrived **after** the edit. Recomputing two rows fixed all 38 errors in these four synthetic stories. [Inspect the cases](research/repair/p28/attempt-01.pairs.csv) or [replay the earlier timing experiment](research/retrieval/p11/attempt-01.html).
 
 [![A heatmap of 36 Qwen layers. A single highlighted position changes Paul’s and Sam’s answers from green to yellow.](preview.png)](index.html)
 
@@ -67,6 +67,7 @@ Python 3.11+ with the standard library suffices. Run from this directory.
 ```sh
 python3 -m unittest -v
 python3 report.py
+python3 research/verify.py
 ```
 
 The report checks the recorded file hashes, complete condition grid, identity controls, complementary swaps and first-token arithmetic before rebuilding the standalone page from [viewer.html](viewer.html). To view the social card, append `?card` to the local page URL in a 1200 × 675 viewport.
@@ -94,6 +95,6 @@ Choose new filenames for another attempt. The runners refuse to overwrite logs. 
 
 ## Scope and prior work
 
-This is an illustrated cache intervention. Both full prefills supply the states. There is no evidence here of an inference speedup, a general editing algorithm, or a model resolving ellipsis in a particular way. The short record, one model, two phrasings and lack of independent human review limit any linguistic conclusion.
+The original demo uses two full prefills to supply the states. It tests how changing cache entries affects answers. The [later repair experiment](research/repair/README.md#p28--timing-one-generation-after-the-edit) measures latency separately on one local implementation. The short record, one model, two phrasings and lack of independent human review limit any linguistic conclusion.
 
 [CarryKV](https://arxiv.org/html/2612.12618) tests whether changing cached states transfers bindings. [Han et al.](https://arxiv.org/html/2612.21907) compare how related questions depend on intermediate representations. [PatchKV](https://arxiv.org/html/2609.26219) examines how state differences relate to generation. [Edit-Path](https://arxiv.org/html/2612.38268) gives examples where editing the source alone fails. This project makes the distinction between a changed cache and a changed answer inspectable on a laptop.

@@ -1,0 +1,241 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+fan-prose-0-0 Read the record. Answer with just the requested attribute word.
+
+Each fan has a letter. The shop will change all the letters at once.
+David chose fan V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+Here are the changes.
+Fan M is now fan Z.
+Fan L is now fan V.
+Fan Z is now fan M.
+Fan V is now fan L.
+Here are the colors using the new letters.
+Fan V is pink.
+Fan Z is blue.
+Fan L is black.
+Fan M is green.
+ ['What was the original letter of the fan David chose?', 'What is the new letter of the fan David chose?', 'What is the color of the fan David chose?', 'What is the color of fan L using the new letters?']
+fan-prose-0-1 Read the record. Answer with just the requested attribute word.
+
+Each fan has a letter. The shop will change all the letters at once.
+David chose fan V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+Here are the changes.
+Fan M is now fan Z.
+Fan L is now fan V.
+Fan Z is now fan L.
+Fan V is now fan M.
+Here are the colors using the new letters.
+Fan V is pink.
+Fan Z is blue.
+Fan L is black.
+Fan M is green.
+ ['What was the original letter of the fan David chose?', 'What is the new letter of the fan David chose?', 'What is the color of the fan David chose?', 'What is the color of fan M using the new letters?']
+fan-tag-0-0 Read the record. Answer with just the requested attribute word.
+
+Each fan gets a new letter. Follow the old letter to the new letter to find its color.
+David chose the fan with old letter V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+The letters change simultaneously.
+Old letter M becomes new letter Z.
+Old letter L becomes new letter V.
+Old letter Z becomes new letter M.
+Old letter V becomes new letter L.
+Colors by new letter
+New letter V is pink.
+New letter Z is blue.
+New letter L is black.
+New letter M is green.
+ ['What was the original letter of the fan David chose?', 'What is the new letter of the fan David chose?', 'What is the color of the fan David chose?', 'What is the color of the fan with new letter L?']
+fan-tag-0-1 Read the record. Answer with just the requested attribute word.
+
+Each fan gets a new letter. Follow the old letter to the new letter to find its color.
+David chose the fan with old letter V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+The letters change simultaneously.
+Old letter M becomes new letter Z.
+Old letter L becomes new letter V.
+Old letter Z becomes new letter L.
+Old letter V becomes new letter M.
+Colors by new letter
+New letter V is pink.
+New letter Z is blue.
+New letter L is black.
+New letter M is green.
+ ['What was the original letter of the fan David chose?', 'What is the new letter of the fan David chose?', 'What is the color of the fan David chose?', 'What is the color of the fan with new letter M?']
+fan-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each fan keeps its color.
+David picked the fan with old ID V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+Old ID -> New ID
+M -> Z
+L -> V
+Z -> M
+V -> L
+New ID -> Color
+V -> pink
+Z -> blue
+L -> black
+M -> green
+ ['Which old ID did David pick?', "Which new ID does David's fan have?", "What color is David's fan?", 'What color has new ID L?']
+fan-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each fan keeps its color.
+David picked the fan with old ID V.
+
+Fan Z is available.
+Fan L is available.
+Fan M is available.
+Fan V is available.
+Old ID -> New ID
+M -> Z
+L -> V
+Z -> L
+V -> M
+New ID -> Color
+V -> pink
+Z -> blue
+L -> black
+M -> green
+ ['Which old ID did David pick?', "Which new ID does David's fan have?", "What color is David's fan?", 'What color has new ID M?']
+rock-prose-0-0 Read the record. Answer with just the requested attribute word.
+
+Each rock has a letter. The shop will change all the letters at once.
+Julia chose rock C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+Here are the changes.
+Rock R is now rock C.
+Rock G is now rock X.
+Rock C is now rock R.
+Rock X is now rock G.
+Here are the colors using the new letters.
+Rock G is white.
+Rock R is red.
+Rock X is yellow.
+Rock C is brown.
+ ['What was the original letter of the rock Julia chose?', 'What is the new letter of the rock Julia chose?', 'What is the color of the rock Julia chose?', 'What is the color of rock R using the new letters?']
+rock-prose-0-1 Read the record. Answer with just the requested attribute word.
+
+Each rock has a letter. The shop will change all the letters at once.
+Julia chose rock C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+Here are the changes.
+Rock R is now rock C.
+Rock G is now rock R.
+Rock C is now rock X.
+Rock X is now rock G.
+Here are the colors using the new letters.
+Rock G is white.
+Rock R is red.
+Rock X is yellow.
+Rock C is brown.
+ ['What was the original letter of the rock Julia chose?', 'What is the new letter of the rock Julia chose?', 'What is the color of the rock Julia chose?', 'What is the color of rock X using the new letters?']
+rock-tag-0-0 Read the record. Answer with just the requested attribute word.
+
+Each rock gets a new letter. Follow the old letter to the new letter to find its color.
+Julia chose the rock with old letter C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+The letters change simultaneously.
+Old letter R becomes new letter C.
+Old letter G becomes new letter X.
+Old letter C becomes new letter R.
+Old letter X becomes new letter G.
+Colors by new letter
+New letter G is white.
+New letter R is red.
+New letter X is yellow.
+New letter C is brown.
+ ['What was the original letter of the rock Julia chose?', 'What is the new letter of the rock Julia chose?', 'What is the color of the rock Julia chose?', 'What is the color of the rock with new letter R?']
+rock-tag-0-1 Read the record. Answer with just the requested attribute word.
+
+Each rock gets a new letter. Follow the old letter to the new letter to find its color.
+Julia chose the rock with old letter C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+The letters change simultaneously.
+Old letter R becomes new letter C.
+Old letter G becomes new letter R.
+Old letter C becomes new letter X.
+Old letter X becomes new letter G.
+Colors by new letter
+New letter G is white.
+New letter R is red.
+New letter X is yellow.
+New letter C is brown.
+ ['What was the original letter of the rock Julia chose?', 'What is the new letter of the rock Julia chose?', 'What is the color of the rock Julia chose?', 'What is the color of the rock with new letter X?']
+rock-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each rock keeps its color.
+Julia picked the rock with old ID C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+Old ID -> New ID
+R -> C
+G -> X
+C -> R
+X -> G
+New ID -> Color
+G -> white
+R -> red
+X -> yellow
+C -> brown
+ ['Which old ID did Julia pick?', "Which new ID does Julia's rock have?", "What color is Julia's rock?", 'What color has new ID R?']
+rock-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each rock keeps its color.
+Julia picked the rock with old ID C.
+
+Rock R is available.
+Rock X is available.
+Rock C is available.
+Rock G is available.
+Old ID -> New ID
+R -> C
+G -> R
+C -> X
+X -> G
+New ID -> Color
+G -> white
+R -> red
+X -> yellow
+C -> brown
+ ['Which old ID did Julia pick?', "Which new ID does Julia's rock have?", "What color is Julia's rock?", 'What color has new ID X?']

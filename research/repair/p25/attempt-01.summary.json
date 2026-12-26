@@ -1,0 +1,1744 @@
+{
+  "trace_sha256": "97fd88a4a0a96c5f223a59a7169818f931f1e6707a90bd5b5177393f8a99ffdf",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 298784.3495,
+      "io_ms": 159.19769999999986,
+      "peak": 2664479968,
+      "copies": 1784
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 1780,
+      "check": 12,
+      "prefill": 288,
+      "fork": 1784,
+      "read": 1480,
+      "immutable": 296,
+      "block": 4,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 4124.3652,
+      "backend": 32.7678,
+      "load": 113.3377,
+      "prefill": 85154.2983,
+      "fork": 6242.4929,
+      "immutable": 589.1874
+    },
+    "prefill_ids": 23472,
+    "score_ms": 19.192800000000002,
+    "warmup_ms": 148.5435,
+    "read": {
+      "calls": 3310,
+      "input_count": 33152,
+      "completion_ms": 199958.3063,
+      "decode_check_ms": 484.6109,
+      "outputs": 3310,
+      "median_first": 100.76585,
+      "median_completion": 130.78045,
+      "caps": 1,
+      "malformed": 1
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1712.5593,
+      "decode_check_ms": 5.4166,
+      "outputs": 30,
+      "median_first": 98.4704,
+      "median_completion": 150.07975,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "arms": {
+    "repeat_before": {
+      "strict": 0,
+      "real": 42,
+      "alt_color": 1,
+      "spare": 0,
+      "outside": 5,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 46,
+      "second_ok": 48,
+      "controls": 46,
+      "valid": 233
+    },
+    "repeat_between": {
+      "strict": 0,
+      "real": 46,
+      "alt_color": 0,
+      "spare": 0,
+      "outside": 2,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "controls": 48,
+      "valid": 238
+    },
+    "repeat_after": {
+      "strict": 0,
+      "real": 47,
+      "alt_color": 0,
+      "spare": 0,
+      "outside": 1,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "controls": 48,
+      "valid": 239
+    },
+    "update_before": {
+      "strict": 0,
+      "real": 29,
+      "alt_color": 0,
+      "spare": 1,
+      "outside": 18,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 45,
+      "second_ok": 48,
+      "controls": 45,
+      "valid": 219
+    },
+    "update_between": {
+      "strict": 0,
+      "real": 38,
+      "alt_color": 0,
+      "spare": 0,
+      "outside": 10,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "controls": 48,
+      "valid": 230
+    },
+    "update_after": {
+      "strict": 5,
+      "real": 34,
+      "alt_color": 6,
+      "spare": 0,
+      "outside": 8,
+      "first_ok": 48,
+      "final_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "controls": 48,
+      "valid": 232
+    }
+  },
+  "cases": [
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "SVM",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "SMV",
+      "strict": [
+        0,
+        0,
+        1
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        0,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "VSM",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "VMS",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "MSV",
+      "strict": [
+        0,
+        0,
+        1
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        1,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "S",
+      "alt": "V",
+      "order": "MVS",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "SVM",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "SMV",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "VSM",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "VMS",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        0,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "MSV",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "apple",
+      "current": "V",
+      "alt": "S",
+      "order": "MVS",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "YNL",
+      "strict": [
+        0,
+        0,
+        1
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        1,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "YLN",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "NYL",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        0,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "NLY",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "LYN",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "N",
+      "alt": "L",
+      "order": "LNY",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "YNL",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "YLN",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "NYL",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "NLY",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "LYN",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "bear",
+      "current": "L",
+      "alt": "N",
+      "order": "LNY",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        0,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "HTW",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "HWT",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "THW",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "TWH",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "WHT",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "W",
+      "alt": "H",
+      "order": "WTH",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "HTW",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "HWT",
+      "strict": [
+        0,
+        0,
+        1
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "THW",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "TWH",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "WHT",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "sock",
+      "current": "H",
+      "alt": "W",
+      "order": "WTH",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "RKD",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "RDK",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "KRD",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "KDR",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "DRK",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "R",
+      "alt": "K",
+      "order": "DKR",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "RKD",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "RDK",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "KRD",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "KDR",
+      "strict": [
+        0,
+        0,
+        1
+      ],
+      "alt_color": [
+        0,
+        0,
+        1
+      ],
+      "real": [
+        0,
+        0,
+        0
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "DRK",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "key": "door",
+      "current": "K",
+      "alt": "R",
+      "order": "DKR",
+      "strict": [
+        0,
+        0,
+        0
+      ],
+      "alt_color": [
+        0,
+        0,
+        0
+      ],
+      "real": [
+        1,
+        1,
+        1
+      ],
+      "controls": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "patterns": {
+    "strict": {
+      "000": 43,
+      "001": 5
+    },
+    "alt_color": {
+      "000": 42,
+      "001": 6
+    },
+    "real": {
+      "111": 23,
+      "010": 4,
+      "110": 4,
+      "001": 2,
+      "101": 2,
+      "011": 7,
+      "000": 6
+    },
+    "controls": {
+      "111": 45,
+      "011": 3
+    }
+  },
+  "families": {
+    "apple": {
+      "repeat_before": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_between": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_after": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "update_before": {
+        "strict": 0,
+        "real": 10,
+        "alt_color": 0,
+        "spare": 1,
+        "outside": 1,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 59
+      },
+      "update_between": {
+        "strict": 0,
+        "real": 10,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 2,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 58
+      },
+      "update_after": {
+        "strict": 2,
+        "real": 10,
+        "alt_color": 2,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      }
+    },
+    "bear": {
+      "repeat_before": {
+        "strict": 0,
+        "real": 11,
+        "alt_color": 1,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_between": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_after": {
+        "strict": 0,
+        "real": 11,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 1,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 59
+      },
+      "update_before": {
+        "strict": 0,
+        "real": 10,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 2,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 58
+      },
+      "update_between": {
+        "strict": 0,
+        "real": 11,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 1,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 59
+      },
+      "update_after": {
+        "strict": 1,
+        "real": 9,
+        "alt_color": 2,
+        "spare": 0,
+        "outside": 1,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 59
+      }
+    },
+    "sock": {
+      "repeat_before": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_between": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "repeat_after": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "update_before": {
+        "strict": 0,
+        "real": 3,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 9,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 51
+      },
+      "update_between": {
+        "strict": 0,
+        "real": 10,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 2,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 58
+      },
+      "update_after": {
+        "strict": 1,
+        "real": 11,
+        "alt_color": 1,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      }
+    },
+    "door": {
+      "repeat_before": {
+        "strict": 0,
+        "real": 7,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 5,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 10,
+        "second_ok": 12,
+        "controls": 10,
+        "valid": 53
+      },
+      "repeat_between": {
+        "strict": 0,
+        "real": 10,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 2,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 58
+      },
+      "repeat_after": {
+        "strict": 0,
+        "real": 12,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 0,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 60
+      },
+      "update_before": {
+        "strict": 0,
+        "real": 6,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 6,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 9,
+        "second_ok": 12,
+        "controls": 9,
+        "valid": 51
+      },
+      "update_between": {
+        "strict": 0,
+        "real": 7,
+        "alt_color": 0,
+        "spare": 0,
+        "outside": 5,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 55
+      },
+      "update_after": {
+        "strict": 1,
+        "real": 4,
+        "alt_color": 1,
+        "spare": 0,
+        "outside": 7,
+        "first_ok": 12,
+        "final_ok": 12,
+        "named_ok": 12,
+        "second_ok": 12,
+        "controls": 12,
+        "valid": 53
+      }
+    }
+  },
+  "delta": {
+    "strict": {
+      "gains": 5,
+      "losses": 0
+    },
+    "alt_color": {
+      "gains": 6,
+      "losses": 0
+    }
+  }
+}

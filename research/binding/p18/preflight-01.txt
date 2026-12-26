@@ -1,0 +1,88 @@
+boot-0 WH Read the record. Answer with just the requested attribute word.
+
+Each boot has a unique letter. Frank chose boot W.
+
+Boot H is available.
+Boot T is available.
+Boot W is available.
+Boot W is brown.
+Boot H is purple.
+Boot T is green.
+ {'letter': 'What is the letter of the boot Frank chose?', 'color': 'What is the color of the boot Frank chose?', 'second': 'What is the color of boot H?', 'named': 'What is the color of boot W?'}
+boot-1 WH Read the record. Answer with just the requested attribute word.
+
+Each boot has a unique letter. Frank chose boot W.
+
+Boot H is available.
+Boot T is available.
+Boot W is available.
+Boot W is blue.
+Boot H is red.
+Boot T is pink.
+ {'letter': 'What is the letter of the boot Frank chose?', 'color': 'What is the color of the boot Frank chose?', 'second': 'What is the color of boot H?', 'named': 'What is the color of boot W?'}
+train-0 LY Read the record. Answer with just the requested attribute word.
+
+Each train has a unique letter. Jane picked train L.
+
+Train G is available.
+Train L is available.
+Train Y is available.
+Train G is gray.
+Train L is black.
+Train Y is gold.
+ {'letter': 'What is the letter of the train Jane picked?', 'color': 'What is the color of the train Jane picked?', 'second': 'What is the color of train Y?', 'named': 'What is the color of train L?'}
+train-1 LY Read the record. Answer with just the requested attribute word.
+
+Each train has a unique letter. Jane picked train L.
+
+Train G is available.
+Train L is available.
+Train Y is available.
+Train G is yellow.
+Train L is white.
+Train Y is orange.
+ {'letter': 'What is the letter of the train Jane picked?', 'color': 'What is the color of the train Jane picked?', 'second': 'What is the color of train Y?', 'named': 'What is the color of train L?'}
+desk-0 FS Read the record. Answer with just the requested attribute word.
+
+Each desk has a unique letter. Nick chose desk F.
+
+Desk F is available.
+Desk S is available.
+Desk M is available.
+Desk S is orange.
+Desk M is red.
+Desk F is blue.
+ {'letter': 'What is the letter of the desk Nick chose?', 'color': 'What is the color of the desk Nick chose?', 'second': 'What is the color of desk S?', 'named': 'What is the color of desk F?'}
+desk-1 FS Read the record. Answer with just the requested attribute word.
+
+Each desk has a unique letter. Nick chose desk F.
+
+Desk F is available.
+Desk S is available.
+Desk M is available.
+Desk S is white.
+Desk M is pink.
+Desk F is black.
+ {'letter': 'What is the letter of the desk Nick chose?', 'color': 'What is the color of the desk Nick chose?', 'second': 'What is the color of desk S?', 'named': 'What is the color of desk F?'}
+cart-0 ZV Read the record. Answer with just the requested attribute word.
+
+Each cart has a unique letter. Amy picked cart Z.
+
+Cart V is available.
+Cart C is available.
+Cart Z is available.
+Cart Z is purple.
+Cart V is green.
+Cart C is yellow.
+ {'letter': 'What is the letter of the cart Amy picked?', 'color': 'What is the color of the cart Amy picked?', 'second': 'What is the color of cart V?', 'named': 'What is the color of cart Z?'}
+cart-1 ZV Read the record. Answer with just the requested attribute word.
+
+Each cart has a unique letter. Amy picked cart Z.
+
+Cart V is available.
+Cart C is available.
+Cart Z is available.
+Cart Z is gray.
+Cart V is gold.
+Cart C is brown.
+ {'letter': 'What is the letter of the cart Amy picked?', 'color': 'What is the color of the cart Amy picked?', 'second': 'What is the color of cart V?', 'named': 'What is the color of cart Z?'}

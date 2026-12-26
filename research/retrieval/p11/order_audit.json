@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "all": {
+      "different_index": 48,
+      "donor": 33,
+      "n": 48,
+      "same_index_answer": 8,
+      "strict": 32
+    },
+    "availability_1": {
+      "different_index": 16,
+      "donor": 12,
+      "n": 16,
+      "same_index_answer": 2,
+      "strict": 12
+    },
+    "availability_2": {
+      "different_index": 16,
+      "donor": 8,
+      "n": 16,
+      "same_index_answer": 6,
+      "strict": 8
+    },
+    "availability_3": {
+      "different_index": 16,
+      "donor": 13,
+      "n": 16,
+      "same_index_answer": 0,
+      "strict": 12
+    },
+    "color_1": {
+      "different_index": 16,
+      "donor": 11,
+      "n": 16,
+      "same_index_answer": 2,
+      "strict": 11
+    },
+    "color_2": {
+      "different_index": 16,
+      "donor": 16,
+      "n": 16,
+      "same_index_answer": 0,
+      "strict": 15
+    },
+    "color_3": {
+      "different_index": 16,
+      "donor": 6,
+      "n": 16,
+      "same_index_answer": 6,
+      "strict": 6
+    }
+  },
+  "family_hits": {
+    "bed": {
+      "availability_1": 4,
+      "availability_2": 0,
+      "availability_3": 2,
+      "color_1": 2,
+      "color_2": 4,
+      "color_3": 0
+    },
+    "map": {
+      "availability_1": 4,
+      "availability_2": 2,
+      "availability_3": 3,
+      "color_1": 3,
+      "color_2": 4,
+      "color_3": 2
+    },
+    "ship": {
+      "availability_1": 4,
+      "availability_2": 2,
+      "availability_3": 4,
+      "color_1": 2,
+      "color_2": 4,
+      "color_3": 4
+    },
+    "wheel": {
+      "availability_1": 0,
+      "availability_2": 4,
+      "availability_3": 4,
+      "color_1": 4,
+      "color_2": 4,
+      "color_3": 0
+    }
+  },
+  "paired": {
+    "both": 16,
+    "both_strict": 15,
+    "pairs": 24
+  }
+}

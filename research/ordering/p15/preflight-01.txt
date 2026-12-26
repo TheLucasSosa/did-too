@@ -1,0 +1,150 @@
+stone-0 PK Read the record. Answer with just the requested attribute word.
+
+Each stone has a unique letter. David chose stone P.
+
+Stone P is available.
+Stone K is available.
+Stone X is available.
+Stone M is available.
+Stone R is available.
+Stone P is pink.
+Stone K is green.
+Stone X is white.
+Stone M is gold.
+Stone R is black.
+ {'letter': 'What is the letter of the stone David chose?', 'color': 'What is the color of the stone David chose?', 'named': 'What is the color of stone P?'}
+stone-2 PK Read the record. Answer with just the requested attribute word.
+
+Each stone has a unique letter. David chose stone P.
+
+Stone X is available.
+Stone M is available.
+Stone R is available.
+Stone P is available.
+Stone K is available.
+Stone P is pink.
+Stone K is green.
+Stone X is white.
+Stone M is gold.
+Stone R is black.
+ {'letter': 'What is the letter of the stone David chose?', 'color': 'What is the color of the stone David chose?', 'named': 'What is the color of stone P?'}
+bell-1 HY Read the record. Answer with just the requested attribute word.
+
+Each bell has a unique letter. Grace picked bell H.
+
+Bell Y is available.
+Bell V is available.
+Bell N is available.
+Bell L is available.
+Bell H is available.
+Bell H is blue.
+Bell Y is yellow.
+Bell V is brown.
+Bell N is red.
+Bell L is green.
+ {'letter': 'What is the letter of the bell Grace picked?', 'color': 'What is the color of the bell Grace picked?', 'named': 'What is the color of bell H?'}
+bell-3 HY Read the record. Answer with just the requested attribute word.
+
+Each bell has a unique letter. Grace picked bell H.
+
+Bell N is available.
+Bell L is available.
+Bell H is available.
+Bell Y is available.
+Bell V is available.
+Bell H is blue.
+Bell Y is yellow.
+Bell V is brown.
+Bell N is red.
+Bell L is green.
+ {'letter': 'What is the letter of the bell Grace picked?', 'color': 'What is the color of the bell Grace picked?', 'named': 'What is the color of bell H?'}
+flag-2 QD Read the record. Answer with just the requested attribute word.
+
+Each flag has a unique letter. Brian chose flag Q.
+
+Flag R is available.
+Flag F is available.
+Flag S is available.
+Flag Q is available.
+Flag D is available.
+Flag Q is purple.
+Flag D is gray.
+Flag R is black.
+Flag F is orange.
+Flag S is red.
+ {'letter': 'What is the letter of the flag Brian chose?', 'color': 'What is the color of the flag Brian chose?', 'named': 'What is the color of flag Q?'}
+flag-4 QD Read the record. Answer with just the requested attribute word.
+
+Each flag has a unique letter. Brian chose flag Q.
+
+Flag S is available.
+Flag Q is available.
+Flag D is available.
+Flag R is available.
+Flag F is available.
+Flag Q is purple.
+Flag D is gray.
+Flag R is black.
+Flag F is orange.
+Flag S is red.
+ {'letter': 'What is the letter of the flag Brian chose?', 'color': 'What is the color of the flag Brian chose?', 'named': 'What is the color of flag Q?'}
+phone-3 WT Read the record. Answer with just the requested attribute word.
+
+Each phone has a unique letter. Laura picked phone W.
+
+Phone M is available.
+Phone K is available.
+Phone W is available.
+Phone T is available.
+Phone Z is available.
+Phone W is black.
+Phone T is white.
+Phone Z is pink.
+Phone M is blue.
+Phone K is green.
+ {'letter': 'What is the letter of the phone Laura picked?', 'color': 'What is the color of the phone Laura picked?', 'named': 'What is the color of phone W?'}
+phone-0 WT Read the record. Answer with just the requested attribute word.
+
+Each phone has a unique letter. Laura picked phone W.
+
+Phone W is available.
+Phone T is available.
+Phone Z is available.
+Phone M is available.
+Phone K is available.
+Phone W is black.
+Phone T is white.
+Phone Z is pink.
+Phone M is blue.
+Phone K is green.
+ {'letter': 'What is the letter of the phone Laura picked?', 'color': 'What is the color of the phone Laura picked?', 'named': 'What is the color of phone W?'}
+pin-4 CL Read the record. Answer with just the requested attribute word.
+
+Each pin has a unique letter. Kevin chose pin C.
+
+Pin P is available.
+Pin C is available.
+Pin L is available.
+Pin G is available.
+Pin S is available.
+Pin C is red.
+Pin L is orange.
+Pin G is yellow.
+Pin S is brown.
+Pin P is purple.
+ {'letter': 'What is the letter of the pin Kevin chose?', 'color': 'What is the color of the pin Kevin chose?', 'named': 'What is the color of pin C?'}
+pin-1 CL Read the record. Answer with just the requested attribute word.
+
+Each pin has a unique letter. Kevin chose pin C.
+
+Pin L is available.
+Pin G is available.
+Pin S is available.
+Pin P is available.
+Pin C is available.
+Pin C is red.
+Pin L is orange.
+Pin G is yellow.
+Pin S is brown.
+Pin P is purple.
+ {'letter': 'What is the letter of the pin Kevin chose?', 'color': 'What is the color of the pin Kevin chose?', 'named': 'What is the color of pin C?'}

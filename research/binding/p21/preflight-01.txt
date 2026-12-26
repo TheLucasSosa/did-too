@@ -1,0 +1,88 @@
+star-0 NX Read the record. Answer with just the requested attribute word.
+
+Each star has a unique letter. Kelly picked star N.
+
+Star X is available.
+Star T is available.
+Star N is available.
+Star N is black.
+Star X is pink.
+Star T is red.
+ {'letter': 'What is the letter of the star Kelly picked?', 'color': 'What is the color of the star Kelly picked?', 'third': 'What is the color of star T?', 'second': 'What is the color of star X?', 'named': 'What is the color of star N?'}
+star-1 NX Read the record. Answer with just the requested attribute word.
+
+Each star has a unique letter. Kelly picked star N.
+
+Star X is available.
+Star T is available.
+Star N is available.
+Star N is purple.
+Star X is brown.
+Star T is blue.
+ {'letter': 'What is the letter of the star Kelly picked?', 'color': 'What is the color of the star Kelly picked?', 'third': 'What is the color of star T?', 'second': 'What is the color of star X?', 'named': 'What is the color of star N?'}
+glass-0 SP Read the record. Answer with just the requested attribute word.
+
+Each glass has a unique letter. Sam chose glass S.
+
+Glass D is available.
+Glass S is available.
+Glass P is available.
+Glass D is blue.
+Glass S is yellow.
+Glass P is orange.
+ {'letter': 'What is the letter of the glass Sam chose?', 'color': 'What is the color of the glass Sam chose?', 'third': 'What is the color of glass D?', 'second': 'What is the color of glass P?', 'named': 'What is the color of glass S?'}
+glass-1 SP Read the record. Answer with just the requested attribute word.
+
+Each glass has a unique letter. Sam chose glass S.
+
+Glass D is available.
+Glass S is available.
+Glass P is available.
+Glass D is red.
+Glass S is white.
+Glass P is black.
+ {'letter': 'What is the letter of the glass Sam chose?', 'color': 'What is the color of the glass Sam chose?', 'third': 'What is the color of glass D?', 'second': 'What is the color of glass P?', 'named': 'What is the color of glass S?'}
+tree-0 LH Read the record. Answer with just the requested attribute word.
+
+Each tree has a unique letter. Laura picked tree L.
+
+Tree L is available.
+Tree H is available.
+Tree F is available.
+Tree H is green.
+Tree F is gold.
+Tree L is purple.
+ {'letter': 'What is the letter of the tree Laura picked?', 'color': 'What is the color of the tree Laura picked?', 'third': 'What is the color of tree F?', 'second': 'What is the color of tree H?', 'named': 'What is the color of tree L?'}
+tree-1 LH Read the record. Answer with just the requested attribute word.
+
+Each tree has a unique letter. Laura picked tree L.
+
+Tree L is available.
+Tree H is available.
+Tree F is available.
+Tree H is pink.
+Tree F is gray.
+Tree L is yellow.
+ {'letter': 'What is the letter of the tree Laura picked?', 'color': 'What is the color of the tree Laura picked?', 'third': 'What is the color of tree F?', 'second': 'What is the color of tree H?', 'named': 'What is the color of tree L?'}
+pot-0 YR Read the record. Answer with just the requested attribute word.
+
+Each pot has a unique letter. Simon chose pot Y.
+
+Pot R is available.
+Pot K is available.
+Pot Y is available.
+Pot Y is white.
+Pot R is red.
+Pot K is brown.
+ {'letter': 'What is the letter of the pot Simon chose?', 'color': 'What is the color of the pot Simon chose?', 'third': 'What is the color of pot K?', 'second': 'What is the color of pot R?', 'named': 'What is the color of pot Y?'}
+pot-1 YR Read the record. Answer with just the requested attribute word.
+
+Each pot has a unique letter. Simon chose pot Y.
+
+Pot R is available.
+Pot K is available.
+Pot Y is available.
+Pot Y is blue.
+Pot R is green.
+Pot K is gold.
+ {'letter': 'What is the letter of the pot Simon chose?', 'color': 'What is the color of the pot Simon chose?', 'third': 'What is the color of pot K?', 'second': 'What is the color of pot R?', 'named': 'What is the color of pot Y?'}

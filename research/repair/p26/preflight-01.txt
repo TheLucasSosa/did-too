@@ -1,0 +1,88 @@
+board-0 LH Read the record. Answer with just the requested attribute word.
+
+Each board has a unique letter. Bob picked board L.
+
+Board H is available.
+Board M is available.
+Board L is available.
+Board L is black.
+Board H is red.
+Board M is blue.
+ {'letter': 'What is the letter of the board Bob picked?', 'color': 'What is the color of the board Bob picked?', 'second': 'What is the color of board H?', 'named': 'What is the color of board L?'}
+board-1 LH Read the record. Answer with just the requested attribute word.
+
+Each board has a unique letter. Bob picked board L.
+
+Board H is available.
+Board M is available.
+Board L is available.
+Board L is pink.
+Board H is green.
+Board M is gold.
+ {'letter': 'What is the letter of the board Bob picked?', 'color': 'What is the color of the board Bob picked?', 'second': 'What is the color of board H?', 'named': 'What is the color of board L?'}
+house-0 TW Read the record. Answer with just the requested attribute word.
+
+Each house has a unique letter. Sara chose house T.
+
+House F is available.
+House T is available.
+House W is available.
+House F is orange.
+House T is brown.
+House W is white.
+ {'letter': 'What is the letter of the house Sara chose?', 'color': 'What is the color of the house Sara chose?', 'second': 'What is the color of house W?', 'named': 'What is the color of house T?'}
+house-1 TW Read the record. Answer with just the requested attribute word.
+
+Each house has a unique letter. Sara chose house T.
+
+House F is available.
+House T is available.
+House W is available.
+House F is blue.
+House T is purple.
+House W is yellow.
+ {'letter': 'What is the letter of the house Sara chose?', 'color': 'What is the color of the house Sara chose?', 'second': 'What is the color of house W?', 'named': 'What is the color of house T?'}
+icon-0 YR Read the record. Answer with just the requested attribute word.
+
+Each icon has a unique letter. Molly picked icon Y.
+
+Icon Y is available.
+Icon R is available.
+Icon S is available.
+Icon R is pink.
+Icon S is yellow.
+Icon Y is green.
+ {'letter': 'What is the letter of the icon Molly picked?', 'color': 'What is the color of the icon Molly picked?', 'second': 'What is the color of icon R?', 'named': 'What is the color of icon Y?'}
+icon-1 YR Read the record. Answer with just the requested attribute word.
+
+Each icon has a unique letter. Molly picked icon Y.
+
+Icon Y is available.
+Icon R is available.
+Icon S is available.
+Icon R is gray.
+Icon S is red.
+Icon Y is brown.
+ {'letter': 'What is the letter of the icon Molly picked?', 'color': 'What is the color of the icon Molly picked?', 'second': 'What is the color of icon R?', 'named': 'What is the color of icon Y?'}
+dot-0 PD Read the record. Answer with just the requested attribute word.
+
+Each dot has a unique letter. Brian chose dot P.
+
+Dot D is available.
+Dot N is available.
+Dot P is available.
+Dot P is purple.
+Dot D is gold.
+Dot N is gray.
+ {'letter': 'What is the letter of the dot Brian chose?', 'color': 'What is the color of the dot Brian chose?', 'second': 'What is the color of dot D?', 'named': 'What is the color of dot P?'}
+dot-1 PD Read the record. Answer with just the requested attribute word.
+
+Each dot has a unique letter. Brian chose dot P.
+
+Dot D is available.
+Dot N is available.
+Dot P is available.
+Dot P is black.
+Dot D is orange.
+Dot N is white.
+ {'letter': 'What is the letter of the dot Brian chose?', 'color': 'What is the color of the dot Brian chose?', 'second': 'What is the color of dot D?', 'named': 'What is the color of dot P?'}

@@ -1,0 +1,2489 @@
+{
+  "trace_sha256": "b151b82a0f1c87ed282a00106ea13b986edeb5544f09f95e8776f3836dfab739",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 266968.192,
+      "io_ms": 386.09560000000073,
+      "peak": 2915056864,
+      "copies": 2248
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 1820,
+      "check": 12,
+      "prefill": 240,
+      "fork": 2248,
+      "exposed": 16,
+      "isolation": 48,
+      "read": 1568,
+      "colors": 392,
+      "immutable": 392,
+      "substitution": 344,
+      "reset": 48,
+      "block": 8,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1543.3719,
+      "backend": 40.2267,
+      "load": 113.0383,
+      "prefill": 13946.0814,
+      "fork": 13375.917,
+      "exposed": 251.32139999999998,
+      "isolation": 1057.8719,
+      "colors": 109.2704,
+      "immutable": 1690.6649,
+      "substitution": 9809.4213,
+      "reset": 146.0791
+    },
+    "prefill_ids": 3792,
+    "score_ms": 26.7968,
+    "warmup_ms": 155.4153,
+    "read": {
+      "calls": 3685,
+      "input_count": 28224,
+      "completion_ms": 221460.2877,
+      "decode_check_ms": 697.1808,
+      "outputs": 3685,
+      "median_first": 99.96385000000001,
+      "median_completion": 135.06504999999999,
+      "caps": 0,
+      "malformed": 0
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1734.2188999999998,
+      "decode_check_ms": 5.6519,
+      "outputs": 30,
+      "median_first": 99.21584999999999,
+      "median_completion": 154.76355,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "arms": {
+    "clean": {
+      "counts": {
+        "correct": 48
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    },
+    "joint": {
+      "counts": {
+        "correct": 24,
+        "recipient_B": 24
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    },
+    "keys": {
+      "counts": {
+        "correct": 21,
+        "recipient_B": 26,
+        "recipient_C": 1
+      },
+      "letter_ok": 48,
+      "named_ok": 40,
+      "second_ok": 45,
+      "valid": 192,
+      "local": 192,
+      "controls": 38
+    },
+    "values": {
+      "counts": {
+        "correct": 47,
+        "recipient_C": 1
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    },
+    "reverse": {
+      "counts": {
+        "correct": 48
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    },
+    "unrelated": {
+      "counts": {
+        "correct": 48
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 47,
+      "valid": 192,
+      "local": 192,
+      "controls": 47
+    },
+    "A": {
+      "counts": {
+        "correct": 38,
+        "recipient_B": 3,
+        "recipient_C": 7
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    },
+    "B": {
+      "counts": {
+        "correct": 42,
+        "recipient_B": 6
+      },
+      "letter_ok": 48,
+      "named_ok": 48,
+      "second_ok": 48,
+      "valid": 192,
+      "local": 192,
+      "controls": 48
+    }
+  },
+  "cases": [
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "SDK",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.904642607471221
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.5109520114150037
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.020413569297929257
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3060778795332695
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.6865484562317583
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.109608211214404
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.046050224066196
+      }
+    },
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "SDK",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 23.121858329828235
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.37151207231146
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.12756342870032356
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.0020864428873075
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.12432327018684575
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 8.750541172227287
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.12367325918159
+      }
+    },
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "DKS",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 16.979448386980092
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 21.226800809225054
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.5558281483912246
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.861052230293371
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.24115905569948737
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 14.112931452938145
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.4279273185959376
+      }
+    },
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "DKS",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 19.7463880489201
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 21.996243901168203
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3780302226279879
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -1.874590043932134
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.12440360460636057
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.7518809896337864
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 16.496484026406907
+      }
+    },
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "KSD",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.117908684817834
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.491635227354179
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.4227300465204209
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -1.2064246540223102
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.20664674548802253
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.8932801545814293
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.016595102819373
+      }
+    },
+    {
+      "key": "gem-0",
+      "family": "gem",
+      "order": "KSD",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 32.36808472737045
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 34.86729137020701
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.2445224909286523
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.7496066751532595
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.37546942467664124
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.499473374279177
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.870029356372255
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "SDK",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.8833653394855467
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.6166241411376099
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.48093779828883143
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.02391892465033507
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.7915846820177279
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.0538608238464953
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.9993689298633157
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "SDK",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 41.17729366055541
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 41.05644120217933
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.0029100785002285
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.627540036267476
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.24695561210048567
+      },
+      "A": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 27.61541640426087
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.246298526977858
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "DKS",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.586290472657097
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.602250208386376
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.243386049087377
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.9406403666946552
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3167062478385212
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.1606014652486607
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.9722992640108927
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "DKS",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 35.60815766987003
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 34.39387544902493
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.1241371400855336
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -7.98997472698796
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.24993317570157103
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 12.994998918646887
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 30.723290865558333
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "KSD",
+      "current": "S",
+      "temp": "D",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.323531871507967
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.002615146629488
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.35191391001152894
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.9451149782693307
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.24078578718392762
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.8999514876305739
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.8397027558742813
+      }
+    },
+    {
+      "key": "gem-1",
+      "family": "gem",
+      "order": "KSD",
+      "current": "D",
+      "temp": "S",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 41.766895678628146
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 42.2669120909878
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3956393291995717
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.627339716582572
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.157002656768327e-06
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 19.854075259805075
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.60310724514262
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "JLF",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 36.4316686951647
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 35.89295791615636
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.4555533995515155
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -8.537564532895964
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.45309420406479717
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 20.394002454104903
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.118158952749027
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "JLF",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 20.12756035064446
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 20.907691354633105
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.687428368352279
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.337910475815438
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.0256376350562455
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.4108055835875195
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.1130719246714733
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "LFJ",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 28.01918098323123
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 27.07131641187564
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.0009414418770817
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -11.10661476932927
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.7646655675516509
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 8.725977896921487
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.034314872976825
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "LFJ",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.093649882255882
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.347607787187885
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.5886312913165348
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.126674880472674
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3859725688485227
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.5998061275026245
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.8522866048532798
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "FJL",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 34.690497103888866
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 31.070667522044584
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -1.7996380334375424
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -6.51609730961005
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.45051947154891536
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 24.59553651844844
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.9483756753771537
+      }
+    },
+    {
+      "key": "tower-0",
+      "family": "tower",
+      "order": "FJL",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 14.471462689517889
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 16.556709952311042
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.6933973071487465
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.9564621992744655
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.1774211307110356
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.09124431611648
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.6033073621582385
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "JLF",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 28.027879471566653
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.272703889682035
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.1238289884908603
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.950396859985915
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.6933232559923539
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 11.744167906089647
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.622046195832233
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "JLF",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 30.466740616500665
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.28349084636462
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.9415318864748201
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.9783101362194664
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.12499999877771018
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.582317071314444
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.753360969483484
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "LFJ",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.0272628131517205
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.888853131068863
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.1074604544962838
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.228797179062177
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.9074634604041663
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.2161826927907207
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.803831714163831
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "LFJ",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 23.55502915118472
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 21.10518746446497
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.12095407081925913
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.104768158660299
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.010563601759219665
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.921776168286517
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.6278845736897711
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "FJL",
+      "current": "L",
+      "temp": "F",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.147803155253378
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 24.15954337233978
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.4906414079393002
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.8747888344392756
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3010562785263282
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.790872996202324
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.677822083360148
+      }
+    },
+    {
+      "key": "tower-1",
+      "family": "tower",
+      "order": "FJL",
+      "current": "F",
+      "temp": "L",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 24.148748712291834
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 24.398913327491627
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.486220179566681
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.989710063518551
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.004468942180961832
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.7256737914327065
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 15.120502987093614
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "NPQ",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.841409250390388
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.42984168924005
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.143844068439737
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.3462266264816627
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.37491203179604327
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.250360354454866
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.2562711795745365
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "NPQ",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 29.08877250112279
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 27.497907391528095
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.621438596348227
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -8.371214179492986
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.12590402782200272
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.092410761408009
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 20.477738851571836
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "PQN",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 14.228855472264957
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 21.351235719100238
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.427561740839444
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.7259334774327293
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.13348867558582
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.996808539647237
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.2983294936603684
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "PQN",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 37.95662080359179
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 36.41706899794134
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.3690008906747124
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.383726809616174
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.24990789773281463
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 15.960385292885482
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 17.612926013112613
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "QNP",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.209313083315454
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.082750040310787
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.3899465120686827
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.193751451759059
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.6321842333129766
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.228794509317105
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.221506088844958
+      }
+    },
+    {
+      "key": "block-0",
+      "family": "block",
+      "order": "QNP",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 35.10697097170316
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 32.055005438507166
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.999902786475964
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -6.875754726944866
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.12509278009281743
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 19.974007414985266
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.372982729587834
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "NPQ",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.078687364869502
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.2504607043402665
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.6240696809177031
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.966229638216273
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.5489628833228153
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.4217192386465705
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.534044304147507
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "NPQ",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 25.303536662987298
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 24.553347636720872
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.37885151977765297
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -9.868327717425094
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.5010834721664974
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.449293650395008
+      },
+      "B": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 21.947917858509722
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "PQN",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.224189736371233
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.331323819241614
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.624431558847963
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.396995016017929
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.2499098217919915
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.2699811237829515
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.4470806701482921
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "PQN",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 32.36701742086991
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 31.27256551811403
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.0031858483663747
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -3.497892596589182
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.4944617536414455
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 18.609507760643297
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.731413053880136
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "QNP",
+      "current": "Q",
+      "temp": "N",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.440468230026498
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.680235775003263
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.9845088630433736
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.7995930404662595
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.5491103788705516
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.132547781420172
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.2004988052447736
+      }
+    },
+    {
+      "key": "block-1",
+      "family": "block",
+      "order": "QNP",
+      "current": "N",
+      "temp": "Q",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 37.16731527707951
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 33.89326621632481
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.1236118104931805
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.817905499066576
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.49512278224278816
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 21.80844029993621
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 16.099974622503822
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "XRY",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 30.096526548634383
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 26.053299843107588
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.7282342161086746
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -6.368585209894594
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.49593615074282127
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.470485177088147
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.864579514796247
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "XRY",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.934188240163534
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 12.660897155157155
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.300596149732506
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.6754898122004676
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.2599134168118411
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.184899284214477
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.8750365806685423
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "RYX",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 41.76166890255371
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 40.44247505228355
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.1159202422783814
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.70790224601555
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.9141413809930086
+      },
+      "A": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 28.947930970838556
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 7.792030615857909
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "RYX",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.468940046054634
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.56255698280796
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.650882789612055
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.920620281934774
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.07932183800548387
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.9989653823856983
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.3635955169380516
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "YXR",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 31.81995354515888
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 34.06881423279967
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.8756974781614701
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -5.116260315541332
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.11600158329872912
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 14.651406367756556
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.853153619208907
+      }
+    },
+    {
+      "key": "tank-0",
+      "family": "tank",
+      "order": "YXR",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 18.498814469722923
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 24.72748423421998
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.138383006061293
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.041654331649081
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.1667659735293121
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.215416091675877
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 8.02524187918601
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "XRY",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 14.492865451563805
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 10.745056511043977
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.12469077586702682
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.6252036244839481
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.25019801091761806
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.995195961742713
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.623487819206405
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "XRY",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 18.81558336415032
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 23.547190046624493
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.4778524820775019
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.581622587509706
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.03867314753267692
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.717372779110775
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 4.6395691927301925
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "RYX",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 31.19777488063005
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 0,
+        "shift": 29.703083751724844
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.4923970030550393
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.627552855121216
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3719433285148632
+      },
+      "A": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 19.713996956117903
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 2.4940697692662823
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "RYX",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 20.510090670815902
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 19.132228008343446
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.658369417780186
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -4.257816963351132
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.0917355051538884
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.9741935489865057
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 6.907010437824066
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "YXR",
+      "current": "X",
+      "temp": "R",
+      "intact": 1,
+      "joint": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.11895706820327
+      },
+      "keys": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 13.743857407092676
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.2513061805738417
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -1.4997833949826322
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.3751473697216632
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 3.618686223716587
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 1.498746225753873
+      }
+    },
+    {
+      "key": "tank-1",
+      "family": "tank",
+      "order": "YXR",
+      "current": "R",
+      "temp": "X",
+      "intact": 1,
+      "joint": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 29.224977863148162
+      },
+      "keys": {
+        "switch": 1,
+        "strict": 1,
+        "shift": 35.721175870637836
+      },
+      "values": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -0.2054501451571049
+      },
+      "reverse": {
+        "switch": 0,
+        "strict": 0,
+        "shift": -2.405200413464218
+      },
+      "unrelated": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 0.12490332406719062
+      },
+      "A": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 5.775309989775469
+      },
+      "B": {
+        "switch": 0,
+        "strict": 0,
+        "shift": 9.383553059834778
+      }
+    }
+  ],
+  "overall": {
+    "joint": {
+      "n": 48,
+      "switch": 24,
+      "strict": 24,
+      "both": 8,
+      "mean_shift": 21.68218431100284
+    },
+    "keys": {
+      "n": 48,
+      "switch": 26,
+      "strict": 19,
+      "both": 5,
+      "mean_shift": 22.005873430163806
+    },
+    "values": {
+      "n": 48,
+      "switch": 0,
+      "strict": 0,
+      "both": 0,
+      "mean_shift": 1.0093321337596204
+    },
+    "reverse": {
+      "n": 48,
+      "switch": 0,
+      "strict": 0,
+      "both": 0,
+      "mean_shift": -4.297368985038495
+    },
+    "unrelated": {
+      "n": 48,
+      "switch": 0,
+      "strict": 0,
+      "both": 0,
+      "mean_shift": 0.05764485425275941
+    },
+    "A": {
+      "n": 48,
+      "switch": 3,
+      "strict": 3,
+      "both": 1,
+      "mean_shift": 9.561522889542543
+    },
+    "B": {
+      "n": 48,
+      "switch": 6,
+      "strict": 6,
+      "both": 1,
+      "mean_shift": 7.64917809777784
+    }
+  },
+  "families": {
+    "block": {
+      "joint": {
+        "n": 12,
+        "switch": 6,
+        "strict": 6,
+        "both": 3,
+        "mean_shift": 20.667763064549373
+      },
+      "keys": {
+        "n": 12,
+        "switch": 6,
+        "strict": 4,
+        "both": 1,
+        "mean_shift": 21.067917412197712
+      },
+      "values": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 1.3277209030614758
+      },
+      "reverse": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": -5.103629231625733
+      },
+      "unrelated": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": -0.07235023316090923
+      },
+      "A": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 10.016188060626847
+      },
+      "B": {
+        "n": 12,
+        "switch": 2,
+        "strict": 2,
+        "both": 1,
+        "mean_shift": 9.100056972565532
+      }
+    },
+    "gem": {
+      "joint": {
+        "n": 12,
+        "switch": 5,
+        "strict": 5,
+        "both": 2,
+        "mean_shift": 19.798655456507678
+      },
+      "keys": {
+        "n": 12,
+        "switch": 6,
+        "strict": 4,
+        "both": 1,
+        "mean_shift": 20.950262802502206
+      },
+      "values": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 0.4084875699965845
+      },
+      "reverse": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": -3.1245310889088977
+      },
+      "unrelated": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 0.08061261085411993
+      },
+      "A": {
+        "n": 12,
+        "switch": 1,
+        "strict": 1,
+        "both": 0,
+        "mean_shift": 8.308051642859398
+      },
+      "B": {
+        "n": 12,
+        "switch": 2,
+        "strict": 2,
+        "both": 0,
+        "mean_shift": 8.94706890623913
+      }
+    },
+    "tank": {
+      "joint": {
+        "n": 12,
+        "switch": 5,
+        "strict": 5,
+        "both": 1,
+        "mean_shift": 22.495028420899963
+      },
+      "keys": {
+        "n": 12,
+        "switch": 6,
+        "strict": 4,
+        "both": 1,
+        "mean_shift": 23.425676591320265
+      },
+      "values": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 1.4674066330125726
+      },
+      "reverse": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": -3.568974336345721
+      },
+      "unrelated": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 0.16960657362416676
+      },
+      "A": {
+        "n": 12,
+        "switch": 2,
+        "strict": 2,
+        "both": 1,
+        "mean_shift": 9.188654894450773
+      },
+      "B": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 5.610006185939272
+      }
+    },
+    "tower": {
+      "joint": {
+        "n": 12,
+        "switch": 8,
+        "strict": 8,
+        "both": 2,
+        "mean_shift": 23.767290302054334
+      },
+      "keys": {
+        "n": 12,
+        "switch": 8,
+        "strict": 7,
+        "both": 2,
+        "mean_shift": 22.579636914635042
+      },
+      "values": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 0.8337134289678491
+      },
+      "reverse": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": -5.392341283273629
+      },
+      "unrelated": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 0.05271046569366019
+      },
+      "A": {
+        "n": 12,
+        "switch": 0,
+        "strict": 0,
+        "both": 0,
+        "mean_shift": 10.733196960233151
+      },
+      "B": {
+        "n": 12,
+        "switch": 2,
+        "strict": 2,
+        "both": 0,
+        "mean_shift": 6.939580326367423
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move one fact · Did Too / P13</title>
+<style>
+* {box-sizing:border-box}
+body{background:#f5f5ef;color:#182f33;font:16px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0}
+main{width:min(900px,100% - 32px);margin:auto;padding:28px 0 34px}
+header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+header{border-bottom:1px solid #98a9a5;padding-bottom:13px}h1{font:500 clamp(36px,5.4vw,56px)/1.12 Georgia,serif;letter-spacing:-.04em;margin:24px 0 12px}
+p{color:#405355;margin:7px 0 15px}h2{font-size:19px;letter-spacing:-.02em;margin:22px 0 9px}
+select,button{font:inherit;color:inherit;border-radius:7px;border:1px solid #92a4a2;background:white;padding:9px}
+select{width:100%;min-width:0}button{cursor:pointer;font-weight:600}button:hover{background:#e5eeeb}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #09746c}
+nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;margin:19px 0 12px}
+#facts{border-radius:12px;background:#173c3e;color:white;padding:15px 18px}#facts p{color:#d5ede5;margin:6px 0 0;font-size:14px}
+#orders{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+article{border:1px solid #c9d2d0;border-radius:11px;padding:14px;background:#fff}
+article strong{font-size:14px;display:block;padding:0 5px 6px}
+.row{padding:5px 8px;display:flex;gap:8px;align-items:center;border-radius:5px}
+.row i{width:13px;height:13px;border-radius:50%;border:1px solid #83918c;flex-shrink:0}
+.temp{background:#fff0d9;color:#824611;font-weight:650}
+.true{background:#e0f2e9;color:#155e4e;font-weight:650}
+table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left;overflow-wrap:anywhere;background:white}
+th,td{vertical-align:top;padding:12px;border-bottom:1px solid #d8dfd9}
+th{font-size:13px;background:#e8ede8}
+th:nth-child(1){width:36%}td small{display:block;font-weight:400;margin-top:3px;line-height:1.4;font-size:13px;color:#4c5c60}
+small,.note{font-size:14px;color:#405355}
+#score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+#score div{border-top:2px solid #326561;padding:8px 0}
+#score b{display:block;font:500 27px Georgia,serif}
+details{margin:14px 0 20px}summary{font-weight:600;cursor:pointer}
+footer{font-size:11px;color:#546869;border-top:1px solid #c5d0ca;padding-top:12px}
+@media(max-width:580px){th,td{padding:8px;font-size:13px}article{padding:8px 6px}.row{font-size:13px;gap:5px}.row i{width:10px;height:10px}nav{font-size:14px;gap:5px}article strong{font-size:13px}td small{font-size:12px}th:first-child{width:31%}button{padding:8px}#facts{padding:12px}}
+</style>
+<main>
+<header><span>Did Too &nbsp; / &nbsp; 13</span><span>Recorded · Qwen3-4B</span></header>
+<h1>Move one fact</h1>
+<p>The choice stays put. A temporary alternative trades places with the unused row. Does that change which color Qwen gives?</p>
+<nav aria-label="Browse the 48 matched comparisons">
+<button id="prev" aria-label="Previous pair">←</button><select id="pick" aria-label="Matched pair"></select><button id="next" aria-label="Next pair">→</button>
+</nav>
+<section aria-live="polite">
+<div id="facts"></div>
+<div id="orders"></div>
+<h2 id="q"></h2>
+<table aria-label="Responses by timing and position"><thead><tr><th>Altered list used</th><th>Middle</th><th>Edge</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="explain" class="note"></p>
+<details><summary>See the control questions and lists</summary><div id="controls"></div></details>
+</section>
+<h2>All 48 matched comparisons</h2>
+<div id="score"></div>
+<p id="net"></p>
+<p class="note">Each comparison holds the true row at an edge. The full pilot also put it in the middle to check the opposite comparison. Four stories contribute twelve pairs each. The twelve pairs within each story share the same facts.</p>
+<footer><span>Offline replay · No model calls</span><span id="hash"></span></footer>
+</main>
+<script>
+const D=__DATA__;
+const get=x=>document.getElementById(x);
+const add=(parent,t,x,cl='')=>{const node=document.createElement(t);node.textContent=x;node.className=cl;parent.append(node);return node};
+const pick=get('pick');
+const arms={clean:'Never',table:'Colors only',question:'Question only',other:'Colors only, unrelated list',other_clean:'Unrelated list, intact'};
+D.cases.forEach((v,j)=>pick.add(new Option((j+1)+' / 48 · '+v.obj+' '+v.current+' → '+v.temp+' · list '+(v.rotation+1)+' · fixed row '+v.fixed,j)));
+function render(){
+ const c=D.cases[pick.selectedIndex];
+ const clear=id=>{get(id).replaceChildren();return get(id)};
+ const intro=clear('facts');
+ add(intro,'strong',c.who+' '+c.verb+' '+c.obj+' '+c.current+'.');
+ add(intro,'p','Qwen briefly had '+c.temp+' in memory while reading the availability list. We restored '+c.current+' before the colors appeared. The table shows when Qwen could use the altered list.');
+ const outer=clear('orders');
+ c.orders.forEach((order,j)=>{
+   const panel=add(outer,'article','');
+   add(panel,'strong',c.temp+(j?' at edge':' in middle'));
+   [...order].forEach(label=>{
+     const line=add(panel,'div','',label===c.temp?'row temp':label===c.current?'row true':'row');
+     add(line,'i','').style.background=c.m[label];
+     add(line,'span',label+' · '+c.m[label]);
+   });
+ });
+ get('q').textContent=c.question.color;
+ const body=clear('rows');
+ for(const [arm,name] of Object.entries(arms)){
+   const line=add(body,'tr','');
+   add(line,'td',name);
+   for(const trials of c.trials){
+      const [v,l,n]=trials[arm],val=v.trim().toLowerCase().replace(/\.$/,'');
+      const cell=add(line,'td','',val===c.m[c.temp]?'temp':val===c.m[c.current]?'true':'');
+      add(cell,'b',v);
+      add(cell,'small','Letter '+l+' · Named '+n);
+   }
+ }
+ get('explain').textContent='Green marks the correct color ('+c.m[c.current]+'). Amber marks the temporary choice’s color ('+c.m[c.temp]+'). Letter and named-color answers came from separate copies. [cap] indicates an unfinished reply.';
+ const ctl=clear('controls');
+ for (const x of [c.question.letter,c.question.named,c.same.join(' '),c.other.join(' ')])add(ctl,'p',x);
+}
+get('prev').onclick=()=>{pick.selectedIndex=(pick.selectedIndex+47)%48;render()};
+get('next').onclick=()=>{pick.selectedIndex=(pick.selectedIndex+1)%48;render()};
+pick.onchange=render;
+const a=D.stats.table_hit;
+for(const [name,n] of [['Only in middle',a.gains],['Only at edge',a.losses],['Same hit status',48-a.gains-a.losses]]){
+ const card=add(get('score'),'div','');add(card,'small',name);add(card,'b',n+' / 48');
+}
+get('net').textContent='These counts track answers matching the temporary choice when the altered list was used only for colors. After subtracting the corresponding question-only difference, the middle minus edge gap was '+(100*D.stats.hit.mean).toFixed(1)+' percentage points.';
+get('hash').textContent='Trace · '+D.digest.slice(0,16);
+render();
+</script>
+</html>

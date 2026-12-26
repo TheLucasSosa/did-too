@@ -1,0 +1,161 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+key-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each key keeps its color.
+Sophie picked the key with old ID R.
+
+Key R is available.
+Key K is available.
+Key V is available.
+Key D is available.
+Old ID -> New ID
+V -> R
+K -> D
+R -> V
+D -> K
+New ID -> Color
+R -> blue
+K -> white
+V -> gold
+D -> pink
+ ['Which old ID did Sophie pick?', "Which new ID does Sophie's key have?", "What color is Sophie's key?", 'What color has new ID V?']
+key-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each key keeps its color.
+Sophie picked the key with old ID R.
+
+Key R is available.
+Key K is available.
+Key V is available.
+Key D is available.
+Old ID -> New ID
+V -> R
+K -> V
+R -> D
+D -> K
+New ID -> Color
+R -> blue
+K -> white
+V -> gold
+D -> pink
+ ['Which old ID did Sophie pick?', "Which new ID does Sophie's key have?", "What color is Sophie's key?", 'What color has new ID D?']
+seat-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each seat keeps its color.
+Matt picked the seat with old ID X.
+
+Seat S is available.
+Seat T is available.
+Seat N is available.
+Seat X is available.
+Old ID -> New ID
+X -> T
+N -> S
+T -> X
+S -> N
+New ID -> Color
+X -> black
+S -> brown
+T -> orange
+N -> green
+ ['Which old ID did Matt pick?', "Which new ID does Matt's seat have?", "What color is Matt's seat?", 'What color has new ID T?']
+seat-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each seat keeps its color.
+Matt picked the seat with old ID X.
+
+Seat S is available.
+Seat T is available.
+Seat N is available.
+Seat X is available.
+Old ID -> New ID
+X -> N
+N -> S
+T -> X
+S -> T
+New ID -> Color
+X -> black
+S -> brown
+T -> orange
+N -> green
+ ['Which old ID did Matt pick?', "Which new ID does Matt's seat have?", "What color is Matt's seat?", 'What color has new ID N?']
+badge-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each badge keeps its color.
+Emma picked the badge with old ID L.
+
+Badge P is available.
+Badge Q is available.
+Badge L is available.
+Badge H is available.
+Old ID -> New ID
+P -> L
+H -> Q
+L -> P
+Q -> H
+New ID -> Color
+L -> gray
+H -> red
+P -> purple
+Q -> yellow
+ ['Which old ID did Emma pick?', "Which new ID does Emma's badge have?", "What color is Emma's badge?", 'What color has new ID P?']
+badge-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each badge keeps its color.
+Emma picked the badge with old ID L.
+
+Badge P is available.
+Badge Q is available.
+Badge L is available.
+Badge H is available.
+Old ID -> New ID
+P -> L
+H -> P
+L -> Q
+Q -> H
+New ID -> Color
+L -> gray
+H -> red
+P -> purple
+Q -> yellow
+ ['Which old ID did Emma pick?', "Which new ID does Emma's badge have?", "What color is Emma's badge?", 'What color has new ID Q?']
+file-key-0-0 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each file keeps its color.
+Jack picked the file with old ID J.
+
+File Z is available.
+File J is available.
+File M is available.
+File C is available.
+Old ID -> New ID
+J -> C
+Z -> M
+C -> J
+M -> Z
+New ID -> Color
+J -> orange
+M -> pink
+C -> blue
+Z -> green
+ ['Which old ID did Jack pick?', "Which new ID does Jack's file have?", "What color is Jack's file?", 'What color has new ID C?']
+file-key-0-1 Read the record. Answer with just the requested attribute word.
+
+Look up the old ID in the first table, then use its new ID in the second table. Each file keeps its color.
+Jack picked the file with old ID J.
+
+File Z is available.
+File J is available.
+File M is available.
+File C is available.
+Old ID -> New ID
+J -> Z
+Z -> M
+C -> J
+M -> C
+New ID -> Color
+J -> orange
+M -> pink
+C -> blue
+Z -> green
+ ['Which old ID did Jack pick?', "Which new ID does Jack's file have?", "What color is Jack's file?", 'What color has new ID Z?']

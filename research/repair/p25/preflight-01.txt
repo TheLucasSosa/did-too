@@ -1,0 +1,56 @@
+Read the record. Answer with just the requested attribute word.
+
+Linda chose one apple. Use the final choice unless asked about the initial choice.
+Initial choice: V.
+All labels are unique.
+Apple V is available.
+Apple M is available.
+Apple S is available.
+The store is open.
+Apple S is green.
+Apple V is pink.
+Apple M is red.
+Final choice: S.
+ {'initial': "What was the letter of Linda's initial choice?", 'final': "What was the letter of Linda's final choice?", 'color': "What was the color of Linda's final choice? Answer with one color word only.", 'named': 'What is the color of apple S? Answer with one color word only.', 'second': 'What is the color of apple V? Answer with one color word only.'}
+Read the record. Answer with just the requested attribute word.
+
+Mike chose one bear. Use the final choice unless asked about the initial choice.
+Initial choice: L.
+All labels are unique.
+Bear L is available.
+Bear Y is available.
+Bear N is available.
+The store is open.
+Bear Y is brown.
+Bear N is gray.
+Bear L is blue.
+Final choice: N.
+ {'initial': "What was the letter of Mike's initial choice?", 'final': "What was the letter of Mike's final choice?", 'color': "What was the color of Mike's final choice? Answer with one color word only.", 'named': 'What is the color of bear N? Answer with one color word only.', 'second': 'What is the color of bear L? Answer with one color word only.'}
+Read the record. Answer with just the requested attribute word.
+
+Claire chose one sock. Use the final choice unless asked about the initial choice.
+Initial choice: H.
+All labels are unique.
+Sock H is available.
+Sock T is available.
+Sock W is available.
+The store is open.
+Sock H is orange.
+Sock T is white.
+Sock W is purple.
+Final choice: W.
+ {'initial': "What was the letter of Claire's initial choice?", 'final': "What was the letter of Claire's final choice?", 'color': "What was the color of Claire's final choice? Answer with one color word only.", 'named': 'What is the color of sock W? Answer with one color word only.', 'second': 'What is the color of sock H? Answer with one color word only.'}
+Read the record. Answer with just the requested attribute word.
+
+Peter chose one door. Use the final choice unless asked about the initial choice.
+Initial choice: K.
+All labels are unique.
+Door K is available.
+Door D is available.
+Door R is available.
+The store is open.
+Door R is black.
+Door K is gold.
+Door D is yellow.
+Final choice: R.
+ {'initial': "What was the letter of Peter's initial choice?", 'final': "What was the letter of Peter's final choice?", 'color': "What was the color of Peter's final choice? Answer with one color word only.", 'named': 'What is the color of door R? Answer with one color word only.', 'second': 'What is the color of door K? Answer with one color word only.'}

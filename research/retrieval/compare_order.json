@@ -1,0 +1,74 @@
+{
+  "p10": {
+    "both": [
+      {
+        "n": 8,
+        "hit": 5,
+        "strict": 4
+      },
+      {
+        "n": 8,
+        "hit": 8,
+        "strict": 8
+      },
+      {
+        "n": 8,
+        "hit": 8,
+        "strict": 8
+      }
+    ],
+    "neither": [
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      },
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      },
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      }
+    ]
+  },
+  "p12": {
+    "list": [
+      {
+        "n": 8,
+        "hit": 4,
+        "strict": 3
+      },
+      {
+        "n": 8,
+        "hit": 8,
+        "strict": 6
+      },
+      {
+        "n": 8,
+        "hit": 7,
+        "strict": 5
+      }
+    ],
+    "rest": [
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      },
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      },
+      {
+        "n": 8,
+        "hit": 0,
+        "strict": 0
+      }
+    ]
+  }
+}

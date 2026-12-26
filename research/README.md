@@ -1,51 +1,62 @@
-# When does an old choice change a new answer?
+# How can a corrected choice produce an outdated answer?
 
-Harry chose map Z. All the maps were available. Only later did the story say that Z was pink and L was black.
+Mark changed his choice from wheel R to wheel X. We kept the model's old record of five lines saying which wheels were available. **Only then** did we supply the colors. The new text said X was brown and R was gray.
 
-We briefly gave Qwen the choice L in its cache while it read the availability list. We restored Z before any colors appeared. After Qwen read the colors, we restored the entire earlier cache, including the list. Asked on three separate copies, Qwen gave **Z** for Harry’s letter, **pink** for Z by name and **black** for Harry’s map.
+On separate copies of that history, Qwen correctly reported X, brown for X and gray for R. Asked what color Mark chose, it answered **gray**. The old availability list contained no colors. Its stored state could still influence which later fact the model used.
 
-[Explore the 96 recorded cases](morning/p11/attempt-01.html) · [See the controls](morning/p11/RESULTS.md) · [Inspect individual answers](morning/p11/attempt-01.pairs.csv)
+[Inspect Mark's record](repair/p28/manifest.json) · [Compare the answers](repair/p28/attempt-01.pairs.csv) · [Read the full experiment](repair/README.md#p28--timing-one-generation-after-the-edit)
 
-Download the HTML file and open it locally. Switch the temporary letter, rotate the color key or replace the availability labels. The viewer works offline.
+## What changed the answer?
 
-| When Qwen could access the altered list | Answers with the temporary choice’s color |
-|---|---:|
-| Only when reading colors | 33/48 |
-| Only when answering | 0/48 |
-| Only when reading colors, with unrelated list labels | 0/48 |
+In P28, the edit replaced the old choice in the prompt. We compared three ways of processing the unchanged lines after it, using a resident cache and pretokenized inputs on one Apple M4.
 
-In the first row, only the 15 positions containing the color sentences and punctuation could differ at question time. Earlier entries matched the intact cache across all 36 layers. Of the 33 answers, 32 also passed the letter, named-color and intact-story checks. The other 15 cases included ten correct answers and five responses outside the color key.
+| Treatment of the five lines | Chosen color correct | Median time through stop |
+|---|---:|---:|
+| Reuse all five from the old record | 10/48 | 270 ms |
+| Refresh the lines for the old and new choices | 48/48 | 293 ms |
+| Rebuild everything from the edit in one prompt call | 48/48 | 333 ms |
 
-These are repeated comparisons on four synthetic stories in one 4-bit Qwen3-4B model. The effect could reflect a stored answer or a retrieval cue. The [two-turn experiment](morning/p12/RESULTS.md) missed its letter-recall threshold. The pilots do not establish a special role for ellipsis, a failure rate in normal chat or a speedup.
+The two-row repair finished sooner than the full rebuild in 46 cases. The median of the paired savings was 37 ms. It used more calls but processed 15 fewer fresh input tokens. In [P29](repair/README.md#p29--which-part-of-the-row-matters), refreshing only the letters was slower than refreshing both rows and missed one answer.
 
-## Explore the series
+In [P31](repair/README.md#p31--can-an-unrelated-object-with-the-same-letter-carry-the-error), a list of **different objects with the same letters** still produced 12 old-color answers. With disjoint letters there were none. This is a reason to test the consequences of an edit as well as direct recall.
 
-- [P01–P07](OVERNIGHT.md) start with “did too” and test when changing a choice can reverse a contradiction. [Replay P03](overnight/p03/results.html).
-- [P08–P12](MORNING.md) test real replies, multiple attributes, timing and later chat messages. [Compare measured costs](morning/COSTS.md).
-- [Experiment log](EXPERIMENTS.md) records the plans, checks, failures and decisions. The [literature review](LITERATURE.md) and [search record](SEARCHES.md) cover prior work.
+These 48 layouts reuse four synthetic stories and one quantized Qwen3-4B model. The experiments deliberately reuse state beyond a changed token. Ordinary caching restricted to an identical prefix avoids this mismatch. Other wordings failed controls, including [P30](repair/README.md#p30--move-the-letter-without-changing-any-other-facts). The timings describe this implementation, with no claim of a general serving speedup.
+
+## Explore by question
+
+| Experiments | Question | Recorded examples |
+|---|---|---|
+| [P01–P07 · Reference](reference/README.md) | Does “did too” carry an older choice? | [P03 replay](reference/p03/results.html) |
+| [P08–P12 · Retrieval](retrieval/README.md) | Does the earlier choice matter while reading or answering? | [P11 replay](retrieval/p11/attempt-01.html) |
+| [P13–P15 · Ordering](ordering/README.md) | Can position, distance or renaming explain the effect? | [P13 replay](ordering/p13/attempt-01.html) |
+| [P16–P23 · Binding](binding/README.md) | Can a choice transfer between tables that share no colors? | [P20 cases](binding/p20/attempt-01.pairs.csv) |
+| [P24–P31 · Repair](repair/README.md) | Which entries need refreshing after an edit? | [P31 cases](repair/p31/attempt-01.pairs.csv) |
+
+Download the HTML replays and open them locally. Each experiment folder contains the frozen prompts, runners, raw event logs, answer comparisons and summaries. P14 includes a separate development run. P01 and P18 retain failed first attempts.
+
+[Experiment log](EXPERIMENTS.md) · [Measured costs](COSTS.md) · [Literature review](LITERATURE.md) · [Search record](SEARCHES.md)
 
 ## Verify the records
 
-From the repository root, Python 3.11+ can verify the first six run digests and read the later timing summaries without any model files.
+From the repository root, Python 3.11+ can check the saved traces, source hashes, token counts, repeated answers and recorded failures without downloads or inference.
 
 ```sh
-python3 research/overnight/verify.py
-python3 research/morning/costs.py
+python3 research/verify.py
+python3 research/costs.py
 ```
 
-For the token-level checks, follow the [Apple silicon setup](../README.md#run-the-actual-model-on-apple-silicon) through `python fetch.py`. With the environment active, run the following from the repository root. The four links in `research/did-too/` preserve the paths used by the original run hashes. The local model link goes in an ignored directory.
+For a full recount, follow the [environment setup](../README.md#run-the-actual-model-on-apple-silicon) through `python fetch.py`. The following command uses the local tokenizer to rerun the scoring code, compare all case tables and summaries, and execute the independent checks. It does not load model weights.
 
 ```sh
-mkdir -p research/.pilot
-ln -s ../../.model research/.pilot/qwen
-cd research
-python overnight/p07/verify.py attempt-01.jsonl
-python morning/verify.py p08/attempt-01.jsonl
-python morning/verify.py p09/attempt-01.jsonl
-python morning/p09/first.py
-python morning/p10/verify.py attempt-01.jsonl
-python morning/p11/verify.py attempt-01.jsonl
-python morning/p12/verify.py attempt-01.jsonl
+python research/verify.py --tokenizer .model
 ```
 
-Each pilot directory contains the frozen inputs, inference runner, raw outputs and paired summaries. For example, to generate a separate P11 trace on the tested hardware, run `python morning/p11/run.py local.jsonl` from this directory, then `python morning/p11/summarize.py local.jsonl` and `python morning/p11/verify.py local.jsonl`. The runner requires a new filename. The checks above do not run inference.
+## Reproduce one experiment
+
+With the pinned environment and model on Apple silicon, this command runs P28 and writes a new trace and scored files. Use a new filename for each run.
+
+```sh
+python research/reproduce.py p28 --out runs/local/p28.jsonl
+```
+
+Use these entry points for the archived scripts. The original traces include their source paths and hashes. [workspace.py](workspace.py) recreates that layout in a temporary directory so the original scripts and measurements remain byte-for-byte intact. The checkpoint stays outside version control.

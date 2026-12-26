@@ -1,0 +1,88 @@
+gem-0 SD Read the record. Answer with just the requested attribute word.
+
+Each gem has a unique letter. Wendy picked gem S.
+
+Gem D is available.
+Gem K is available.
+Gem S is available.
+Gem S is pink.
+Gem D is orange.
+Gem K is purple.
+ {'letter': 'What is the letter of the gem Wendy picked?', 'color': 'What is the color of the gem Wendy picked?', 'second': 'What is the color of gem D?', 'named': 'What is the color of gem S?'}
+gem-1 SD Read the record. Answer with just the requested attribute word.
+
+Each gem has a unique letter. Wendy picked gem S.
+
+Gem D is available.
+Gem K is available.
+Gem S is available.
+Gem S is red.
+Gem D is white.
+Gem K is yellow.
+ {'letter': 'What is the letter of the gem Wendy picked?', 'color': 'What is the color of the gem Wendy picked?', 'second': 'What is the color of gem D?', 'named': 'What is the color of gem S?'}
+tower-0 LF Read the record. Answer with just the requested attribute word.
+
+Each tower has a unique letter. Karen chose tower L.
+
+Tower J is available.
+Tower L is available.
+Tower F is available.
+Tower J is green.
+Tower L is black.
+Tower F is pink.
+ {'letter': 'What is the letter of the tower Karen chose?', 'color': 'What is the color of the tower Karen chose?', 'second': 'What is the color of tower F?', 'named': 'What is the color of tower L?'}
+tower-1 LF Read the record. Answer with just the requested attribute word.
+
+Each tower has a unique letter. Karen chose tower L.
+
+Tower J is available.
+Tower L is available.
+Tower F is available.
+Tower J is brown.
+Tower L is blue.
+Tower F is gray.
+ {'letter': 'What is the letter of the tower Karen chose?', 'color': 'What is the color of the tower Karen chose?', 'second': 'What is the color of tower F?', 'named': 'What is the color of tower L?'}
+block-0 QN Read the record. Answer with just the requested attribute word.
+
+Each block has a unique letter. Jim picked block Q.
+
+Block Q is available.
+Block N is available.
+Block P is available.
+Block N is gold.
+Block P is yellow.
+Block Q is blue.
+ {'letter': 'What is the letter of the block Jim picked?', 'color': 'What is the color of the block Jim picked?', 'second': 'What is the color of block N?', 'named': 'What is the color of block Q?'}
+block-1 QN Read the record. Answer with just the requested attribute word.
+
+Each block has a unique letter. Jim picked block Q.
+
+Block Q is available.
+Block N is available.
+Block P is available.
+Block N is gray.
+Block P is purple.
+Block Q is red.
+ {'letter': 'What is the letter of the block Jim picked?', 'color': 'What is the color of the block Jim picked?', 'second': 'What is the color of block N?', 'named': 'What is the color of block Q?'}
+tank-0 XR Read the record. Answer with just the requested attribute word.
+
+Each tank has a unique letter. Ray chose tank X.
+
+Tank R is available.
+Tank Y is available.
+Tank X is available.
+Tank X is black.
+Tank R is red.
+Tank Y is white.
+ {'letter': 'What is the letter of the tank Ray chose?', 'color': 'What is the color of the tank Ray chose?', 'second': 'What is the color of tank R?', 'named': 'What is the color of tank X?'}
+tank-1 XR Read the record. Answer with just the requested attribute word.
+
+Each tank has a unique letter. Ray chose tank X.
+
+Tank R is available.
+Tank Y is available.
+Tank X is available.
+Tank X is orange.
+Tank R is green.
+Tank Y is brown.
+ {'letter': 'What is the letter of the tank Ray chose?', 'color': 'What is the color of the tank Ray chose?', 'second': 'What is the color of tank R?', 'named': 'What is the color of tank X?'}

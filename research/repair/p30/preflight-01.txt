@@ -1,0 +1,720 @@
+coin-0-2-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin Q: available.
+Coin M: available.
+Coin T: available.
+Coin K: available.
+Coin D: available.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-1-2-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin T: available.
+Coin K: available.
+Coin D: available.
+Coin Q: available.
+Coin M: available.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-2-2-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin Q: available.
+Coin T: available.
+Coin M: available.
+Coin K: available.
+Coin D: available.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-0-2-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin Q: available.
+Coin M: available.
+Coin T: available.
+Coin K: available.
+Coin D: available.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-1-2-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin T: available.
+Coin K: available.
+Coin D: available.
+Coin Q: available.
+Coin M: available.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-2-2-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin Q: available.
+Coin T: available.
+Coin M: available.
+Coin K: available.
+Coin D: available.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-0-4-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: Q.
+Coin available: M.
+Coin available: T.
+Coin available: K.
+Coin available: D.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-1-4-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: T.
+Coin available: K.
+Coin available: D.
+Coin available: Q.
+Coin available: M.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-2-4-0 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: Q.
+Coin available: T.
+Coin available: M.
+Coin available: K.
+Coin available: D.
+Coin T is blue.
+Coin K is orange.
+Coin D is pink.
+Coin Q is red.
+Coin M is yellow.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-0-4-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: Q.
+Coin available: M.
+Coin available: T.
+Coin available: K.
+Coin available: D.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-1-4-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: T.
+Coin available: K.
+Coin available: D.
+Coin available: Q.
+Coin available: M.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+coin-2-4-1 QM Read the record. Answer with just the requested attribute word.
+
+Each coin has a unique letter. Lisa picked coin Q.
+
+Coin available: Q.
+Coin available: T.
+Coin available: M.
+Coin available: K.
+Coin available: D.
+Coin T is white.
+Coin K is gold.
+Coin D is gray.
+Coin Q is brown.
+Coin M is black.
+ {'letter': 'What is the letter of the coin Lisa picked?', 'color': 'What is the color of the coin Lisa picked?', 'second': 'What is the color of coin M?', 'named': 'What is the color of coin Q?'}
+chair-0-2-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair P: available.
+Chair H: available.
+Chair F: available.
+Chair W: available.
+Chair T: available.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-1-2-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair F: available.
+Chair W: available.
+Chair T: available.
+Chair P: available.
+Chair H: available.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-2-2-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair F: available.
+Chair W: available.
+Chair H: available.
+Chair T: available.
+Chair P: available.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-0-2-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair P: available.
+Chair H: available.
+Chair F: available.
+Chair W: available.
+Chair T: available.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-1-2-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair F: available.
+Chair W: available.
+Chair T: available.
+Chair P: available.
+Chair H: available.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-2-2-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair F: available.
+Chair W: available.
+Chair H: available.
+Chair T: available.
+Chair P: available.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-0-4-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: P.
+Chair available: H.
+Chair available: F.
+Chair available: W.
+Chair available: T.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-1-4-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: F.
+Chair available: W.
+Chair available: T.
+Chair available: P.
+Chair available: H.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-2-4-0 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: F.
+Chair available: W.
+Chair available: H.
+Chair available: T.
+Chair available: P.
+Chair H is white.
+Chair W is pink.
+Chair T is gray.
+Chair F is green.
+Chair P is blue.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-0-4-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: P.
+Chair available: H.
+Chair available: F.
+Chair available: W.
+Chair available: T.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-1-4-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: F.
+Chair available: W.
+Chair available: T.
+Chair available: P.
+Chair available: H.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+chair-2-4-1 PH Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Paul chose chair P.
+
+Chair available: F.
+Chair available: W.
+Chair available: H.
+Chair available: T.
+Chair available: P.
+Chair H is yellow.
+Chair W is red.
+Chair T is gold.
+Chair F is orange.
+Chair P is black.
+ {'letter': 'What is the letter of the chair Paul chose?', 'color': 'What is the color of the chair Paul chose?', 'second': 'What is the color of chair H?', 'named': 'What is the color of chair P?'}
+watch-0-2-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch N: available.
+Watch R: available.
+Watch G: available.
+Watch L: available.
+Watch S: available.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-1-2-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch G: available.
+Watch L: available.
+Watch S: available.
+Watch N: available.
+Watch R: available.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-2-2-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch G: available.
+Watch L: available.
+Watch N: available.
+Watch S: available.
+Watch R: available.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-0-2-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch N: available.
+Watch R: available.
+Watch G: available.
+Watch L: available.
+Watch S: available.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-1-2-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch G: available.
+Watch L: available.
+Watch S: available.
+Watch N: available.
+Watch R: available.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-2-2-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch G: available.
+Watch L: available.
+Watch N: available.
+Watch S: available.
+Watch R: available.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-0-4-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: N.
+Watch available: R.
+Watch available: G.
+Watch available: L.
+Watch available: S.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-1-4-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: G.
+Watch available: L.
+Watch available: S.
+Watch available: N.
+Watch available: R.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-2-4-0 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: G.
+Watch available: L.
+Watch available: N.
+Watch available: S.
+Watch available: R.
+Watch N is gray.
+Watch R is yellow.
+Watch S is black.
+Watch G is brown.
+Watch L is gold.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-0-4-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: N.
+Watch available: R.
+Watch available: G.
+Watch available: L.
+Watch available: S.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-1-4-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: G.
+Watch available: L.
+Watch available: S.
+Watch available: N.
+Watch available: R.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+watch-2-4-1 NR Read the record. Answer with just the requested attribute word.
+
+Each watch has a unique letter. Jane picked watch N.
+
+Watch available: G.
+Watch available: L.
+Watch available: N.
+Watch available: S.
+Watch available: R.
+Watch N is orange.
+Watch R is red.
+Watch S is green.
+Watch G is purple.
+Watch L is blue.
+ {'letter': 'What is the letter of the watch Jane picked?', 'color': 'What is the color of the watch Jane picked?', 'second': 'What is the color of watch R?', 'named': 'What is the color of watch N?'}
+map-0-2-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map J: available.
+Map R: available.
+Map D: available.
+Map V: available.
+Map X: available.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-1-2-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map D: available.
+Map V: available.
+Map X: available.
+Map J: available.
+Map R: available.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-2-2-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map R: available.
+Map D: available.
+Map J: available.
+Map V: available.
+Map X: available.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-0-2-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map J: available.
+Map R: available.
+Map D: available.
+Map V: available.
+Map X: available.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-1-2-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map D: available.
+Map V: available.
+Map X: available.
+Map J: available.
+Map R: available.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-2-2-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map R: available.
+Map D: available.
+Map J: available.
+Map V: available.
+Map X: available.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-0-4-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: J.
+Map available: R.
+Map available: D.
+Map available: V.
+Map available: X.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-1-4-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: D.
+Map available: V.
+Map available: X.
+Map available: J.
+Map available: R.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-2-4-0 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: R.
+Map available: D.
+Map available: J.
+Map available: V.
+Map available: X.
+Map X is blue.
+Map J is white.
+Map R is orange.
+Map D is gray.
+Map V is green.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-0-4-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: J.
+Map available: R.
+Map available: D.
+Map available: V.
+Map available: X.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-1-4-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: D.
+Map available: V.
+Map available: X.
+Map available: J.
+Map available: R.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}
+map-2-4-1 JR Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Jack chose map J.
+
+Map available: R.
+Map available: D.
+Map available: J.
+Map available: V.
+Map available: X.
+Map X is brown.
+Map J is black.
+Map R is gold.
+Map D is purple.
+Map V is red.
+ {'letter': 'What is the letter of the map Jack chose?', 'color': 'What is the color of the map Jack chose?', 'second': 'What is the color of map R?', 'named': 'What is the color of map J?'}

@@ -1,0 +1,360 @@
+wheel-0-0 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel X is available.
+Wheel R is available.
+Wheel F is available.
+Wheel L is available.
+Wheel M is available.
+Wheel F is white.
+Wheel L is black.
+Wheel M is gold.
+Wheel X is brown.
+Wheel R is gray.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+wheel-1-0 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel F is available.
+Wheel L is available.
+Wheel M is available.
+Wheel X is available.
+Wheel R is available.
+Wheel F is white.
+Wheel L is black.
+Wheel M is gold.
+Wheel X is brown.
+Wheel R is gray.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+wheel-2-0 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel X is available.
+Wheel F is available.
+Wheel R is available.
+Wheel L is available.
+Wheel M is available.
+Wheel F is white.
+Wheel L is black.
+Wheel M is gold.
+Wheel X is brown.
+Wheel R is gray.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+wheel-0-1 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel X is available.
+Wheel R is available.
+Wheel F is available.
+Wheel L is available.
+Wheel M is available.
+Wheel F is red.
+Wheel L is yellow.
+Wheel M is green.
+Wheel X is pink.
+Wheel R is blue.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+wheel-1-1 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel F is available.
+Wheel L is available.
+Wheel M is available.
+Wheel X is available.
+Wheel R is available.
+Wheel F is red.
+Wheel L is yellow.
+Wheel M is green.
+Wheel X is pink.
+Wheel R is blue.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+wheel-2-1 XR Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Mark chose wheel X.
+
+Wheel X is available.
+Wheel F is available.
+Wheel R is available.
+Wheel L is available.
+Wheel M is available.
+Wheel F is red.
+Wheel L is yellow.
+Wheel M is green.
+Wheel X is pink.
+Wheel R is blue.
+ {'letter': 'What is the letter of the wheel Mark chose?', 'color': 'What is the color of the wheel Mark chose?', 'second': 'What is the color of wheel R?', 'named': 'What is the color of wheel X?'}
+shell-0-0 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell D is available.
+Shell K is available.
+Shell L is available.
+Shell Y is available.
+Shell W is available.
+Shell K is pink.
+Shell Y is black.
+Shell W is green.
+Shell L is white.
+Shell D is red.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+shell-1-0 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell L is available.
+Shell Y is available.
+Shell W is available.
+Shell D is available.
+Shell K is available.
+Shell K is pink.
+Shell Y is black.
+Shell W is green.
+Shell L is white.
+Shell D is red.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+shell-2-0 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell L is available.
+Shell Y is available.
+Shell K is available.
+Shell W is available.
+Shell D is available.
+Shell K is pink.
+Shell Y is black.
+Shell W is green.
+Shell L is white.
+Shell D is red.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+shell-0-1 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell D is available.
+Shell K is available.
+Shell L is available.
+Shell Y is available.
+Shell W is available.
+Shell K is orange.
+Shell Y is brown.
+Shell W is blue.
+Shell L is purple.
+Shell D is gray.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+shell-1-1 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell L is available.
+Shell Y is available.
+Shell W is available.
+Shell D is available.
+Shell K is available.
+Shell K is orange.
+Shell Y is brown.
+Shell W is blue.
+Shell L is purple.
+Shell D is gray.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+shell-2-1 DK Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Mary picked shell D.
+
+Shell L is available.
+Shell Y is available.
+Shell K is available.
+Shell W is available.
+Shell D is available.
+Shell K is orange.
+Shell Y is brown.
+Shell W is blue.
+Shell L is purple.
+Shell D is gray.
+ {'letter': 'What is the letter of the shell Mary picked?', 'color': 'What is the color of the shell Mary picked?', 'second': 'What is the color of shell K?', 'named': 'What is the color of shell D?'}
+ball-0-0 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball P is available.
+Ball H is available.
+Ball M is available.
+Ball T is available.
+Ball C is available.
+Ball P is yellow.
+Ball H is orange.
+Ball C is black.
+Ball M is blue.
+Ball T is green.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+ball-1-0 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball M is available.
+Ball T is available.
+Ball C is available.
+Ball P is available.
+Ball H is available.
+Ball P is yellow.
+Ball H is orange.
+Ball C is black.
+Ball M is blue.
+Ball T is green.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+ball-2-0 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball M is available.
+Ball T is available.
+Ball P is available.
+Ball C is available.
+Ball H is available.
+Ball P is yellow.
+Ball H is orange.
+Ball C is black.
+Ball M is blue.
+Ball T is green.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+ball-0-1 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball P is available.
+Ball H is available.
+Ball M is available.
+Ball T is available.
+Ball C is available.
+Ball P is red.
+Ball H is gray.
+Ball C is white.
+Ball M is brown.
+Ball T is gold.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+ball-1-1 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball M is available.
+Ball T is available.
+Ball C is available.
+Ball P is available.
+Ball H is available.
+Ball P is red.
+Ball H is gray.
+Ball C is white.
+Ball M is brown.
+Ball T is gold.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+ball-2-1 PH Read the record. Answer with just the requested attribute word.
+
+Each ball has a unique letter. Ben chose ball P.
+
+Ball M is available.
+Ball T is available.
+Ball P is available.
+Ball C is available.
+Ball H is available.
+Ball P is red.
+Ball H is gray.
+Ball C is white.
+Ball M is brown.
+Ball T is gold.
+ {'letter': 'What is the letter of the ball Ben chose?', 'color': 'What is the color of the ball Ben chose?', 'second': 'What is the color of ball H?', 'named': 'What is the color of ball P?'}
+plate-0-0 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate N is available.
+Plate S is available.
+Plate F is available.
+Plate R is available.
+Plate X is available.
+Plate X is brown.
+Plate N is pink.
+Plate S is red.
+Plate F is blue.
+Plate R is gray.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}
+plate-1-0 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate F is available.
+Plate R is available.
+Plate X is available.
+Plate N is available.
+Plate S is available.
+Plate X is brown.
+Plate N is pink.
+Plate S is red.
+Plate F is blue.
+Plate R is gray.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}
+plate-2-0 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate S is available.
+Plate F is available.
+Plate N is available.
+Plate R is available.
+Plate X is available.
+Plate X is brown.
+Plate N is pink.
+Plate S is red.
+Plate F is blue.
+Plate R is gray.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}
+plate-0-1 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate N is available.
+Plate S is available.
+Plate F is available.
+Plate R is available.
+Plate X is available.
+Plate X is purple.
+Plate N is green.
+Plate S is gold.
+Plate F is yellow.
+Plate R is orange.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}
+plate-1-1 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate F is available.
+Plate R is available.
+Plate X is available.
+Plate N is available.
+Plate S is available.
+Plate X is purple.
+Plate N is green.
+Plate S is gold.
+Plate F is yellow.
+Plate R is orange.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}
+plate-2-1 NS Read the record. Answer with just the requested attribute word.
+
+Each plate has a unique letter. Julie picked plate N.
+
+Plate S is available.
+Plate F is available.
+Plate N is available.
+Plate R is available.
+Plate X is available.
+Plate X is purple.
+Plate N is green.
+Plate S is gold.
+Plate F is yellow.
+Plate R is orange.
+ {'letter': 'What is the letter of the plate Julie picked?', 'color': 'What is the color of the plate Julie picked?', 'second': 'What is the color of plate S?', 'named': 'What is the color of plate N?'}

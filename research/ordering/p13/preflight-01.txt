@@ -1,0 +1,133 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+shell-0 LY Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Megan chose shell L.
+
+Shell L is available.
+Shell Y is available.
+Shell D is available.
+Shell L is red.
+Shell Y is white.
+Shell D is green.
+ {'letter': 'What is the letter of the shell Megan chose?', 'color': 'What is the color of the shell Megan chose?', 'named': 'What is the color of shell L?'}
+shell-1 LY Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Megan chose shell L.
+
+Shell Y is available.
+Shell D is available.
+Shell L is available.
+Shell L is red.
+Shell Y is white.
+Shell D is green.
+ {'letter': 'What is the letter of the shell Megan chose?', 'color': 'What is the color of the shell Megan chose?', 'named': 'What is the color of shell L?'}
+shell-2 LY Read the record. Answer with just the requested attribute word.
+
+Each shell has a unique letter. Megan chose shell L.
+
+Shell D is available.
+Shell L is available.
+Shell Y is available.
+Shell L is red.
+Shell Y is white.
+Shell D is green.
+ {'letter': 'What is the letter of the shell Megan chose?', 'color': 'What is the color of the shell Megan chose?', 'named': 'What is the color of shell L?'}
+cube-0 SM Read the record. Answer with just the requested attribute word.
+
+Each cube has a unique letter. Victor picked cube S.
+
+Cube K is available.
+Cube S is available.
+Cube M is available.
+Cube K is blue.
+Cube S is black.
+Cube M is yellow.
+ {'letter': 'What is the letter of the cube Victor picked?', 'color': 'What is the color of the cube Victor picked?', 'named': 'What is the color of cube S?'}
+cube-1 SM Read the record. Answer with just the requested attribute word.
+
+Each cube has a unique letter. Victor picked cube S.
+
+Cube S is available.
+Cube M is available.
+Cube K is available.
+Cube K is blue.
+Cube S is black.
+Cube M is yellow.
+ {'letter': 'What is the letter of the cube Victor picked?', 'color': 'What is the color of the cube Victor picked?', 'named': 'What is the color of cube S?'}
+cube-2 SM Read the record. Answer with just the requested attribute word.
+
+Each cube has a unique letter. Victor picked cube S.
+
+Cube M is available.
+Cube K is available.
+Cube S is available.
+Cube K is blue.
+Cube S is black.
+Cube M is yellow.
+ {'letter': 'What is the letter of the cube Victor picked?', 'color': 'What is the color of the cube Victor picked?', 'named': 'What is the color of cube S?'}
+clock-0 TF Read the record. Answer with just the requested attribute word.
+
+Each clock has a unique letter. Hannah chose clock T.
+
+Clock F is available.
+Clock P is available.
+Clock T is available.
+Clock F is orange.
+Clock P is gray.
+Clock T is pink.
+ {'letter': 'What is the letter of the clock Hannah chose?', 'color': 'What is the color of the clock Hannah chose?', 'named': 'What is the color of clock T?'}
+clock-1 TF Read the record. Answer with just the requested attribute word.
+
+Each clock has a unique letter. Hannah chose clock T.
+
+Clock P is available.
+Clock T is available.
+Clock F is available.
+Clock F is orange.
+Clock P is gray.
+Clock T is pink.
+ {'letter': 'What is the letter of the clock Hannah chose?', 'color': 'What is the color of the clock Hannah chose?', 'named': 'What is the color of clock T?'}
+clock-2 TF Read the record. Answer with just the requested attribute word.
+
+Each clock has a unique letter. Hannah chose clock T.
+
+Clock T is available.
+Clock F is available.
+Clock P is available.
+Clock F is orange.
+Clock P is gray.
+Clock T is pink.
+ {'letter': 'What is the letter of the clock Hannah chose?', 'color': 'What is the color of the clock Hannah chose?', 'named': 'What is the color of clock T?'}
+brush-0 XR Read the record. Answer with just the requested attribute word.
+
+Each brush has a unique letter. Daniel picked brush X.
+
+Brush X is available.
+Brush R is available.
+Brush C is available.
+Brush X is purple.
+Brush R is brown.
+Brush C is gold.
+ {'letter': 'What is the letter of the brush Daniel picked?', 'color': 'What is the color of the brush Daniel picked?', 'named': 'What is the color of brush X?'}
+brush-1 XR Read the record. Answer with just the requested attribute word.
+
+Each brush has a unique letter. Daniel picked brush X.
+
+Brush R is available.
+Brush C is available.
+Brush X is available.
+Brush X is purple.
+Brush R is brown.
+Brush C is gold.
+ {'letter': 'What is the letter of the brush Daniel picked?', 'color': 'What is the color of the brush Daniel picked?', 'named': 'What is the color of brush X?'}
+brush-2 XR Read the record. Answer with just the requested attribute word.
+
+Each brush has a unique letter. Daniel picked brush X.
+
+Brush C is available.
+Brush X is available.
+Brush R is available.
+Brush X is purple.
+Brush R is brown.
+Brush C is gold.
+ {'letter': 'What is the letter of the brush Daniel picked?', 'color': 'What is the color of the brush Daniel picked?', 'named': 'What is the color of brush X?'}

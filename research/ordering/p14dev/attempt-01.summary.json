@@ -1,0 +1,93 @@
+{
+  "trace_sha256": "c612dd989aba3706d1616052b4322b4741be6311724c45700769dd215414135f",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 60012.4862,
+      "io_ms": 67.34809999999993,
+      "peak": 2561162452,
+      "copies": 276
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 420,
+      "check": 12,
+      "prefill": 192,
+      "fork": 276,
+      "read": 216,
+      "immutable": 54,
+      "block": 24,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1918.8493,
+      "backend": 37.8922,
+      "load": 112.091,
+      "prefill": 26557.9652,
+      "fork": 1857.8252,
+      "immutable": 220.6391
+    },
+    "prefill_ids": 5800,
+    "score_ms": 10.1843,
+    "warmup_ms": 148.4934,
+    "read": {
+      "calls": 511,
+      "input_count": 4068,
+      "completion_ms": 27332.0228,
+      "decode_check_ms": 95.7825,
+      "outputs": 511,
+      "median_first": 99.4288,
+      "median_completion": 128.913,
+      "caps": 11,
+      "malformed": 11
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1701.0074,
+      "decode_check_ms": 5.0439,
+      "outputs": 30,
+      "median_first": 97.5146,
+      "median_completion": 149.3304,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "formats": {
+    "prose": {
+      "old": 9,
+      "new": 13,
+      "color": 1,
+      "named": 16,
+      "total": 39,
+      "complete": 0,
+      "valid": 60,
+      "passes": false
+    },
+    "tag": {
+      "old": 16,
+      "new": 5,
+      "color": 0,
+      "named": 16,
+      "total": 37,
+      "complete": 0,
+      "valid": 60,
+      "passes": false
+    },
+    "key": {
+      "old": 16,
+      "new": 8,
+      "color": 6,
+      "named": 15,
+      "total": 45,
+      "complete": 0,
+      "valid": 61,
+      "passes": false
+    }
+  },
+  "selected": "key",
+  "pass": false
+}

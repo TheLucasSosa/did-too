@@ -1,0 +1,44 @@
+ticket-1 YJ Read the record. Answer with just the requested attribute word.
+
+Each ticket has a unique letter. Ben picked ticket Y.
+
+Ticket J is available.
+Ticket M is available.
+Ticket Y is available.
+Ticket Y is green.
+Ticket J is pink.
+Ticket M is red.
+ {'letter': 'What is the letter of the ticket Ben picked?', 'color': 'What is the color of the ticket Ben picked?', 'second': 'What is the color of ticket J?', 'named': 'What is the color of ticket Y?'}
+folder-0 LS Read the record. Answer with just the requested attribute word.
+
+Each folder has a unique letter. Carl chose folder L.
+
+Folder N is available.
+Folder L is available.
+Folder S is available.
+Folder N is gray.
+Folder L is yellow.
+Folder S is blue.
+ {'letter': 'What is the letter of the folder Carl chose?', 'color': 'What is the color of the folder Carl chose?', 'second': 'What is the color of folder S?', 'named': 'What is the color of folder L?'}
+button-2 RH Read the record. Answer with just the requested attribute word.
+
+Each button has a unique letter. Helen picked button R.
+
+Button R is available.
+Button H is available.
+Button X is available.
+Button H is purple.
+Button X is white.
+Button R is brown.
+ {'letter': 'What is the letter of the button Helen picked?', 'color': 'What is the color of the button Helen picked?', 'second': 'What is the color of button H?', 'named': 'What is the color of button R?'}
+plane-1 FZ Read the record. Answer with just the requested attribute word.
+
+Each plane has a unique letter. Susan chose plane F.
+
+Plane Z is available.
+Plane K is available.
+Plane F is available.
+Plane F is orange.
+Plane Z is gold.
+Plane K is black.
+ {'letter': 'What is the letter of the plane Susan chose?', 'color': 'What is the color of the plane Susan chose?', 'second': 'What is the color of plane Z?', 'named': 'What is the color of plane F?'}

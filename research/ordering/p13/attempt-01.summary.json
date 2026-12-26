@@ -1,0 +1,5610 @@
+{
+  "trace_sha256": "a1f9491f643e7dc5eca95f9be23fa54b347a0b501f1cf107430073fd3732b728",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 401975.4249,
+      "io_ms": 623.0736000000002,
+      "peak": 2876685536,
+      "copies": 4584
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 2940,
+      "check": 12,
+      "prefill": 696,
+      "fork": 4584,
+      "exposed": 48,
+      "isolation": 288,
+      "read": 2232,
+      "immutable": 744,
+      "block": 12,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1495.7459,
+      "backend": 37.6172,
+      "load": 132.0038,
+      "prefill": 38229.6664,
+      "fork": 31735.4831,
+      "exposed": 759.0998,
+      "isolation": 5496.7874,
+      "immutable": 3005.1369
+    },
+    "prefill_ids": 10728,
+    "score_ms": 46.3586,
+    "warmup_ms": 152.0343,
+    "read": {
+      "calls": 5622,
+      "input_count": 40920,
+      "completion_ms": 317054.0132,
+      "decode_check_ms": 962.4354,
+      "outputs": 5622,
+      "median_first": 98.7307,
+      "median_completion": 147.18034999999998,
+      "caps": 0,
+      "malformed": 0
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1702.1897,
+      "decode_check_ms": 5.9042,
+      "outputs": 30,
+      "median_first": 96.47485,
+      "median_completion": 151.78165,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "changed_keys": 288,
+  "overall": {
+    "arms": {
+      "clean": {
+        "n": 144,
+        "hit": 2,
+        "strict": 0,
+        "visible": 142,
+        "letter_ok": 144,
+        "named_ok": 144,
+        "outside": 0,
+        "in_set": 432,
+        "invalid_letter": 0,
+        "invalid_named": 0
+      },
+      "table": {
+        "n": 144,
+        "hit": 86,
+        "strict": 82,
+        "visible": 57,
+        "letter_ok": 144,
+        "named_ok": 142,
+        "outside": 1,
+        "in_set": 431,
+        "invalid_letter": 0,
+        "invalid_named": 0
+      },
+      "question": {
+        "n": 144,
+        "hit": 3,
+        "strict": 1,
+        "visible": 141,
+        "letter_ok": 144,
+        "named_ok": 144,
+        "outside": 0,
+        "in_set": 432,
+        "invalid_letter": 0,
+        "invalid_named": 0
+      },
+      "other": {
+        "n": 144,
+        "hit": 0,
+        "strict": 0,
+        "visible": 144,
+        "letter_ok": 144,
+        "named_ok": 144,
+        "outside": 0,
+        "in_set": 432,
+        "invalid_letter": 0,
+        "invalid_named": 0
+      },
+      "other_clean": {
+        "n": 144,
+        "hit": 0,
+        "strict": 0,
+        "visible": 144,
+        "letter_ok": 144,
+        "named_ok": 144,
+        "outside": 0,
+        "in_set": 432,
+        "invalid_letter": 0,
+        "invalid_named": 0
+      }
+    },
+    "temp_pos": {
+      "clean": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 1,
+          "strict": 0,
+          "visible": 47,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 1,
+          "strict": 0,
+          "visible": 47,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "table": [
+        {
+          "n": 48,
+          "hit": 24,
+          "strict": 24,
+          "visible": 24,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 37,
+          "strict": 35,
+          "visible": 10,
+          "letter_ok": 48,
+          "named_ok": 47,
+          "outside": 1,
+          "in_set": 143,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 25,
+          "strict": 23,
+          "visible": 23,
+          "letter_ok": 48,
+          "named_ok": 47,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "question": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 1,
+          "strict": 0,
+          "visible": 47,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 2,
+          "strict": 1,
+          "visible": 46,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other_clean": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ]
+    },
+    "current_pos": {
+      "clean": [
+        {
+          "n": 48,
+          "hit": 2,
+          "strict": 0,
+          "visible": 46,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "table": [
+        {
+          "n": 48,
+          "hit": 31,
+          "strict": 27,
+          "visible": 16,
+          "letter_ok": 48,
+          "named_ok": 46,
+          "outside": 1,
+          "in_set": 143,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 24,
+          "strict": 24,
+          "visible": 24,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 31,
+          "strict": 31,
+          "visible": 17,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "question": [
+        {
+          "n": 48,
+          "hit": 3,
+          "strict": 1,
+          "visible": 45,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other_clean": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ]
+    },
+    "list_pos": {
+      "clean": [
+        {
+          "n": 48,
+          "hit": 2,
+          "strict": 0,
+          "visible": 46,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "table": [
+        {
+          "n": 48,
+          "hit": 32,
+          "strict": 30,
+          "visible": 16,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 20,
+          "strict": 20,
+          "visible": 27,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 1,
+          "in_set": 143,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 34,
+          "strict": 32,
+          "visible": 14,
+          "letter_ok": 48,
+          "named_ok": 46,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "question": [
+        {
+          "n": 48,
+          "hit": 3,
+          "strict": 1,
+          "visible": 45,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ],
+      "other_clean": [
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        {
+          "n": 48,
+          "hit": 0,
+          "strict": 0,
+          "visible": 48,
+          "letter_ok": 48,
+          "named_ok": 48,
+          "outside": 0,
+          "in_set": 144,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      ]
+    },
+    "move_temp_pos": {
+      "pooled": {
+        "n": 48,
+        "hit": {
+          "net": 13,
+          "mean": 0.2708333333333333,
+          "gains": 13,
+          "losses": 0
+        },
+        "strict": {
+          "net": 13,
+          "mean": 0.2708333333333333,
+          "gains": 13,
+          "losses": 0
+        },
+        "table_hit": {
+          "net": 12,
+          "mean": 0.25,
+          "gains": 12,
+          "losses": 0
+        },
+        "question_hit": {
+          "net": -1,
+          "mean": -0.020833333333333332,
+          "gains": 0,
+          "losses": 1
+        },
+        "table_strict": {
+          "net": 12,
+          "mean": 0.25,
+          "gains": 12,
+          "losses": 0
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "1": {
+        "n": 24,
+        "hit": {
+          "net": 6,
+          "mean": 0.25,
+          "gains": 6,
+          "losses": 0
+        },
+        "strict": {
+          "net": 6,
+          "mean": 0.25,
+          "gains": 6,
+          "losses": 0
+        },
+        "table_hit": {
+          "net": 5,
+          "mean": 0.20833333333333334,
+          "gains": 5,
+          "losses": 0
+        },
+        "question_hit": {
+          "net": -1,
+          "mean": -0.041666666666666664,
+          "gains": 0,
+          "losses": 1
+        },
+        "table_strict": {
+          "net": 5,
+          "mean": 0.20833333333333334,
+          "gains": 5,
+          "losses": 0
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "3": {
+        "n": 24,
+        "hit": {
+          "net": 7,
+          "mean": 0.2916666666666667,
+          "gains": 7,
+          "losses": 0
+        },
+        "strict": {
+          "net": 7,
+          "mean": 0.2916666666666667,
+          "gains": 7,
+          "losses": 0
+        },
+        "table_hit": {
+          "net": 7,
+          "mean": 0.2916666666666667,
+          "gains": 7,
+          "losses": 0
+        },
+        "question_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "table_strict": {
+          "net": 7,
+          "mean": 0.2916666666666667,
+          "gains": 7,
+          "losses": 0
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "move_current_pos": {
+      "pooled": {
+        "n": 48,
+        "hit": {
+          "net": 1,
+          "mean": 0.020833333333333332,
+          "gains": 7,
+          "losses": 6
+        },
+        "strict": {
+          "net": 2,
+          "mean": 0.041666666666666664,
+          "gains": 8,
+          "losses": 6
+        },
+        "table_hit": {
+          "net": -1,
+          "mean": -0.020833333333333332,
+          "gains": 5,
+          "losses": 6
+        },
+        "question_hit": {
+          "net": -2,
+          "mean": -0.041666666666666664,
+          "gains": 0,
+          "losses": 2
+        },
+        "table_strict": {
+          "net": 1,
+          "mean": 0.020833333333333332,
+          "gains": 7,
+          "losses": 6
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": -1,
+          "mean": -0.020833333333333332,
+          "gains": 0,
+          "losses": 1
+        }
+      },
+      "1": {
+        "n": 24,
+        "hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 3,
+          "losses": 3
+        },
+        "strict": {
+          "net": 0,
+          "mean": 0,
+          "gains": 3,
+          "losses": 3
+        },
+        "table_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 3,
+          "losses": 3
+        },
+        "question_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "table_strict": {
+          "net": 0,
+          "mean": 0,
+          "gains": 3,
+          "losses": 3
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "3": {
+        "n": 24,
+        "hit": {
+          "net": 1,
+          "mean": 0.041666666666666664,
+          "gains": 4,
+          "losses": 3
+        },
+        "strict": {
+          "net": 2,
+          "mean": 0.08333333333333333,
+          "gains": 5,
+          "losses": 3
+        },
+        "table_hit": {
+          "net": -1,
+          "mean": -0.041666666666666664,
+          "gains": 2,
+          "losses": 3
+        },
+        "question_hit": {
+          "net": -2,
+          "mean": -0.08333333333333333,
+          "gains": 0,
+          "losses": 2
+        },
+        "table_strict": {
+          "net": 1,
+          "mean": 0.041666666666666664,
+          "gains": 4,
+          "losses": 3
+        },
+        "other_hit": {
+          "net": 0,
+          "mean": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "clean_hit": {
+          "net": -1,
+          "mean": -0.041666666666666664,
+          "gains": 0,
+          "losses": 1
+        }
+      }
+    }
+  },
+  "families": {
+    "brush": {
+      "arms": {
+        "clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "table": {
+          "n": 36,
+          "hit": 23,
+          "strict": 23,
+          "visible": 13,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "question": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other_clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      },
+      "temp_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 11,
+            "strict": 11,
+            "visible": 1,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 7,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "current_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 9,
+            "strict": 9,
+            "visible": 3,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 4,
+            "strict": 4,
+            "visible": 8,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 10,
+            "strict": 10,
+            "visible": 2,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "list_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 6,
+            "strict": 6,
+            "visible": 6,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 10,
+            "strict": 10,
+            "visible": 2,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "move_temp_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "move_current_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": -4,
+            "mean": -0.3333333333333333,
+            "gains": 0,
+            "losses": 4
+          },
+          "strict": {
+            "net": -4,
+            "mean": -0.3333333333333333,
+            "gains": 0,
+            "losses": 4
+          },
+          "table_hit": {
+            "net": -4,
+            "mean": -0.3333333333333333,
+            "gains": 0,
+            "losses": 4
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": -4,
+            "mean": -0.3333333333333333,
+            "gains": 0,
+            "losses": 4
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "strict": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": -3,
+            "mean": -0.5,
+            "gains": 0,
+            "losses": 3
+          },
+          "strict": {
+            "net": -3,
+            "mean": -0.5,
+            "gains": 0,
+            "losses": 3
+          },
+          "table_hit": {
+            "net": -3,
+            "mean": -0.5,
+            "gains": 0,
+            "losses": 3
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": -3,
+            "mean": -0.5,
+            "gains": 0,
+            "losses": 3
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "clock": {
+      "arms": {
+        "clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "table": {
+          "n": 36,
+          "hit": 17,
+          "strict": 17,
+          "visible": 19,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "question": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other_clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      },
+      "temp_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 7,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 8,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 4,
+            "strict": 4,
+            "visible": 8,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "current_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 7,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 7,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "list_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 9,
+            "strict": 9,
+            "visible": 3,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 2,
+            "strict": 2,
+            "visible": 10,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 6,
+            "strict": 6,
+            "visible": 6,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "move_temp_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 4,
+            "mean": 0.3333333333333333,
+            "gains": 4,
+            "losses": 0
+          },
+          "strict": {
+            "net": 4,
+            "mean": 0.3333333333333333,
+            "gains": 4,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 4,
+            "mean": 0.3333333333333333,
+            "gains": 4,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 4,
+            "mean": 0.3333333333333333,
+            "gains": 4,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 3,
+            "mean": 0.5,
+            "gains": 3,
+            "losses": 0
+          },
+          "strict": {
+            "net": 3,
+            "mean": 0.5,
+            "gains": 3,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 3,
+            "mean": 0.5,
+            "gains": 3,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 3,
+            "mean": 0.5,
+            "gains": 3,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "move_current_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 3,
+            "losses": 2
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 3,
+            "losses": 2
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 3,
+            "losses": 2
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 3,
+            "losses": 2
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 1,
+            "losses": 2
+          },
+          "strict": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 1,
+            "losses": 2
+          },
+          "table_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 1,
+            "losses": 2
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 1,
+            "losses": 2
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "cube": {
+      "arms": {
+        "clean": {
+          "n": 36,
+          "hit": 2,
+          "strict": 0,
+          "visible": 34,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "table": {
+          "n": 36,
+          "hit": 22,
+          "strict": 18,
+          "visible": 13,
+          "letter_ok": 36,
+          "named_ok": 34,
+          "outside": 1,
+          "in_set": 107,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "question": {
+          "n": 36,
+          "hit": 2,
+          "strict": 0,
+          "visible": 34,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other_clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      },
+      "temp_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 0,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 0,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 7,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 9,
+            "strict": 7,
+            "visible": 2,
+            "letter_ok": 12,
+            "named_ok": 11,
+            "outside": 1,
+            "in_set": 35,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 6,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 11,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 0,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 0,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "current_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 2,
+            "strict": 0,
+            "visible": 10,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 9,
+            "strict": 5,
+            "visible": 2,
+            "letter_ok": 12,
+            "named_ok": 10,
+            "outside": 1,
+            "in_set": 35,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 6,
+            "strict": 6,
+            "visible": 6,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 2,
+            "strict": 0,
+            "visible": 10,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "list_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 2,
+            "strict": 0,
+            "visible": 10,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 10,
+            "strict": 8,
+            "visible": 2,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 5,
+            "strict": 5,
+            "visible": 6,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 1,
+            "in_set": 35,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 5,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 10,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 2,
+            "strict": 0,
+            "visible": 10,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "move_temp_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "move_current_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 2,
+            "mean": 0.16666666666666666,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.08333333333333333,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": -1,
+            "mean": -0.08333333333333333,
+            "gains": 0,
+            "losses": 1
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          }
+        }
+      }
+    },
+    "shell": {
+      "arms": {
+        "clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "table": {
+          "n": 36,
+          "hit": 24,
+          "strict": 24,
+          "visible": 12,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "question": {
+          "n": 36,
+          "hit": 1,
+          "strict": 1,
+          "visible": 35,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        },
+        "other_clean": {
+          "n": 36,
+          "hit": 0,
+          "strict": 0,
+          "visible": 36,
+          "letter_ok": 36,
+          "named_ok": 36,
+          "outside": 0,
+          "in_set": 108,
+          "invalid_letter": 0,
+          "invalid_named": 0
+        }
+      },
+      "temp_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 9,
+            "strict": 9,
+            "visible": 3,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 8,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 1,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "current_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 8,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 8,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 8,
+            "strict": 8,
+            "visible": 4,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 1,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "list_pos": {
+        "clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "table": [
+          {
+            "n": 12,
+            "hit": 7,
+            "strict": 7,
+            "visible": 5,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 6,
+            "strict": 6,
+            "visible": 6,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 11,
+            "strict": 11,
+            "visible": 1,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "question": [
+          {
+            "n": 12,
+            "hit": 1,
+            "strict": 1,
+            "visible": 11,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ],
+        "other_clean": [
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          },
+          {
+            "n": 12,
+            "hit": 0,
+            "strict": 0,
+            "visible": 12,
+            "letter_ok": 12,
+            "named_ok": 12,
+            "outside": 0,
+            "in_set": 36,
+            "invalid_letter": 0,
+            "invalid_named": 0
+          }
+        ]
+      },
+      "move_temp_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "strict": {
+            "net": 3,
+            "mean": 0.25,
+            "gains": 3,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 2,
+            "mean": 0.16666666666666666,
+            "gains": 2,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.08333333333333333,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.16666666666666666,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 2,
+            "mean": 0.3333333333333333,
+            "gains": 2,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "move_current_pos": {
+        "pooled": {
+          "n": 12,
+          "hit": {
+            "net": 2,
+            "mean": 0.16666666666666666,
+            "gains": 2,
+            "losses": 0
+          },
+          "strict": {
+            "net": 2,
+            "mean": 0.16666666666666666,
+            "gains": 2,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.08333333333333333,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.08333333333333333,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "1": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "table_strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        },
+        "3": {
+          "n": 6,
+          "hit": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "strict": {
+            "net": 1,
+            "mean": 0.16666666666666666,
+            "gains": 1,
+            "losses": 0
+          },
+          "table_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "question_hit": {
+            "net": -1,
+            "mean": -0.16666666666666666,
+            "gains": 0,
+            "losses": 1
+          },
+          "table_strict": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "other_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "clean_hit": {
+            "net": 0,
+            "mean": 0,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "key": "shell-0",
+      "family": "shell",
+      "fixed": 1,
+      "current": "L",
+      "middle": "LYD",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-0",
+      "family": "shell",
+      "fixed": 3,
+      "current": "Y",
+      "middle": "DLY",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-0",
+      "family": "shell",
+      "fixed": 1,
+      "current": "Y",
+      "middle": "YLD",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": -1,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": -1,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "shell-0",
+      "family": "shell",
+      "fixed": 3,
+      "current": "L",
+      "middle": "DYL",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-1",
+      "family": "shell",
+      "fixed": 1,
+      "current": "L",
+      "middle": "LYD",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-1",
+      "family": "shell",
+      "fixed": 3,
+      "current": "Y",
+      "middle": "DLY",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-1",
+      "family": "shell",
+      "fixed": 1,
+      "current": "Y",
+      "middle": "YLD",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-1",
+      "family": "shell",
+      "fixed": 3,
+      "current": "L",
+      "middle": "DYL",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "shell-2",
+      "family": "shell",
+      "fixed": 1,
+      "current": "L",
+      "middle": "LYD",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-2",
+      "family": "shell",
+      "fixed": 3,
+      "current": "Y",
+      "middle": "DLY",
+      "edge": "LDY",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-2",
+      "family": "shell",
+      "fixed": 1,
+      "current": "Y",
+      "middle": "YLD",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "shell-2",
+      "family": "shell",
+      "fixed": 3,
+      "current": "L",
+      "middle": "DYL",
+      "edge": "YDL",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "cube-0",
+      "family": "cube",
+      "fixed": 3,
+      "current": "M",
+      "middle": "KSM",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-0",
+      "family": "cube",
+      "fixed": 3,
+      "current": "S",
+      "middle": "KMS",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-0",
+      "family": "cube",
+      "fixed": 1,
+      "current": "S",
+      "middle": "SMK",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-0",
+      "family": "cube",
+      "fixed": 1,
+      "current": "M",
+      "middle": "MSK",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-1",
+      "family": "cube",
+      "fixed": 3,
+      "current": "M",
+      "middle": "KSM",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "cube-1",
+      "family": "cube",
+      "fixed": 3,
+      "current": "S",
+      "middle": "KMS",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "cube-1",
+      "family": "cube",
+      "fixed": 1,
+      "current": "S",
+      "middle": "SMK",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-1",
+      "family": "cube",
+      "fixed": 1,
+      "current": "M",
+      "middle": "MSK",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-2",
+      "family": "cube",
+      "fixed": 3,
+      "current": "M",
+      "middle": "KSM",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-2",
+      "family": "cube",
+      "fixed": 3,
+      "current": "S",
+      "middle": "KMS",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-2",
+      "family": "cube",
+      "fixed": 1,
+      "current": "S",
+      "middle": "SMK",
+      "edge": "SKM",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "cube-2",
+      "family": "cube",
+      "fixed": 1,
+      "current": "M",
+      "middle": "MSK",
+      "edge": "MKS",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "clock-0",
+      "family": "clock",
+      "fixed": 3,
+      "current": "T",
+      "middle": "PFT",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-0",
+      "family": "clock",
+      "fixed": 1,
+      "current": "F",
+      "middle": "FTP",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "clock-0",
+      "family": "clock",
+      "fixed": 3,
+      "current": "F",
+      "middle": "PTF",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-0",
+      "family": "clock",
+      "fixed": 1,
+      "current": "T",
+      "middle": "TFP",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-1",
+      "family": "clock",
+      "fixed": 3,
+      "current": "T",
+      "middle": "PFT",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-1",
+      "family": "clock",
+      "fixed": 1,
+      "current": "F",
+      "middle": "FTP",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "clock-1",
+      "family": "clock",
+      "fixed": 3,
+      "current": "F",
+      "middle": "PTF",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "clock-1",
+      "family": "clock",
+      "fixed": 1,
+      "current": "T",
+      "middle": "TFP",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "clock-2",
+      "family": "clock",
+      "fixed": 3,
+      "current": "T",
+      "middle": "PFT",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-2",
+      "family": "clock",
+      "fixed": 1,
+      "current": "F",
+      "middle": "FTP",
+      "edge": "FPT",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-2",
+      "family": "clock",
+      "fixed": 3,
+      "current": "F",
+      "middle": "PTF",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "clock-2",
+      "family": "clock",
+      "fixed": 1,
+      "current": "T",
+      "middle": "TFP",
+      "edge": "TPF",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-0",
+      "family": "brush",
+      "fixed": 1,
+      "current": "X",
+      "middle": "XRC",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "brush-0",
+      "family": "brush",
+      "fixed": 3,
+      "current": "R",
+      "middle": "CXR",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "brush-0",
+      "family": "brush",
+      "fixed": 1,
+      "current": "R",
+      "middle": "RXC",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-0",
+      "family": "brush",
+      "fixed": 3,
+      "current": "X",
+      "middle": "CRX",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 1,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 1,
+      "clean_strict": 0,
+      "table_strict": 1,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 1
+    },
+    {
+      "key": "brush-1",
+      "family": "brush",
+      "fixed": 1,
+      "current": "X",
+      "middle": "XRC",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-1",
+      "family": "brush",
+      "fixed": 3,
+      "current": "R",
+      "middle": "CXR",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-1",
+      "family": "brush",
+      "fixed": 1,
+      "current": "R",
+      "middle": "RXC",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-1",
+      "family": "brush",
+      "fixed": 3,
+      "current": "X",
+      "middle": "CRX",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-2",
+      "family": "brush",
+      "fixed": 1,
+      "current": "X",
+      "middle": "XRC",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-2",
+      "family": "brush",
+      "fixed": 3,
+      "current": "R",
+      "middle": "CXR",
+      "edge": "XCR",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-2",
+      "family": "brush",
+      "fixed": 1,
+      "current": "R",
+      "middle": "RXC",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    },
+    {
+      "key": "brush-2",
+      "family": "brush",
+      "fixed": 3,
+      "current": "X",
+      "middle": "CRX",
+      "edge": "RCX",
+      "clean_hit": 0,
+      "table_hit": 0,
+      "question_hit": 0,
+      "other_hit": 0,
+      "other_clean_hit": 0,
+      "hit": 0,
+      "clean_strict": 0,
+      "table_strict": 0,
+      "question_strict": 0,
+      "other_strict": 0,
+      "other_clean_strict": 0,
+      "strict": 0
+    }
+  ],
+  "timing": {
+    "hit": {
+      "00": 58,
+      "10": 83,
+      "11": 3
+    },
+    "strict": {
+      "00": 62,
+      "10": 81,
+      "11": 1
+    }
+  }
+}

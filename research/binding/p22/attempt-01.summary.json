@@ -1,0 +1,88 @@
+{
+  "trace_sha256": "ec7ce50118ed377bb3b99b2484ac90ae013025dd8a42dd5d2c11f0b08175883b",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 95747.0319,
+      "io_ms": 136.3661999999997,
+      "peak": 2994289888,
+      "copies": 976
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 724,
+      "check": 12,
+      "prefill": 192,
+      "fork": 976,
+      "exposed": 8,
+      "substitution": 56,
+      "difference": 48,
+      "read": 520,
+      "colors": 104,
+      "immutable": 104,
+      "logits": 48,
+      "block": 4,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1888.7967,
+      "backend": 34.0977,
+      "load": 116.1615,
+      "prefill": 10362.8002,
+      "fork": 6057.7812,
+      "exposed": 121.5371,
+      "substitution": 1895.6803,
+      "difference": 468.4353,
+      "colors": 28.6907,
+      "immutable": 417.7902,
+      "logits": 79.76650000000001
+    },
+    "prefill_ids": 2976,
+    "score_ms": 18.7705,
+    "warmup_ms": 155.5343,
+    "read": {
+      "calls": 1203,
+      "input_count": 9256,
+      "completion_ms": 71200.4855,
+      "decode_check_ms": 230.7693,
+      "outputs": 1203,
+      "median_first": 99.18815000000001,
+      "median_completion": 129.15075000000002,
+      "caps": 0,
+      "malformed": 0
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1717.7303,
+      "decode_check_ms": 5.2362,
+      "outputs": 30,
+      "median_first": 99.1529,
+      "median_completion": 151.04045000000002,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "previous_hash": "d78f3e04249356bf0331a4a5043e2c280a0b78d6c76180d76b5f797fcfa3bf0e",
+  "totals": {
+    "repeat": 240,
+    "same_ids": 240,
+    "same_word": 240,
+    "max_logit_error": 0.0,
+    "listing": {
+      "count": 48,
+      "size": 53084160,
+      "maximum": 1.4901161193847656e-08,
+      "exact": 18
+    },
+    "table": {
+      "count": 0,
+      "size": 53084160,
+      "maximum": 0.0,
+      "exact": 48
+    }
+  }
+}

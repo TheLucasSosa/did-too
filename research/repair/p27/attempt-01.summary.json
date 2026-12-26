@@ -1,0 +1,3381 @@
+{
+  "trace_sha256": "5c18f9553be51d0e48da770308f192b576ec0b1ba70774a76494ec693d203922",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 523022.9155,
+      "io_ms": 1078.2684999999992,
+      "peak": 2726247648,
+      "copies": 4224
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 4020,
+      "check": 12,
+      "prefill": 1416,
+      "fork": 4224,
+      "select": 312,
+      "reuse": 840,
+      "policy": 312,
+      "read": 2592,
+      "colors": 648,
+      "immutable": 648,
+      "branch": 624,
+      "block": 12,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1600.4395,
+      "backend": 39.7223,
+      "load": 110.9548,
+      "prefill": 94997.157,
+      "fork": 28028.5467,
+      "select": 5.4827,
+      "reuse": 3944.8506,
+      "policy": 3273.9598,
+      "colors": 187.3745,
+      "immutable": 2819.7935
+    },
+    "prefill_ids": 21048,
+    "score_ms": 64.2994,
+    "warmup_ms": 213.8725,
+    "read": {
+      "calls": 6541,
+      "input_count": 46656,
+      "completion_ms": 380593.9752,
+      "decode_check_ms": 1207.8241,
+      "outputs": 6541,
+      "median_first": 100.54599999999999,
+      "median_completion": 146.08,
+      "caps": 0,
+      "malformed": 19
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1793.6235,
+      "decode_check_ms": 6.4807,
+      "outputs": 30,
+      "median_first": 97.78864999999999,
+      "median_completion": 155.26175,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "overall": {
+    "n": 48,
+    "avg_gap": 0.7847222222222222,
+    "wins": 39,
+    "losses": 0,
+    "fixed_position": {
+      "12": 26,
+      "13": 22,
+      "14": 30,
+      "15": 33,
+      "23": 26,
+      "24": 30,
+      "25": 31,
+      "34": 26,
+      "35": 28,
+      "45": 29
+    },
+    "arms": {
+      "none": {
+        "old": 38,
+        "real": 10,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 38,
+        "controls": 48,
+        "fixed": 0,
+        "new_error": 0,
+        "same_all": 10,
+        "same_whole": 10
+      },
+      "AB": {
+        "old": 0,
+        "real": 48,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 0,
+        "controls": 48,
+        "fixed": 38,
+        "new_error": 0,
+        "same_all": 48,
+        "same_whole": 48
+      },
+      "AC": {
+        "old": 12,
+        "real": 36,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 45,
+        "second_ok": 47,
+        "valid": 192,
+        "strict": 9,
+        "controls": 44,
+        "fixed": 26,
+        "new_error": 0,
+        "same_all": 35,
+        "same_whole": 35
+      },
+      "AD": {
+        "old": 11,
+        "real": 37,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 46,
+        "second_ok": 47,
+        "valid": 192,
+        "strict": 9,
+        "controls": 45,
+        "fixed": 27,
+        "new_error": 0,
+        "same_all": 36,
+        "same_whole": 36
+      },
+      "AE": {
+        "old": 11,
+        "real": 37,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 46,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 9,
+        "controls": 46,
+        "fixed": 27,
+        "new_error": 0,
+        "same_all": 37,
+        "same_whole": 37
+      },
+      "BC": {
+        "old": 3,
+        "real": 31,
+        "other": 1,
+        "outside": 13,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 179,
+        "strict": 3,
+        "controls": 48,
+        "fixed": 22,
+        "new_error": 1,
+        "same_all": 31,
+        "same_whole": 31
+      },
+      "BD": {
+        "old": 2,
+        "real": 30,
+        "other": 0,
+        "outside": 16,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 176,
+        "strict": 2,
+        "controls": 48,
+        "fixed": 21,
+        "new_error": 1,
+        "same_all": 30,
+        "same_whole": 30
+      },
+      "BE": {
+        "old": 2,
+        "real": 31,
+        "other": 0,
+        "outside": 15,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 177,
+        "strict": 2,
+        "controls": 48,
+        "fixed": 22,
+        "new_error": 1,
+        "same_all": 31,
+        "same_whole": 31
+      },
+      "CD": {
+        "old": 38,
+        "real": 10,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 38,
+        "controls": 48,
+        "fixed": 0,
+        "new_error": 0,
+        "same_all": 10,
+        "same_whole": 10
+      },
+      "CE": {
+        "old": 38,
+        "real": 10,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 38,
+        "controls": 48,
+        "fixed": 0,
+        "new_error": 0,
+        "same_all": 10,
+        "same_whole": 10
+      },
+      "DE": {
+        "old": 37,
+        "real": 11,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 37,
+        "controls": 48,
+        "fixed": 2,
+        "new_error": 1,
+        "same_all": 11,
+        "same_whole": 11
+      },
+      "all": {
+        "old": 0,
+        "real": 48,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 0,
+        "controls": 48,
+        "fixed": 38,
+        "new_error": 0,
+        "same_all": 48,
+        "same_whole": 48
+      },
+      "whole": {
+        "old": 0,
+        "real": 48,
+        "other": 0,
+        "outside": 0,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "second_ok": 48,
+        "valid": 192,
+        "strict": 0,
+        "controls": 48,
+        "fixed": 38,
+        "new_error": 0,
+        "same_all": 48,
+        "same_whole": 48
+      }
+    },
+    "paired": {
+      "AB-none": {
+        "old": {
+          "01": 38,
+          "00": 10
+        },
+        "strict": {
+          "01": 38,
+          "00": 10
+        },
+        "real": {
+          "10": 38,
+          "11": 10
+        }
+      },
+      "AB-AC": {
+        "old": {
+          "00": 36,
+          "01": 12
+        },
+        "strict": {
+          "00": 39,
+          "01": 9
+        },
+        "real": {
+          "11": 36,
+          "10": 12
+        }
+      },
+      "AB-AD": {
+        "old": {
+          "00": 37,
+          "01": 11
+        },
+        "strict": {
+          "00": 39,
+          "01": 9
+        },
+        "real": {
+          "11": 37,
+          "10": 11
+        }
+      },
+      "AB-AE": {
+        "old": {
+          "00": 37,
+          "01": 11
+        },
+        "strict": {
+          "00": 39,
+          "01": 9
+        },
+        "real": {
+          "11": 37,
+          "10": 11
+        }
+      },
+      "AB-BC": {
+        "old": {
+          "00": 45,
+          "01": 3
+        },
+        "strict": {
+          "00": 45,
+          "01": 3
+        },
+        "real": {
+          "11": 31,
+          "10": 17
+        }
+      },
+      "AB-BD": {
+        "old": {
+          "00": 46,
+          "01": 2
+        },
+        "strict": {
+          "00": 46,
+          "01": 2
+        },
+        "real": {
+          "11": 30,
+          "10": 18
+        }
+      },
+      "AB-BE": {
+        "old": {
+          "00": 46,
+          "01": 2
+        },
+        "strict": {
+          "00": 46,
+          "01": 2
+        },
+        "real": {
+          "11": 31,
+          "10": 17
+        }
+      },
+      "AB-CD": {
+        "old": {
+          "01": 38,
+          "00": 10
+        },
+        "strict": {
+          "01": 38,
+          "00": 10
+        },
+        "real": {
+          "10": 38,
+          "11": 10
+        }
+      },
+      "AB-CE": {
+        "old": {
+          "01": 38,
+          "00": 10
+        },
+        "strict": {
+          "01": 38,
+          "00": 10
+        },
+        "real": {
+          "10": 38,
+          "11": 10
+        }
+      },
+      "AB-DE": {
+        "old": {
+          "01": 37,
+          "00": 11
+        },
+        "strict": {
+          "01": 37,
+          "00": 11
+        },
+        "real": {
+          "10": 37,
+          "11": 11
+        }
+      },
+      "AB-all": {
+        "old": {
+          "00": 48
+        },
+        "strict": {
+          "00": 48
+        },
+        "real": {
+          "11": 48
+        }
+      },
+      "AB-whole": {
+        "old": {
+          "00": 48
+        },
+        "strict": {
+          "00": 48
+        },
+        "real": {
+          "11": 48
+        }
+      },
+      "all-whole": {
+        "old": {
+          "00": 48
+        },
+        "strict": {
+          "00": 48
+        },
+        "real": {
+          "11": 48
+        }
+      }
+    }
+  },
+  "families": {
+    "ball": {
+      "n": 12,
+      "avg_gap": 0.7777777777777778,
+      "wins": 10,
+      "losses": 0,
+      "fixed_position": {
+        "12": 6,
+        "13": 5,
+        "14": 6,
+        "15": 8,
+        "23": 7,
+        "24": 7,
+        "25": 8,
+        "34": 7,
+        "35": 7,
+        "45": 7
+      },
+      "arms": {
+        "none": {
+          "old": 9,
+          "real": 3,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 9,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 3,
+          "same_whole": 3
+        },
+        "AB": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "AC": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 7,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "AD": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 7,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "AE": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 7,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BC": {
+          "old": 0,
+          "real": 6,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 42,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 3,
+          "new_error": 0,
+          "same_all": 6,
+          "same_whole": 6
+        },
+        "BD": {
+          "old": 0,
+          "real": 5,
+          "other": 0,
+          "outside": 7,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 41,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 2,
+          "new_error": 0,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "BE": {
+          "old": 0,
+          "real": 7,
+          "other": 0,
+          "outside": 5,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 43,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 4,
+          "new_error": 0,
+          "same_all": 7,
+          "same_whole": 7
+        },
+        "CD": {
+          "old": 9,
+          "real": 3,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 9,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 3,
+          "same_whole": 3
+        },
+        "CE": {
+          "old": 9,
+          "real": 3,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 9,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 3,
+          "same_whole": 3
+        },
+        "DE": {
+          "old": 10,
+          "real": 2,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 10,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 1,
+          "same_all": 2,
+          "same_whole": 2
+        },
+        "all": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "whole": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 9,
+            "00": 3
+          },
+          "strict": {
+            "01": 9,
+            "00": 3
+          },
+          "real": {
+            "10": 9,
+            "11": 3
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 6,
+            "10": 6
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 5,
+            "10": 7
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 7,
+            "10": 5
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 9,
+            "00": 3
+          },
+          "strict": {
+            "01": 9,
+            "00": 3
+          },
+          "real": {
+            "10": 9,
+            "11": 3
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 9,
+            "00": 3
+          },
+          "strict": {
+            "01": 9,
+            "00": 3
+          },
+          "real": {
+            "10": 9,
+            "11": 3
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 10,
+            "00": 2
+          },
+          "strict": {
+            "01": 10,
+            "00": 2
+          },
+          "real": {
+            "10": 10,
+            "11": 2
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        }
+      }
+    },
+    "plate": {
+      "n": 12,
+      "avg_gap": 0.8611111111111112,
+      "wins": 11,
+      "losses": 0,
+      "fixed_position": {
+        "12": 7,
+        "13": 7,
+        "14": 8,
+        "15": 10,
+        "23": 8,
+        "24": 8,
+        "25": 9,
+        "34": 7,
+        "35": 8,
+        "45": 7
+      },
+      "arms": {
+        "none": {
+          "old": 11,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 11,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "AB": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "AC": {
+          "old": 3,
+          "real": 9,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 3,
+          "controls": 12,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "AD": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "AE": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BC": {
+          "old": 1,
+          "real": 11,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 1,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 11,
+          "same_whole": 11
+        },
+        "BD": {
+          "old": 1,
+          "real": 11,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 1,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 11,
+          "same_whole": 11
+        },
+        "BE": {
+          "old": 1,
+          "real": 11,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 1,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 11,
+          "same_whole": 11
+        },
+        "CD": {
+          "old": 11,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 11,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "CE": {
+          "old": 11,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 11,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "DE": {
+          "old": 9,
+          "real": 3,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 9,
+          "controls": 12,
+          "fixed": 2,
+          "new_error": 0,
+          "same_all": 3,
+          "same_whole": 3
+        },
+        "all": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "whole": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 11,
+            "00": 1
+          },
+          "strict": {
+            "01": 11,
+            "00": 1
+          },
+          "real": {
+            "10": 11,
+            "11": 1
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "01": 3,
+            "00": 9
+          },
+          "strict": {
+            "01": 3,
+            "00": 9
+          },
+          "real": {
+            "10": 3,
+            "11": 9
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "01": 2,
+            "00": 10
+          },
+          "strict": {
+            "01": 2,
+            "00": 10
+          },
+          "real": {
+            "10": 2,
+            "11": 10
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "01": 2,
+            "00": 10
+          },
+          "strict": {
+            "01": 2,
+            "00": 10
+          },
+          "real": {
+            "10": 2,
+            "11": 10
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 11,
+            "01": 1
+          },
+          "strict": {
+            "00": 11,
+            "01": 1
+          },
+          "real": {
+            "11": 11,
+            "10": 1
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 11,
+            "01": 1
+          },
+          "strict": {
+            "00": 11,
+            "01": 1
+          },
+          "real": {
+            "11": 11,
+            "10": 1
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 11,
+            "01": 1
+          },
+          "strict": {
+            "00": 11,
+            "01": 1
+          },
+          "real": {
+            "11": 11,
+            "10": 1
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 11,
+            "00": 1
+          },
+          "strict": {
+            "01": 11,
+            "00": 1
+          },
+          "real": {
+            "10": 11,
+            "11": 1
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 11,
+            "00": 1
+          },
+          "strict": {
+            "01": 11,
+            "00": 1
+          },
+          "real": {
+            "10": 11,
+            "11": 1
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 9,
+            "00": 3
+          },
+          "strict": {
+            "01": 9,
+            "00": 3
+          },
+          "real": {
+            "10": 9,
+            "11": 3
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        }
+      }
+    },
+    "shell": {
+      "n": 12,
+      "avg_gap": 0.8333333333333334,
+      "wins": 10,
+      "losses": 0,
+      "fixed_position": {
+        "12": 5,
+        "13": 2,
+        "14": 6,
+        "15": 5,
+        "23": 3,
+        "24": 7,
+        "25": 6,
+        "34": 4,
+        "35": 5,
+        "45": 7
+      },
+      "arms": {
+        "none": {
+          "old": 10,
+          "real": 2,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 10,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 2,
+          "same_whole": 2
+        },
+        "AB": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "AC": {
+          "old": 5,
+          "real": 7,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 9,
+          "second_ok": 11,
+          "valid": 48,
+          "strict": 2,
+          "controls": 8,
+          "fixed": 5,
+          "new_error": 0,
+          "same_all": 6,
+          "same_whole": 6
+        },
+        "AD": {
+          "old": 5,
+          "real": 7,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 10,
+          "second_ok": 11,
+          "valid": 48,
+          "strict": 3,
+          "controls": 9,
+          "fixed": 5,
+          "new_error": 0,
+          "same_all": 6,
+          "same_whole": 6
+        },
+        "AE": {
+          "old": 5,
+          "real": 7,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 10,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 3,
+          "controls": 10,
+          "fixed": 5,
+          "new_error": 0,
+          "same_all": 7,
+          "same_whole": 7
+        },
+        "BC": {
+          "old": 0,
+          "real": 4,
+          "other": 1,
+          "outside": 7,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 41,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 3,
+          "new_error": 1,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "BD": {
+          "old": 0,
+          "real": 4,
+          "other": 0,
+          "outside": 8,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 40,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 3,
+          "new_error": 1,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "BE": {
+          "old": 0,
+          "real": 3,
+          "other": 0,
+          "outside": 9,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 39,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 2,
+          "new_error": 1,
+          "same_all": 3,
+          "same_whole": 3
+        },
+        "CD": {
+          "old": 10,
+          "real": 2,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 10,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 2,
+          "same_whole": 2
+        },
+        "CE": {
+          "old": 10,
+          "real": 2,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 10,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 2,
+          "same_whole": 2
+        },
+        "DE": {
+          "old": 10,
+          "real": 2,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 10,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 2,
+          "same_whole": 2
+        },
+        "all": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "whole": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "00": 2,
+            "01": 10
+          },
+          "strict": {
+            "00": 2,
+            "01": 10
+          },
+          "real": {
+            "11": 2,
+            "10": 10
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "00": 7,
+            "01": 5
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 7,
+            "10": 5
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "00": 7,
+            "01": 5
+          },
+          "strict": {
+            "00": 9,
+            "01": 3
+          },
+          "real": {
+            "11": 7,
+            "10": 5
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "00": 7,
+            "01": 5
+          },
+          "strict": {
+            "00": 9,
+            "01": 3
+          },
+          "real": {
+            "11": 7,
+            "10": 5
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 4,
+            "10": 8
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 4,
+            "10": 8
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 3,
+            "10": 9
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "00": 2,
+            "01": 10
+          },
+          "strict": {
+            "00": 2,
+            "01": 10
+          },
+          "real": {
+            "11": 2,
+            "10": 10
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "00": 2,
+            "01": 10
+          },
+          "strict": {
+            "00": 2,
+            "01": 10
+          },
+          "real": {
+            "11": 2,
+            "10": 10
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "00": 2,
+            "01": 10
+          },
+          "strict": {
+            "00": 2,
+            "01": 10
+          },
+          "real": {
+            "11": 2,
+            "10": 10
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        }
+      }
+    },
+    "wheel": {
+      "n": 12,
+      "avg_gap": 0.6666666666666666,
+      "wins": 8,
+      "losses": 0,
+      "fixed_position": {
+        "12": 8,
+        "13": 8,
+        "14": 10,
+        "15": 10,
+        "23": 8,
+        "24": 8,
+        "25": 8,
+        "34": 8,
+        "35": 8,
+        "45": 8
+      },
+      "arms": {
+        "none": {
+          "old": 8,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 8,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "AB": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "AC": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "AD": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "AE": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BC": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 2,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BD": {
+          "old": 1,
+          "real": 10,
+          "other": 0,
+          "outside": 1,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 47,
+          "strict": 1,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BE": {
+          "old": 1,
+          "real": 10,
+          "other": 0,
+          "outside": 1,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 47,
+          "strict": 1,
+          "controls": 12,
+          "fixed": 6,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "CD": {
+          "old": 8,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 8,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "CE": {
+          "old": 8,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 8,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "DE": {
+          "old": 8,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 8,
+          "controls": 12,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "all": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "whole": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "second_ok": 12,
+          "valid": 48,
+          "strict": 0,
+          "controls": 12,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 8,
+            "00": 4
+          },
+          "strict": {
+            "01": 8,
+            "00": 4
+          },
+          "real": {
+            "10": 8,
+            "11": 4
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 10,
+            "01": 2
+          },
+          "strict": {
+            "00": 10,
+            "01": 2
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 11,
+            "01": 1
+          },
+          "strict": {
+            "00": 11,
+            "01": 1
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 11,
+            "01": 1
+          },
+          "strict": {
+            "00": 11,
+            "01": 1
+          },
+          "real": {
+            "11": 10,
+            "10": 2
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 8,
+            "00": 4
+          },
+          "strict": {
+            "01": 8,
+            "00": 4
+          },
+          "real": {
+            "10": 8,
+            "11": 4
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 8,
+            "00": 4
+          },
+          "strict": {
+            "01": 8,
+            "00": 4
+          },
+          "real": {
+            "10": 8,
+            "11": 4
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 8,
+            "00": 4
+          },
+          "strict": {
+            "01": 8,
+            "00": 4
+          },
+          "real": {
+            "10": 8,
+            "11": 4
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 12
+          },
+          "strict": {
+            "00": 12
+          },
+          "real": {
+            "11": 12
+          }
+        }
+      }
+    }
+  },
+  "layouts": {
+    "0": {
+      "n": 16,
+      "avg_gap": 0.7291666666666666,
+      "wins": 12,
+      "losses": 0,
+      "fixed_position": {
+        "12": 16,
+        "13": 11,
+        "14": 11,
+        "15": 12,
+        "23": 15,
+        "24": 15,
+        "25": 15,
+        "34": 4,
+        "35": 4,
+        "45": 5
+      },
+      "arms": {
+        "none": {
+          "old": 12,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 12,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "AB": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 12,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "AC": {
+          "old": 2,
+          "real": 14,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 16,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 14,
+          "same_whole": 14
+        },
+        "AD": {
+          "old": 2,
+          "real": 14,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 16,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 14,
+          "same_whole": 14
+        },
+        "AE": {
+          "old": 2,
+          "real": 14,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 16,
+          "fixed": 10,
+          "new_error": 0,
+          "same_all": 14,
+          "same_whole": 14
+        },
+        "BC": {
+          "old": 0,
+          "real": 12,
+          "other": 1,
+          "outside": 3,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 61,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "BD": {
+          "old": 0,
+          "real": 12,
+          "other": 0,
+          "outside": 4,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 60,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 12,
+          "same_whole": 12
+        },
+        "BE": {
+          "old": 0,
+          "real": 13,
+          "other": 0,
+          "outside": 3,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 61,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 13,
+          "same_whole": 13
+        },
+        "CD": {
+          "old": 12,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 12,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "CE": {
+          "old": 12,
+          "real": 4,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 12,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 4,
+          "same_whole": 4
+        },
+        "DE": {
+          "old": 11,
+          "real": 5,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 11,
+          "controls": 16,
+          "fixed": 1,
+          "new_error": 0,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "all": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 12,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "whole": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 12,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 12,
+            "00": 4
+          },
+          "strict": {
+            "01": 12,
+            "00": 4
+          },
+          "real": {
+            "10": 12,
+            "11": 4
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "00": 14,
+            "01": 2
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 14,
+            "10": 2
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "00": 14,
+            "01": 2
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 14,
+            "10": 2
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "00": 14,
+            "01": 2
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 14,
+            "10": 2
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 12,
+            "10": 4
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 12,
+            "10": 4
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 13,
+            "10": 3
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 12,
+            "00": 4
+          },
+          "strict": {
+            "01": 12,
+            "00": 4
+          },
+          "real": {
+            "10": 12,
+            "11": 4
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 12,
+            "00": 4
+          },
+          "strict": {
+            "01": 12,
+            "00": 4
+          },
+          "real": {
+            "10": 12,
+            "11": 4
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 11,
+            "00": 5
+          },
+          "strict": {
+            "01": 11,
+            "00": 5
+          },
+          "real": {
+            "10": 11,
+            "11": 5
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        }
+      }
+    },
+    "1": {
+      "n": 16,
+      "avg_gap": 0.9375,
+      "wins": 15,
+      "losses": 0,
+      "fixed_position": {
+        "45": 16,
+        "14": 10,
+        "24": 11,
+        "34": 11,
+        "15": 9,
+        "25": 8,
+        "35": 8,
+        "12": 1,
+        "13": 1,
+        "23": 1
+      },
+      "arms": {
+        "none": {
+          "old": 15,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 15,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "AB": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 15,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "AC": {
+          "old": 7,
+          "real": 9,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 14,
+          "second_ok": 15,
+          "valid": 64,
+          "strict": 5,
+          "controls": 13,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 8,
+          "same_whole": 8
+        },
+        "AD": {
+          "old": 6,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 15,
+          "second_ok": 15,
+          "valid": 64,
+          "strict": 5,
+          "controls": 14,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "AE": {
+          "old": 6,
+          "real": 10,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 15,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 5,
+          "controls": 15,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BC": {
+          "old": 2,
+          "real": 10,
+          "other": 0,
+          "outside": 4,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 60,
+          "strict": 2,
+          "controls": 16,
+          "fixed": 9,
+          "new_error": 0,
+          "same_all": 10,
+          "same_whole": 10
+        },
+        "BD": {
+          "old": 1,
+          "real": 9,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 58,
+          "strict": 1,
+          "controls": 16,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "BE": {
+          "old": 1,
+          "real": 9,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 58,
+          "strict": 1,
+          "controls": 16,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "CD": {
+          "old": 15,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 15,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "CE": {
+          "old": 15,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 15,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "DE": {
+          "old": 15,
+          "real": 1,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 15,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 1,
+          "same_whole": 1
+        },
+        "all": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 15,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "whole": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 15,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 15,
+            "00": 1
+          },
+          "strict": {
+            "01": 15,
+            "00": 1
+          },
+          "real": {
+            "10": 15,
+            "11": 1
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "01": 7,
+            "00": 9
+          },
+          "strict": {
+            "01": 5,
+            "00": 11
+          },
+          "real": {
+            "10": 7,
+            "11": 9
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "01": 6,
+            "00": 10
+          },
+          "strict": {
+            "01": 5,
+            "00": 11
+          },
+          "real": {
+            "10": 6,
+            "11": 10
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "01": 6,
+            "00": 10
+          },
+          "strict": {
+            "01": 5,
+            "00": 11
+          },
+          "real": {
+            "10": 6,
+            "11": 10
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "01": 2,
+            "00": 14
+          },
+          "strict": {
+            "01": 2,
+            "00": 14
+          },
+          "real": {
+            "10": 6,
+            "11": 10
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "01": 1,
+            "00": 15
+          },
+          "strict": {
+            "01": 1,
+            "00": 15
+          },
+          "real": {
+            "10": 7,
+            "11": 9
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "01": 1,
+            "00": 15
+          },
+          "strict": {
+            "01": 1,
+            "00": 15
+          },
+          "real": {
+            "10": 7,
+            "11": 9
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 15,
+            "00": 1
+          },
+          "strict": {
+            "01": 15,
+            "00": 1
+          },
+          "real": {
+            "10": 15,
+            "11": 1
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 15,
+            "00": 1
+          },
+          "strict": {
+            "01": 15,
+            "00": 1
+          },
+          "real": {
+            "10": 15,
+            "11": 1
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 15,
+            "00": 1
+          },
+          "strict": {
+            "01": 15,
+            "00": 1
+          },
+          "real": {
+            "10": 15,
+            "11": 1
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        }
+      }
+    },
+    "2": {
+      "n": 16,
+      "avg_gap": 0.6875,
+      "wins": 12,
+      "losses": 0,
+      "fixed_position": {
+        "13": 10,
+        "12": 9,
+        "14": 9,
+        "15": 12,
+        "23": 10,
+        "34": 11,
+        "35": 16,
+        "24": 4,
+        "25": 8,
+        "45": 8
+      },
+      "arms": {
+        "none": {
+          "old": 11,
+          "real": 5,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 11,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "AB": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "AC": {
+          "old": 3,
+          "real": 13,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 15,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 15,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 13,
+          "same_whole": 13
+        },
+        "AD": {
+          "old": 3,
+          "real": 13,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 15,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 15,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 13,
+          "same_whole": 13
+        },
+        "AE": {
+          "old": 3,
+          "real": 13,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 15,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 2,
+          "controls": 15,
+          "fixed": 8,
+          "new_error": 0,
+          "same_all": 13,
+          "same_whole": 13
+        },
+        "BC": {
+          "old": 1,
+          "real": 9,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 58,
+          "strict": 1,
+          "controls": 16,
+          "fixed": 5,
+          "new_error": 1,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "BD": {
+          "old": 1,
+          "real": 9,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 58,
+          "strict": 1,
+          "controls": 16,
+          "fixed": 5,
+          "new_error": 1,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "BE": {
+          "old": 1,
+          "real": 9,
+          "other": 0,
+          "outside": 6,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 58,
+          "strict": 1,
+          "controls": 16,
+          "fixed": 5,
+          "new_error": 1,
+          "same_all": 9,
+          "same_whole": 9
+        },
+        "CD": {
+          "old": 11,
+          "real": 5,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 11,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "CE": {
+          "old": 11,
+          "real": 5,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 11,
+          "controls": 16,
+          "fixed": 0,
+          "new_error": 0,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "DE": {
+          "old": 11,
+          "real": 5,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 11,
+          "controls": 16,
+          "fixed": 1,
+          "new_error": 1,
+          "same_all": 5,
+          "same_whole": 5
+        },
+        "all": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        },
+        "whole": {
+          "old": 0,
+          "real": 16,
+          "other": 0,
+          "outside": 0,
+          "letter_ok": 16,
+          "named_ok": 16,
+          "second_ok": 16,
+          "valid": 64,
+          "strict": 0,
+          "controls": 16,
+          "fixed": 11,
+          "new_error": 0,
+          "same_all": 16,
+          "same_whole": 16
+        }
+      },
+      "paired": {
+        "AB-none": {
+          "old": {
+            "01": 11,
+            "00": 5
+          },
+          "strict": {
+            "01": 11,
+            "00": 5
+          },
+          "real": {
+            "10": 11,
+            "11": 5
+          }
+        },
+        "AB-AC": {
+          "old": {
+            "00": 13,
+            "01": 3
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 13,
+            "10": 3
+          }
+        },
+        "AB-AD": {
+          "old": {
+            "00": 13,
+            "01": 3
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 13,
+            "10": 3
+          }
+        },
+        "AB-AE": {
+          "old": {
+            "00": 13,
+            "01": 3
+          },
+          "strict": {
+            "00": 14,
+            "01": 2
+          },
+          "real": {
+            "11": 13,
+            "10": 3
+          }
+        },
+        "AB-BC": {
+          "old": {
+            "00": 15,
+            "01": 1
+          },
+          "strict": {
+            "00": 15,
+            "01": 1
+          },
+          "real": {
+            "11": 9,
+            "10": 7
+          }
+        },
+        "AB-BD": {
+          "old": {
+            "00": 15,
+            "01": 1
+          },
+          "strict": {
+            "00": 15,
+            "01": 1
+          },
+          "real": {
+            "11": 9,
+            "10": 7
+          }
+        },
+        "AB-BE": {
+          "old": {
+            "00": 15,
+            "01": 1
+          },
+          "strict": {
+            "00": 15,
+            "01": 1
+          },
+          "real": {
+            "11": 9,
+            "10": 7
+          }
+        },
+        "AB-CD": {
+          "old": {
+            "01": 11,
+            "00": 5
+          },
+          "strict": {
+            "01": 11,
+            "00": 5
+          },
+          "real": {
+            "10": 11,
+            "11": 5
+          }
+        },
+        "AB-CE": {
+          "old": {
+            "01": 11,
+            "00": 5
+          },
+          "strict": {
+            "01": 11,
+            "00": 5
+          },
+          "real": {
+            "10": 11,
+            "11": 5
+          }
+        },
+        "AB-DE": {
+          "old": {
+            "01": 11,
+            "00": 5
+          },
+          "strict": {
+            "01": 11,
+            "00": 5
+          },
+          "real": {
+            "10": 11,
+            "11": 5
+          }
+        },
+        "AB-all": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "AB-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        },
+        "all-whole": {
+          "old": {
+            "00": 16
+          },
+          "strict": {
+            "00": 16
+          },
+          "real": {
+            "11": 16
+          }
+        }
+      }
+    }
+  },
+  "timing": {
+    "none": {
+      "median_policy_ms": 43.2886,
+      "median_table_and_four_questions_ms": 734.3081500000001,
+      "selection_ms": 0.43679999999999997,
+      "reused_ms": 512.18,
+      "replay_ms": 0
+    },
+    "AB": {
+      "median_policy_ms": 98.25965,
+      "median_table_and_four_questions_ms": 744.1223500000001,
+      "selection_ms": 0.4177,
+      "reused_ms": 333.193,
+      "replay_ms": 1589.8886
+    },
+    "AC": {
+      "median_policy_ms": 98.1748,
+      "median_table_and_four_questions_ms": 732.1421,
+      "selection_ms": 0.4046,
+      "reused_ms": 337.784,
+      "replay_ms": 1592.4067
+    },
+    "AD": {
+      "median_policy_ms": 97.7663,
+      "median_table_and_four_questions_ms": 736.0481,
+      "selection_ms": 0.43,
+      "reused_ms": 338.6504,
+      "replay_ms": 1582.4961
+    },
+    "AE": {
+      "median_policy_ms": 97.79225,
+      "median_table_and_four_questions_ms": 734.47375,
+      "selection_ms": 0.4371,
+      "reused_ms": 345.7566,
+      "replay_ms": 1579.9006
+    },
+    "BC": {
+      "median_policy_ms": 98.04175000000001,
+      "median_table_and_four_questions_ms": 730.4268,
+      "selection_ms": 0.41659999999999997,
+      "reused_ms": 343.0836,
+      "replay_ms": 1591.2422
+    },
+    "BD": {
+      "median_policy_ms": 97.90235000000001,
+      "median_table_and_four_questions_ms": 743.477,
+      "selection_ms": 0.4335,
+      "reused_ms": 354.8618,
+      "replay_ms": 1583.8165999999999
+    },
+    "BE": {
+      "median_policy_ms": 97.7704,
+      "median_table_and_four_questions_ms": 729.052,
+      "selection_ms": 0.4337,
+      "reused_ms": 335.3711,
+      "replay_ms": 1570.0067999999999
+    },
+    "CD": {
+      "median_policy_ms": 97.97465,
+      "median_table_and_four_questions_ms": 743.2906499999999,
+      "selection_ms": 0.4262,
+      "reused_ms": 356.1325,
+      "replay_ms": 1604.7262
+    },
+    "CE": {
+      "median_policy_ms": 98.4864,
+      "median_table_and_four_questions_ms": 733.6616,
+      "selection_ms": 0.4116,
+      "reused_ms": 347.3996,
+      "replay_ms": 1586.7887
+    },
+    "DE": {
+      "median_policy_ms": 97.08795,
+      "median_table_and_four_questions_ms": 744.69165,
+      "selection_ms": 0.4315,
+      "reused_ms": 340.438,
+      "replay_ms": 1573.0996
+    },
+    "all": {
+      "median_policy_ms": 182.59085,
+      "median_table_and_four_questions_ms": 748.7630999999999,
+      "selection_ms": 0.3896,
+      "reused_ms": 0,
+      "replay_ms": 4051.8089
+    },
+    "whole": {
+      "median_policy_ms": 113.69385,
+      "median_table_and_four_questions_ms": 741.7314,
+      "selection_ms": 0.4138,
+      "reused_ms": 0,
+      "replay_ms": 2464.0309
+    }
+  },
+  "AB_minus_all": {
+    "median_ms": -85.95635000000001,
+    "slower": 0,
+    "n": 24
+  },
+  "AB_minus_whole": {
+    "median_ms": -17.216500000000003,
+    "slower": 0,
+    "n": 24
+  }
+}
