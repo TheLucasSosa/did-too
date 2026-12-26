@@ -1,0 +1,695 @@
+{
+  "checks": [
+    {
+      "arm": "dense",
+      "q": "id_first",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "city_first",
+      "passed": false,
+      "counts": {
+        "correct": 42,
+        "malformed": 4,
+        "correct_id_wrong_city": 2
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "id",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "city",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "current",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "a",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "dense",
+      "q": "b",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "id_first",
+      "passed": true,
+      "counts": {
+        "correct": 33,
+        "correct_id_wrong_city": 15
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "city_first",
+      "passed": true,
+      "counts": {
+        "correct_id_wrong_city": 22,
+        "correct": 9,
+        "consistent_wrong": 14,
+        "malformed": 2,
+        "other_mismatch": 1
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "id",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "city",
+      "passed": true,
+      "counts": {
+        "wrong_city": 44,
+        "correct": 4
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "current",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "a",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "stale",
+      "q": "b",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "id_first",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "city_first",
+      "passed": true,
+      "counts": {
+        "correct": 43,
+        "malformed": 2,
+        "correct_id_wrong_city": 3
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "id",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "city",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "current",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "a",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    },
+    {
+      "arm": "repair",
+      "q": "b",
+      "passed": true,
+      "counts": {
+        "correct": 48
+      }
+    }
+  ],
+  "stats": [
+    {
+      "arm": "dense",
+      "q": "id_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 24,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "dense",
+      "q": "city_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 1,
+      "strict": 0,
+      "both_right": 21,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 42
+    },
+    {
+      "arm": "dense",
+      "q": "city",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "dense",
+      "q": "lookup",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "stale",
+      "q": "id_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 24,
+      "predicted": 3,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 2,
+      "both_right": 12,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 2,
+        "trip": 0
+      },
+      "right": 33
+    },
+    {
+      "arm": "stale",
+      "q": "city_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 7,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 6,
+      "both_right": 1,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 2,
+        "trip": 4
+      },
+      "right": 9
+    },
+    {
+      "arm": "stale",
+      "q": "city",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 20,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 17,
+      "both_right": 0,
+      "by_family": {
+        "flight": 5,
+        "route": 5,
+        "tour": 3,
+        "trip": 4
+      },
+      "right": 4
+    },
+    {
+      "arm": "stale",
+      "q": "lookup",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "repair",
+      "q": "id_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 24,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "repair",
+      "q": "city_first",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 1,
+      "strict": 0,
+      "both_right": 20,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 43
+    },
+    {
+      "arm": "repair",
+      "q": "city",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    },
+    {
+      "arm": "repair",
+      "q": "lookup",
+      "clean": 21,
+      "direct": 24,
+      "same_prefix": 0,
+      "predicted": 0,
+      "reverse": 0,
+      "common_error": 0,
+      "strict": 0,
+      "both_right": 24,
+      "by_family": {
+        "flight": 0,
+        "route": 0,
+        "tour": 0,
+        "trip": 0
+      },
+      "right": 48
+    }
+  ],
+  "failures": [
+    {
+      "arm": "dense",
+      "q": "city_first",
+      "passed": false,
+      "counts": {
+        "correct": 42,
+        "malformed": 4,
+        "correct_id_wrong_city": 2
+      }
+    }
+  ],
+  "decision": "inconclusive",
+  "events": {
+    "start": 1,
+    "verified": 1,
+    "backend": 1,
+    "load": 1,
+    "attempt": 1716,
+    "check": 12,
+    "begin": 8,
+    "mask": 17,
+    "prefill": 696,
+    "copy": 1040,
+    "answer": 1008,
+    "reuse": 672,
+    "end": 8,
+    "complete": 1
+  },
+  "timing": [
+    {
+      "arm": "dense",
+      "q": "id_first",
+      "fresh": 65.0,
+      "calls": 4.0,
+      "serial": 4.0,
+      "first_total_ms": 285.59495000000004,
+      "stop_total_ms": 377.631,
+      "finished_ms": 378.04589999999996,
+      "checked_ms": 381.34785,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "dense",
+      "q": "city_first",
+      "fresh": 65.0,
+      "calls": 5.0,
+      "serial": 5.0,
+      "first_total_ms": 286.061,
+      "stop_total_ms": 392.6852,
+      "finished_ms": 393.11045,
+      "checked_ms": 397.80634999999995,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "dense",
+      "q": "id",
+      "fresh": 60.0,
+      "calls": 2.0,
+      "serial": 2.0,
+      "first_total_ms": 197.99540000000002,
+      "stop_total_ms": 223.56195000000002,
+      "finished_ms": 223.88060000000002,
+      "checked_ms": 225.99725,
+      "lookup_ms": 0.00155
+    },
+    {
+      "arm": "dense",
+      "q": "city",
+      "fresh": 60.0,
+      "calls": 3.0,
+      "serial": 3.0,
+      "first_total_ms": 199.22045,
+      "stop_total_ms": 251.42905,
+      "finished_ms": 251.73575,
+      "checked_ms": 253.45585,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "dense",
+      "q": "current",
+      "fresh": 58.0,
+      "calls": 3.0,
+      "serial": 3.0,
+      "first_total_ms": 198.64100000000002,
+      "stop_total_ms": 249.2939,
+      "finished_ms": 249.60500000000002,
+      "checked_ms": 251.21335,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "dense",
+      "q": "a",
+      "fresh": 58.0,
+      "calls": 3.0,
+      "serial": 3.0,
+      "first_total_ms": 198.63774999999998,
+      "stop_total_ms": 249.32565,
+      "finished_ms": 249.63465000000002,
+      "checked_ms": 251.3881,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "dense",
+      "q": "b",
+      "fresh": 58.0,
+      "calls": 3.0,
+      "serial": 3.0,
+      "first_total_ms": 198.32635,
+      "stop_total_ms": 253.90515,
+      "finished_ms": 254.3213,
+      "checked_ms": 259.08050000000003,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "id_first",
+      "fresh": 50.0,
+      "calls": 4.0,
+      "serial": 5.0,
+      "first_total_ms": 225.11950000000002,
+      "stop_total_ms": 312.32009999999997,
+      "finished_ms": 312.88905,
+      "checked_ms": 322.28345,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "city_first",
+      "fresh": 50.0,
+      "calls": 4.0,
+      "serial": 5.0,
+      "first_total_ms": 223.66935,
+      "stop_total_ms": 318.51905,
+      "finished_ms": 318.94304999999997,
+      "checked_ms": 326.02639999999997,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "id",
+      "fresh": 45.0,
+      "calls": 2.0,
+      "serial": 3.0,
+      "first_total_ms": 223.87555,
+      "stop_total_ms": 248.993,
+      "finished_ms": 249.30865,
+      "checked_ms": 252.5668,
+      "lookup_ms": 0.0015999999999999999
+    },
+    {
+      "arm": "stale",
+      "q": "city",
+      "fresh": 45.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 224.88365,
+      "stop_total_ms": 275.1883,
+      "finished_ms": 275.5256,
+      "checked_ms": 278.69849999999997,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "current",
+      "fresh": 43.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 222.37644999999998,
+      "stop_total_ms": 272.87874999999997,
+      "finished_ms": 273.20235,
+      "checked_ms": 276.41505,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "a",
+      "fresh": 43.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 222.62385,
+      "stop_total_ms": 273.678,
+      "finished_ms": 273.99739999999997,
+      "checked_ms": 277.22625,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "stale",
+      "q": "b",
+      "fresh": 43.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 224.38385,
+      "stop_total_ms": 276.91970000000003,
+      "finished_ms": 277.2396,
+      "checked_ms": 280.8832,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "id_first",
+      "fresh": 60.0,
+      "calls": 5.0,
+      "serial": 6.0,
+      "first_total_ms": 239.57909999999998,
+      "stop_total_ms": 333.29640000000006,
+      "finished_ms": 333.75345,
+      "checked_ms": 341.9338,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "city_first",
+      "fresh": 60.0,
+      "calls": 5.0,
+      "serial": 6.0,
+      "first_total_ms": 236.7054,
+      "stop_total_ms": 344.2761,
+      "finished_ms": 344.66205,
+      "checked_ms": 349.12095,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "id",
+      "fresh": 55.0,
+      "calls": 2.0,
+      "serial": 3.0,
+      "first_total_ms": 237.4374,
+      "stop_total_ms": 266.1828,
+      "finished_ms": 266.57915,
+      "checked_ms": 271.1228,
+      "lookup_ms": 0.0015999999999999999
+    },
+    {
+      "arm": "repair",
+      "q": "city",
+      "fresh": 55.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 237.6155,
+      "stop_total_ms": 292.87080000000003,
+      "finished_ms": 293.17449999999997,
+      "checked_ms": 298.88355,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "current",
+      "fresh": 53.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 238.56650000000002,
+      "stop_total_ms": 292.3705,
+      "finished_ms": 292.68245,
+      "checked_ms": 296.1528,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "a",
+      "fresh": 53.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 234.3997,
+      "stop_total_ms": 291.97925,
+      "finished_ms": 292.3714,
+      "checked_ms": 297.67095,
+      "lookup_ms": 0.0
+    },
+    {
+      "arm": "repair",
+      "q": "b",
+      "fresh": 53.0,
+      "calls": 3.0,
+      "serial": 4.0,
+      "first_total_ms": 237.3954,
+      "stop_total_ms": 292.20124999999996,
+      "finished_ms": 292.50315,
+      "checked_ms": 298.654,
+      "lookup_ms": 0.0
+    }
+  ]
+}

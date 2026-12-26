@@ -10,7 +10,7 @@ TOPICS = {
     "retrieval": range(8, 13),
     "ordering": range(13, 16),
     "binding": range(16, 24),
-    "repair": range(24, 32),
+    "repair": range(24, 34),
 }
 PILOTS = {f"p{i:02d}": ROOT / topic / f"p{i:02d}"
           for topic, numbers in TOPICS.items() for i in numbers}
@@ -20,9 +20,15 @@ PILOTS["p14dev"] = ROOT / "ordering/p14dev"
 # Keep this translation here so no trace, manifest or frozen code needs editing.
 def archived_path(name):
     number = int(name[1:3])
+    if number >= 32:
+        return Path("records") / name
     group = ("overnight" if number <= 7 else "morning" if number <= 12
              else "followup" if number <= 14 else "daytime")
     return Path(group) / name
+
+
+def scorer(folder):
+    return folder / ("score.py" if (folder / "score.py").is_file() else "summarize.py")
 
 
 SHARED = {

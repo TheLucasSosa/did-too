@@ -4,6 +4,8 @@ Each column covers one complete trace. The total includes setup, checks, synchro
 
 For P28–P31, the basic readout timings start at the final prompt call. Request timings include the revision and cache operations across all questions and repeats. For the chosen-color question alone, use the [P28 paired requests](repair/p28/attempt-01.pairs.csv).
 
+P32 includes three extra identity and reverse-order checks. P32 and P33 readout times begin at the final prompt call. See [P33](repair/p33/README.md) for request timings including row selection, copying, parsing and any software lookup. Its scoring runs offline.
+
 ## Reference
 
 | Measurement | [P01](reference/p01/attempt-02.summary.json) | [P02](reference/p02/attempt-01.summary.json) | [P03](reference/p03/attempt-01.summary.json) | [P04](reference/p04/attempt-01.summary.json) |
@@ -281,3 +283,38 @@ For P28–P31, the basic readout timings start at the final prompt call. Request
 | Median request through first token (ms) | 245.721 | 285.480 | 275.091 | 245.585 |
 | Median request through stop or cap (ms) | 280.558 | 319.740 | 315.651 | 295.050 |
 | Median request through verification (ms) | 284.936 | 329.827 | 320.838 | 298.409 |
+
+| Measurement | [P32](repair/p32/attempt-01.summary.json) | [P33](repair/p33/attempt-01.summary.json) |
+|---|---:|---:|
+| Trace (s) | 578.639 | 305.655 |
+| Peak MLX (GB) | 3.161 | 2.765 |
+| Input and model checks (s) | 1.762 | 1.541 |
+| Backend and loading (s) | 0.172 | 0.153 |
+| Prefills | 194 | 696 |
+| Prefill tokens | 2476 | 3488 |
+| Prefill (s) | 9.871 | 24.196 |
+| Cache copies | 3160 | 1040 |
+| Cache copies including checks (s) | 12.684 | 3.969 |
+| Readouts excluding sanity checks | 2880 | 1008 |
+| Readout input tokens | 109824 | 51312 |
+| Readout output tokens | 7012 | 3401 |
+| Readout time (s) | 548.553 | 266.072 |
+| Median first token (ms) | 148.866 | 192.289 |
+| Median subsequent token (ms) | 25.238 | 25.264 |
+| Median completion (ms) | 185.618 | 248.119 |
+| Capped answers | 0 | 0 |
+| Malformed answers | 0 | 8 |
+| Sanity checks (s) | 2.450 | 1.715 |
+| First check, included (s) | 0.184 | 0.149 |
+| Decode checks (s) | 0.999 | 0.367 |
+| Scoring (s) | 0.180 | — |
+| Trace logging (s) | 0.326 | 0.177 |
+| Total input tokens | 112663 | 55061 |
+| Total output tokens | 7051 | 3431 |
+| Total model calls | 7245 | 4127 |
+| Row selection (ms) | 8.571 | 6.250 |
+| Mask checks (s) | 0.005 | 0.007 |
+| Parsing (ms) | — | 9.585 |
+| Software lookup (ms) | — | 0.324 |
+| Reusing old spans (s) | — | 2.477 |
+| Request checks (s) | — | 4.766 |

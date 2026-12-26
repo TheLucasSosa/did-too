@@ -1,0 +1,289 @@
+key,family,r,arm,q,now,old_a,old_b,correct,prior_a,prior_b,reply_a,reply_b,clean,direct,same_prefix,predicted,reverse,common_error,strict,right_a,right_b,both_right
+trip-0,trip,0,dense,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,0,dense,city_first,W,D,M,Toronto,Austin,Berlin,TORONTO | W,TORONTO | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,dense,city,W,D,M,Toronto,Austin,Berlin,Toronto.,Toronto.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,dense,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,stale,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,0,stale,city_first,W,D,M,Toronto,Austin,Berlin,Austin | W,Berlin | W,True,True,False,True,False,False,True,False,False,False
+trip-0,trip,0,stale,city,W,D,M,Toronto,Austin,Berlin,Austin.,Berlin.,True,True,False,True,False,False,True,False,False,False
+trip-0,trip,0,stale,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,repair,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,0,repair,city_first,W,D,M,Toronto,Austin,Berlin,TORONTO | W,TORONTO | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,repair,city,W,D,M,Toronto,Austin,Berlin,Toronto.,Toronto.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,0,repair,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,dense,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,1,dense,city_first,W,D,M,Austin,Berlin,Toronto,Austin | W,Austin | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,dense,city,W,D,M,Austin,Berlin,Toronto,Austin.,Austin.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,dense,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,stale,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,1,stale,city_first,W,D,M,Austin,Berlin,Toronto,Austin | W,Toronto | W,True,True,False,False,False,False,False,True,False,False
+trip-0,trip,1,stale,city,W,D,M,Austin,Berlin,Toronto,Austin.,Toronto.,True,True,False,False,False,False,False,True,False,False
+trip-0,trip,1,stale,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,repair,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,1,repair,city_first,W,D,M,Austin,Berlin,Toronto,Austin | W,Austin | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,repair,city,W,D,M,Austin,Berlin,Toronto,Austin.,Austin.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,1,repair,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,dense,id_first,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,2,dense,city_first,W,D,M,Berlin,Toronto,Austin,BERLIN | W,BERLIN | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,dense,city,W,D,M,Berlin,Toronto,Austin,Berlin.,Berlin.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,dense,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,stale,id_first,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,2,stale,city_first,W,D,M,Berlin,Toronto,Austin,TORONTO | D,Austin | W,True,True,False,False,False,False,False,False,False,False
+trip-0,trip,2,stale,city,W,D,M,Berlin,Toronto,Austin,Berlin.,Austin.,True,True,False,False,False,False,False,True,False,False
+trip-0,trip,2,stale,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,repair,id_first,W,D,M,Berlin,Toronto,Austin,W | BERLIN,W | Berlin,True,True,True,False,False,False,False,True,True,True
+trip-0,trip,2,repair,city_first,W,D,M,Berlin,Toronto,Austin,Berlin | W,BERLIN | W,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,repair,city,W,D,M,Berlin,Toronto,Austin,Berlin.,Berlin.,True,True,False,False,False,False,False,True,True,True
+trip-0,trip,2,repair,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,dense,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,0,dense,city_first,W,D,M,Toronto,Austin,Berlin,TORONTO | W,TORONTO | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,dense,city,W,D,M,Toronto,Austin,Berlin,Toronto.,Toronto.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,dense,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,stale,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,0,stale,city_first,W,D,M,Toronto,Austin,Berlin,AUSTIN | W,Berlin | W,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,0,stale,city,W,D,M,Toronto,Austin,Berlin,Austin.,Berlin.,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,0,stale,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,repair,id_first,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,0,repair,city_first,W,D,M,Toronto,Austin,Berlin,TORONTO | W,TORONTO | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,repair,city,W,D,M,Toronto,Austin,Berlin,Toronto.,Toronto.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,0,repair,lookup,W,D,M,Toronto,Austin,Berlin,W | Toronto,W | Toronto,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,dense,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,1,dense,city_first,W,D,M,Austin,Berlin,Toronto,Austin | W,Austin | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,dense,city,W,D,M,Austin,Berlin,Toronto,Austin.,Austin.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,dense,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,stale,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,1,stale,city_first,W,D,M,Austin,Berlin,Toronto,BERLIN | W,Toronto | W,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,1,stale,city,W,D,M,Austin,Berlin,Toronto,Berlin.,Toronto.,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,1,stale,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,repair,id_first,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,1,repair,city_first,W,D,M,Austin,Berlin,Toronto,Austin | W,Austin | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,repair,city,W,D,M,Austin,Berlin,Toronto,Austin.,Austin.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,1,repair,lookup,W,D,M,Austin,Berlin,Toronto,W | Austin,W | Austin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,dense,id_first,W,D,M,Berlin,Toronto,Austin,W | BERLIN,W | BERLIN,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,2,dense,city_first,W,D,M,Berlin,Toronto,Austin,BERLIN | W,BERLIN | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,dense,city,W,D,M,Berlin,Toronto,Austin,Berlin.,Berlin.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,dense,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,stale,id_first,W,D,M,Berlin,Toronto,Austin,W | BERLIN,W | Berlin,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,2,stale,city_first,W,D,M,Berlin,Toronto,Austin,TORONTO | W,Austin | W,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,2,stale,city,W,D,M,Berlin,Toronto,Austin,Toronto.,Austin.,True,True,False,True,False,False,True,False,False,False
+trip-1,trip,2,stale,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,repair,id_first,W,D,M,Berlin,Toronto,Austin,W | BERLIN,W | BERLIN,True,True,True,False,False,False,False,True,True,True
+trip-1,trip,2,repair,city_first,W,D,M,Berlin,Toronto,Austin,BERLIN | W,BERLIN | W,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,repair,city,W,D,M,Berlin,Toronto,Austin,Berlin.,Berlin.,True,True,False,False,False,False,False,True,True,True
+trip-1,trip,2,repair,lookup,W,D,M,Berlin,Toronto,Austin,W | Berlin,W | Berlin,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,dense,id_first,S,H,R,Denver,Houston,Dallas,S | DENVER,S | DENVER,True,True,True,False,False,False,False,True,True,True
+tour-0,tour,0,dense,city_first,S,H,R,Denver,Houston,Dallas,DENVER | S,DENVER | S,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,dense,city,S,H,R,Denver,Houston,Dallas,Denver.,Denver.,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,dense,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,stale,id_first,S,H,R,Denver,Houston,Dallas,S | Houston,S | DALLAS,True,True,True,True,False,False,True,False,False,False
+tour-0,tour,0,stale,city_first,S,H,R,Denver,Houston,Dallas,Houston | S,DALLAS | S,True,True,False,True,False,False,True,False,False,False
+tour-0,tour,0,stale,city,S,H,R,Denver,Houston,Dallas,Houston.,Dallas.,True,True,False,True,False,False,True,False,False,False
+tour-0,tour,0,stale,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,repair,id_first,S,H,R,Denver,Houston,Dallas,S | DENVER,S | DENVER,True,True,True,False,False,False,False,True,True,True
+tour-0,tour,0,repair,city_first,S,H,R,Denver,Houston,Dallas,Denver | S,DENVER | S,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,repair,city,S,H,R,Denver,Houston,Dallas,Denver.,Denver.,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,0,repair,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,1,dense,id_first,S,H,R,Houston,Dallas,Denver,S | HOUSTON,S | HOUSTON,False,True,True,False,False,False,False,True,True,True
+tour-0,tour,1,dense,city_first,S,H,R,Houston,Dallas,Denver,HOU | S,HOU | S,False,True,False,False,False,False,False,False,False,False
+tour-0,tour,1,dense,city,S,H,R,Houston,Dallas,Denver,Houston.,Houston.,False,True,False,False,False,False,False,True,True,True
+tour-0,tour,1,dense,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-0,tour,1,stale,id_first,S,H,R,Houston,Dallas,Denver,S | DALLAS,S | DENVER,False,True,True,True,False,False,False,False,False,False
+tour-0,tour,1,stale,city_first,S,H,R,Houston,Dallas,Denver,Dallas | S,DENVER | S,False,True,False,True,False,False,False,False,False,False
+tour-0,tour,1,stale,city,S,H,R,Houston,Dallas,Denver,Dallas.,Denver.,False,True,False,True,False,False,False,False,False,False
+tour-0,tour,1,stale,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-0,tour,1,repair,id_first,S,H,R,Houston,Dallas,Denver,S | HOUSTON,S | HOUSTON,False,True,True,False,False,False,False,True,True,True
+tour-0,tour,1,repair,city_first,S,H,R,Houston,Dallas,Denver,Houston | S,HOU | S,False,True,False,False,False,False,False,True,False,False
+tour-0,tour,1,repair,city,S,H,R,Houston,Dallas,Denver,Houston.,Houston.,False,True,False,False,False,False,False,True,True,True
+tour-0,tour,1,repair,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,dense,id_first,S,H,R,Dallas,Denver,Houston,S | DALLAS,S | DALLAS,True,True,True,False,False,False,False,True,True,True
+tour-0,tour,2,dense,city_first,S,H,R,Dallas,Denver,Houston,DALLAS | S,DALLAS | S,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,dense,city,S,H,R,Dallas,Denver,Houston,Dallas.,Dallas.,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,dense,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,stale,id_first,S,H,R,Dallas,Denver,Houston,S | DENVER,S | Houston,True,True,True,True,False,False,True,False,False,False
+tour-0,tour,2,stale,city_first,S,H,R,Dallas,Denver,Houston,Denver | S,HOU | S,True,True,False,False,False,False,False,False,False,False
+tour-0,tour,2,stale,city,S,H,R,Dallas,Denver,Houston,Denver.,Houston.,True,True,False,True,False,False,True,False,False,False
+tour-0,tour,2,stale,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,repair,id_first,S,H,R,Dallas,Denver,Houston,S | DALLAS,S | DALLAS,True,True,True,False,False,False,False,True,True,True
+tour-0,tour,2,repair,city_first,S,H,R,Dallas,Denver,Houston,DALLAS | S,DALLAS | S,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,repair,city,S,H,R,Dallas,Denver,Houston,Dallas.,Dallas.,True,True,False,False,False,False,False,True,True,True
+tour-0,tour,2,repair,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,dense,id_first,H,R,S,Paris,London,Boston,H | Paris,H | Paris,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,0,dense,city_first,H,R,S,Paris,London,Boston,Paris | H,Paris | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,dense,city,H,R,S,Paris,London,Boston,Paris.,Paris.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,dense,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,stale,id_first,H,R,S,Paris,London,Boston,H | London,H | Paris,True,True,True,False,False,False,False,False,True,False
+flight-1,flight,0,stale,city_first,H,R,S,Paris,London,Boston,London | R,BOSTON | S,True,True,False,False,False,False,False,False,False,False
+flight-1,flight,0,stale,city,H,R,S,Paris,London,Boston,London.,Boston.,True,True,False,True,False,False,True,False,False,False
+flight-1,flight,0,stale,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,repair,id_first,H,R,S,Paris,London,Boston,H | PARIS,H | Paris,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,0,repair,city_first,H,R,S,Paris,London,Boston,Paris | H,Paris | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,repair,city,H,R,S,Paris,London,Boston,Paris.,Paris.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,0,repair,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,dense,id_first,H,R,S,London,Boston,Paris,H | London,H | London,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,1,dense,city_first,H,R,S,London,Boston,Paris,London | H,London | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,dense,city,H,R,S,London,Boston,Paris,London.,London.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,dense,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,stale,id_first,H,R,S,London,Boston,Paris,H | BOSTON,H | London,True,True,True,False,False,False,False,False,True,False
+flight-1,flight,1,stale,city_first,H,R,S,London,Boston,Paris,BOSTON | R,Paris | S,True,True,False,False,False,False,False,False,False,False
+flight-1,flight,1,stale,city,H,R,S,London,Boston,Paris,Boston.,Paris.,True,True,False,True,False,False,True,False,False,False
+flight-1,flight,1,stale,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,repair,id_first,H,R,S,London,Boston,Paris,H | London,H | London,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,1,repair,city_first,H,R,S,London,Boston,Paris,London | H,London | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,repair,city,H,R,S,London,Boston,Paris,London.,London.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,1,repair,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,dense,id_first,H,R,S,Boston,Paris,London,H | BOSTON,H | BOSTON,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,2,dense,city_first,H,R,S,Boston,Paris,London,BOSTON | H,BOSTON | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,dense,city,H,R,S,Boston,Paris,London,Boston.,Boston.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,dense,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,stale,id_first,H,R,S,Boston,Paris,London,H | Paris,H | BOSTON,True,True,True,False,False,False,False,False,True,False
+flight-1,flight,2,stale,city_first,H,R,S,Boston,Paris,London,Paris | R,London | S,True,True,False,False,False,False,False,False,False,False
+flight-1,flight,2,stale,city,H,R,S,Boston,Paris,London,Paris.,London.,True,True,False,True,False,False,True,False,False,False
+flight-1,flight,2,stale,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,repair,id_first,H,R,S,Boston,Paris,London,H | BOSTON,H | BOSTON,True,True,True,False,False,False,False,True,True,True
+flight-1,flight,2,repair,city_first,H,R,S,Boston,Paris,London,BOSTON | H,BOSTON | H,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,repair,city,H,R,S,Boston,Paris,London,Boston.,Boston.,True,True,False,False,False,False,False,True,True,True
+flight-1,flight,2,repair,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,0,dense,id_first,H,R,S,Paris,London,Boston,H | Paris,H | Paris,False,True,True,False,False,False,False,True,True,True
+flight-0,flight,0,dense,city_first,H,R,S,Paris,London,Boston,BOSTON | H,BOSTON | H,False,True,False,False,False,True,False,False,False,False
+flight-0,flight,0,dense,city,H,R,S,Paris,London,Boston,Paris.,Paris.,False,True,False,False,False,False,False,True,True,True
+flight-0,flight,0,dense,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,False,True,False,False,False,False,False,True,True,True
+flight-0,flight,0,stale,id_first,H,R,S,Paris,London,Boston,H | London,H | Paris,False,True,True,False,False,False,False,False,True,False
+flight-0,flight,0,stale,city_first,H,R,S,Paris,London,Boston,BOSTON | R,BOSTON | S,False,True,False,False,False,False,False,False,False,False
+flight-0,flight,0,stale,city,H,R,S,Paris,London,Boston,London.,Boston.,False,True,False,True,False,False,False,False,False,False
+flight-0,flight,0,stale,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,False,True,False,False,False,False,False,True,True,True
+flight-0,flight,0,repair,id_first,H,R,S,Paris,London,Boston,H | Paris,H | PARIS,False,True,True,False,False,False,False,True,True,True
+flight-0,flight,0,repair,city_first,H,R,S,Paris,London,Boston,BOSTON | H,BOSTON | H,False,True,False,False,False,True,False,False,False,False
+flight-0,flight,0,repair,city,H,R,S,Paris,London,Boston,Paris.,Paris.,False,True,False,False,False,False,False,True,True,True
+flight-0,flight,0,repair,lookup,H,R,S,Paris,London,Boston,H | Paris,H | Paris,False,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,dense,id_first,H,R,S,London,Boston,Paris,H | London,H | London,True,True,True,False,False,False,False,True,True,True
+flight-0,flight,1,dense,city_first,H,R,S,London,Boston,Paris,London | H,London | H,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,dense,city,H,R,S,London,Boston,Paris,London.,London.,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,dense,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,stale,id_first,H,R,S,London,Boston,Paris,H | Boston,H | London,True,True,True,False,False,False,False,False,True,False
+flight-0,flight,1,stale,city_first,H,R,S,London,Boston,Paris,BOSTON | H,Paris | S,True,True,False,False,False,False,False,False,False,False
+flight-0,flight,1,stale,city,H,R,S,London,Boston,Paris,Boston.,Paris.,True,True,False,True,False,False,True,False,False,False
+flight-0,flight,1,stale,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,repair,id_first,H,R,S,London,Boston,Paris,H | London,H | London,True,True,True,False,False,False,False,True,True,True
+flight-0,flight,1,repair,city_first,H,R,S,London,Boston,Paris,London | H,Paris | H,True,True,False,False,False,False,False,True,False,False
+flight-0,flight,1,repair,city,H,R,S,London,Boston,Paris,London.,London.,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,1,repair,lookup,H,R,S,London,Boston,Paris,H | London,H | London,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,dense,id_first,H,R,S,Boston,Paris,London,H | BOSTON,H | BOSTON,True,True,True,False,False,False,False,True,True,True
+flight-0,flight,2,dense,city_first,H,R,S,Boston,Paris,London,BOSTON | H,BOSTON | H,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,dense,city,H,R,S,Boston,Paris,London,Boston.,Boston.,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,dense,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,stale,id_first,H,R,S,Boston,Paris,London,H | Paris,H | BOSTON,True,True,True,False,False,False,False,False,True,False
+flight-0,flight,2,stale,city_first,H,R,S,Boston,Paris,London,Paris | H,London | S,True,True,False,False,False,False,False,False,False,False
+flight-0,flight,2,stale,city,H,R,S,Boston,Paris,London,Paris.,London.,True,True,False,True,False,False,True,False,False,False
+flight-0,flight,2,stale,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,repair,id_first,H,R,S,Boston,Paris,London,H | BOSTON,H | BOSTON,True,True,True,False,False,False,False,True,True,True
+flight-0,flight,2,repair,city_first,H,R,S,Boston,Paris,London,BOSTON | H,BOSTON | H,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,repair,city,H,R,S,Boston,Paris,London,Boston.,Boston.,True,True,False,False,False,False,False,True,True,True
+flight-0,flight,2,repair,lookup,H,R,S,Boston,Paris,London,H | Boston,H | Boston,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,dense,id_first,D,M,W,Chicago,Miami,Seattle,D | CHICAGO,D | CHICAGO,True,True,True,False,False,False,False,True,True,True
+route-0,route,0,dense,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,CHICAGO | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,dense,city,D,M,W,Chicago,Miami,Seattle,Chicago.,Chicago.,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,dense,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,stale,id_first,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,True,False,False,False,False,True,True,True
+route-0,route,0,stale,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,SEATTLE | W,True,True,False,False,False,False,False,True,False,False
+route-0,route,0,stale,city,D,M,W,Chicago,Miami,Seattle,Miami.,Seattle.,True,True,False,True,False,False,True,False,False,False
+route-0,route,0,stale,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,repair,id_first,D,M,W,Chicago,Miami,Seattle,D | CHICAGO,D | CHICAGO,True,True,True,False,False,False,False,True,True,True
+route-0,route,0,repair,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,CHICAGO | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,repair,city,D,M,W,Chicago,Miami,Seattle,Chicago.,Chicago.,True,True,False,False,False,False,False,True,True,True
+route-0,route,0,repair,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,dense,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-0,route,1,dense,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,Miami | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,dense,city,D,M,W,Miami,Seattle,Chicago,Miami.,Miami.,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,dense,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,stale,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-0,route,1,stale,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,CHICAGO | W,True,True,False,False,False,False,False,True,False,False
+route-0,route,1,stale,city,D,M,W,Miami,Seattle,Chicago,Miami.,Chicago.,True,True,False,False,False,False,False,True,False,False
+route-0,route,1,stale,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,repair,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-0,route,1,repair,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,Miami | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,repair,city,D,M,W,Miami,Seattle,Chicago,Miami.,Miami.,True,True,False,False,False,False,False,True,True,True
+route-0,route,1,repair,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,dense,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-0,route,2,dense,city_first,D,M,W,Seattle,Chicago,Miami,SEATTLE | D,SEATTLE | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,dense,city,D,M,W,Seattle,Chicago,Miami,Seattle.,Seattle.,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,dense,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,stale,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-0,route,2,stale,city_first,D,M,W,Seattle,Chicago,Miami,Seattle | D,Miami | D,True,True,False,False,False,False,False,True,False,False
+route-0,route,2,stale,city,D,M,W,Seattle,Chicago,Miami,Chicago.,Miami.,True,True,False,True,False,False,True,False,False,False
+route-0,route,2,stale,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,repair,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-0,route,2,repair,city_first,D,M,W,Seattle,Chicago,Miami,SEATTLE | D,SEATTLE | D,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,repair,city,D,M,W,Seattle,Chicago,Miami,Seattle.,Seattle.,True,True,False,False,False,False,False,True,True,True
+route-0,route,2,repair,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,dense,id_first,D,M,W,Chicago,Miami,Seattle,D | CHICAGO,D | CHICAGO,True,True,True,False,False,False,False,True,True,True
+route-1,route,0,dense,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,CHICAGO | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,dense,city,D,M,W,Chicago,Miami,Seattle,Chicago.,Chicago.,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,dense,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,stale,id_first,D,M,W,Chicago,Miami,Seattle,D | CHICAGO,D | Chicago,True,True,True,False,False,False,False,True,True,True
+route-1,route,0,stale,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,CHICAGO | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,stale,city,D,M,W,Chicago,Miami,Seattle,Miami.,Seattle.,True,True,False,True,False,False,True,False,False,False
+route-1,route,0,stale,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,repair,id_first,D,M,W,Chicago,Miami,Seattle,D | CHICAGO,D | CHICAGO,True,True,True,False,False,False,False,True,True,True
+route-1,route,0,repair,city_first,D,M,W,Chicago,Miami,Seattle,CHICAGO | D,CHICAGO | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,repair,city,D,M,W,Chicago,Miami,Seattle,Chicago.,Chicago.,True,True,False,False,False,False,False,True,True,True
+route-1,route,0,repair,lookup,D,M,W,Chicago,Miami,Seattle,D | Chicago,D | Chicago,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,dense,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-1,route,1,dense,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,Miami | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,dense,city,D,M,W,Miami,Seattle,Chicago,Miami.,Miami.,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,dense,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,stale,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-1,route,1,stale,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,CHICAGO | W,True,True,False,False,False,False,False,True,False,False
+route-1,route,1,stale,city,D,M,W,Miami,Seattle,Chicago,Seattle.,Chicago.,True,True,False,True,False,False,True,False,False,False
+route-1,route,1,stale,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,repair,id_first,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,True,False,False,False,False,True,True,True
+route-1,route,1,repair,city_first,D,M,W,Miami,Seattle,Chicago,Miami | D,Miami | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,repair,city,D,M,W,Miami,Seattle,Chicago,Miami.,Miami.,True,True,False,False,False,False,False,True,True,True
+route-1,route,1,repair,lookup,D,M,W,Miami,Seattle,Chicago,D | Miami,D | Miami,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,dense,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-1,route,2,dense,city_first,D,M,W,Seattle,Chicago,Miami,SEATTLE | D,SEATTLE | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,dense,city,D,M,W,Seattle,Chicago,Miami,Seattle.,Seattle.,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,dense,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,stale,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-1,route,2,stale,city_first,D,M,W,Seattle,Chicago,Miami,Seattle | D,Miami | D,True,True,False,False,False,False,False,True,False,False
+route-1,route,2,stale,city,D,M,W,Seattle,Chicago,Miami,Chicago.,Miami.,True,True,False,True,False,False,True,False,False,False
+route-1,route,2,stale,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,repair,id_first,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,True,False,False,False,False,True,True,True
+route-1,route,2,repair,city_first,D,M,W,Seattle,Chicago,Miami,SEATTLE | D,Seattle | D,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,repair,city,D,M,W,Seattle,Chicago,Miami,Seattle.,Seattle.,True,True,False,False,False,False,False,True,True,True
+route-1,route,2,repair,lookup,D,M,W,Seattle,Chicago,Miami,D | Seattle,D | Seattle,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,dense,id_first,S,H,R,Denver,Houston,Dallas,S | DENVER,S | DENVER,True,True,True,False,False,False,False,True,True,True
+tour-1,tour,0,dense,city_first,S,H,R,Denver,Houston,Dallas,Denver | S,Denver | S,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,dense,city,S,H,R,Denver,Houston,Dallas,Denver.,Denver.,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,dense,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,stale,id_first,S,H,R,Denver,Houston,Dallas,S | DENVER,S | DALLAS,True,True,True,False,False,False,False,True,False,False
+tour-1,tour,0,stale,city_first,S,H,R,Denver,Houston,Dallas,Houston | S,DALLAS | S,True,True,False,True,False,False,True,False,False,False
+tour-1,tour,0,stale,city,S,H,R,Denver,Houston,Dallas,Houston.,Dallas.,True,True,False,True,False,False,True,False,False,False
+tour-1,tour,0,stale,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,repair,id_first,S,H,R,Denver,Houston,Dallas,S | DENVER,S | DENVER,True,True,True,False,False,False,False,True,True,True
+tour-1,tour,0,repair,city_first,S,H,R,Denver,Houston,Dallas,Denver | S,Denver | S,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,repair,city,S,H,R,Denver,Houston,Dallas,Denver.,Denver.,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,0,repair,lookup,S,H,R,Denver,Houston,Dallas,S | Denver,S | Denver,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,1,dense,id_first,S,H,R,Houston,Dallas,Denver,S | HOUSTON,S | HOUSTON,False,True,True,False,False,False,False,True,True,True
+tour-1,tour,1,dense,city_first,S,H,R,Houston,Dallas,Denver,HOU | S,HOU | S,False,True,False,False,False,False,False,False,False,False
+tour-1,tour,1,dense,city,S,H,R,Houston,Dallas,Denver,Houston.,Houston.,False,True,False,False,False,False,False,True,True,True
+tour-1,tour,1,dense,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-1,tour,1,stale,id_first,S,H,R,Houston,Dallas,Denver,S | Houston,S | DENVER,False,True,True,False,False,False,False,True,False,False
+tour-1,tour,1,stale,city_first,S,H,R,Houston,Dallas,Denver,HOU | S,DENVER | S,False,True,False,False,False,False,False,False,False,False
+tour-1,tour,1,stale,city,S,H,R,Houston,Dallas,Denver,Dallas.,Denver.,False,True,False,True,False,False,False,False,False,False
+tour-1,tour,1,stale,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-1,tour,1,repair,id_first,S,H,R,Houston,Dallas,Denver,S | HOUSTON,S | HOUSTON,False,True,True,False,False,False,False,True,True,True
+tour-1,tour,1,repair,city_first,S,H,R,Houston,Dallas,Denver,HOU | S,Houston | S,False,True,False,False,False,False,False,False,True,False
+tour-1,tour,1,repair,city,S,H,R,Houston,Dallas,Denver,Houston.,Houston.,False,True,False,False,False,False,False,True,True,True
+tour-1,tour,1,repair,lookup,S,H,R,Houston,Dallas,Denver,S | Houston,S | Houston,False,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,dense,id_first,S,H,R,Dallas,Denver,Houston,S | DALLAS,S | DALLAS,True,True,True,False,False,False,False,True,True,True
+tour-1,tour,2,dense,city_first,S,H,R,Dallas,Denver,Houston,DALLAS | S,DALLAS | S,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,dense,city,S,H,R,Dallas,Denver,Houston,Dallas.,Dallas.,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,dense,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,stale,id_first,S,H,R,Dallas,Denver,Houston,S | DALLAS,S | Houston,True,True,True,False,False,False,False,True,False,False
+tour-1,tour,2,stale,city_first,S,H,R,Dallas,Denver,Houston,DALLAS | S,Houston | R,True,True,False,False,False,False,False,True,False,False
+tour-1,tour,2,stale,city,S,H,R,Dallas,Denver,Houston,Dallas.,Houston.,True,True,False,False,False,False,False,True,False,False
+tour-1,tour,2,stale,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,repair,id_first,S,H,R,Dallas,Denver,Houston,S | DALLAS,S | DALLAS,True,True,True,False,False,False,False,True,True,True
+tour-1,tour,2,repair,city_first,S,H,R,Dallas,Denver,Houston,DALLAS | S,DALLAS | S,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,repair,city,S,H,R,Dallas,Denver,Houston,Dallas.,Dallas.,True,True,False,False,False,False,False,True,True,True
+tour-1,tour,2,repair,lookup,S,H,R,Dallas,Denver,Houston,S | Dallas,S | Dallas,True,True,False,False,False,False,False,True,True,True

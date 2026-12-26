@@ -1,5 +1,6 @@
 """Offline checks for the research index and the two examples it leads with."""
 import csv
+import json
 from pathlib import Path
 import re
 from statistics import median
@@ -17,6 +18,24 @@ def records(name):
 
 
 class ResearchTests(unittest.TestCase):
+    def test_restored_history(self):
+        rows = records("p32")
+        early = [r for r in rows if r["arm"] == "early"]
+        self.assertEqual(len(early), 48)
+        self.assertTrue(all(r["actual_a"] == r["actual_b"] for r in early))
+        self.assertEqual(sum(r["strict"] == "True" for r in rows if r["arm"] == "reuse"), 29)
+
+    def test_joint_record_controls(self):
+        rows = [r for r in records("p33") if r["arm"] == "stale" and r["q"] == "id_first"]
+        self.assertEqual(len(rows), 24)
+        self.assertTrue(all(r["same_prefix"] == "True" for r in rows))
+        self.assertEqual(sorted(r["key"] for r in rows if r["strict"] == "True"), ["tour-0", "tour-0"])
+        summary = json.loads((RESEARCH / "repair/p33/attempt-01.summary.json").read_text())
+        self.assertEqual(summary["decision"], "inconclusive")
+        failure, = summary["failures"]
+        self.assertEqual((failure["arm"], failure["q"], failure["counts"]["malformed"]),
+                         ("dense", "city_first", 4))
+
     def test_relative_links(self):
         for source in [ROOT / "README.md", *RESEARCH.rglob("*.md")]:
             for target in re.findall(r"\]\(([^)]+)\)", source.read_text()):

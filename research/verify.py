@@ -8,9 +8,14 @@ import shutil
 import subprocess
 import sys
 
-from workspace import PILOTS, ROOT, archived_path, workspace
+from workspace import PILOTS, ROOT, archived_path, scorer, workspace
 
 FAILURES = {"p01": "TypeError", "p18": "AttributeError"}
+# These development summaries omit the trace digest. Pin the original run files here.
+DEVELOPMENT = {
+    "p32": "6133b8ea0356cef388aa2a9e9ad7649d7f7c8852e12d0d5f16bcfd1b6f9f27f2",
+    "p33": "ba130c0c015b1e5e78e816ead52da9faa87e7a9324ae7195f12acb1e22a4399a",
+}
 
 
 def digest(path):
@@ -22,8 +27,10 @@ def check_trace(root, path, failed, snapshot):
     events = list(map(json.loads, path.read_text().splitlines()))
     start, end = events[0], events[-1]
     assert start["event"] == "start" and start["snapshot"] == snapshot, path
-    assert start["split"] == "exploratory" and start["seed"] == 251226
-    assert (start["cap"], start["stop"], start["mode"]) == (8, 151645, "greedy")
+    name = path.parent.name
+    split = "development" if name in DEVELOPMENT else "exploratory"
+    assert start["split"] == split and start["seed"] == 251226
+    assert (start["cap"], start["stop"], start["mode"]) == (16 if name == "p33" else 8, 151645, "greedy")
     for relative, expected in start["hashes"].items():
         source = root / relative
         assert source.resolve().is_relative_to(root.resolve()), relative
@@ -36,15 +43,22 @@ def check_trace(root, path, failed, snapshot):
         assert not summary.exists()
         return
     data = json.loads(summary.read_text())
-    assert digest(path) == (data.get("trace_sha256") or data.get("run_sha256") or data.get("sha256")), path
-    assert end["event"] == "complete" and data["costs"]["end"] == end
+    assert end["event"] == "complete"
     assert path.with_suffix(".pairs.csv").stat().st_size > 0
     counts = Counter(e["event"] for e in events)
-    assert counts == Counter(data["costs"]["counts"]) and counts["check"] == 12, path
-    assert counts["attempt"] == counts["read"] + counts["check"] + counts["prefill"]
+    if name in DEVELOPMENT:
+        assert digest(path) == DEVELOPMENT[name], path
+        assert counts == Counter(data["counts" if name == "p32" else "events"]), path
+        assert counts["answer"] == (2880 if name == "p32" else 1008)
+        assert counts["negative"] == (3 if name == "p32" else 0)
+    else:
+        assert digest(path) == (data.get("trace_sha256") or data.get("run_sha256") or data.get("sha256")), path
+        assert data["costs"]["end"] == end and counts == Counter(data["costs"]["counts"]), path
+    assert counts["check"] == 12
+    assert counts["attempt"] == sum(counts[k] for k in ("read", "answer", "check", "negative", "prefill"))
     joined = []
     for event in events:
-        if event["event"] not in ("read", "check"):
+        if event["event"] not in ("read", "answer", "check", "negative"):
             continue
         ids = event["output"]
         assert 0 < len(ids) == event["calls"] == len(event["token_ms"]) <= start["cap"]
@@ -73,14 +87,16 @@ def decode(root, name, path):
     group = folder.parent
     copy = folder / "recount.jsonl"
     shutil.copyfile(path, copy)
-    run(root, folder / "summarize.py", copy.name)
+    run(root, scorer(folder), copy.name)
     for extension in (".pairs.csv", ".summary.json"):
         actual = copy.with_suffix(extension).read_bytes()
         expected = path.with_suffix(extension).read_bytes()
         if extension == ".summary.json":
             actual, expected = json.loads(actual), json.loads(expected)
         assert actual == expected, (name, extension)
-    if name <= "p02":
+    if name in DEVELOPMENT:
+        run(root, folder / "audit.py", path.name)
+    elif name <= "p02":
         run(root, group / "audit.py", path)
         run(root, group / "paired_report.py", path)
     elif name <= "p06":

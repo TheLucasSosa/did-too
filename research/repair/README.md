@@ -1,4 +1,6 @@
-# Editing cached records · P24–P31
+# Editing cached records · P24–P33
+
+The last two pilots compare two previous choices that lead to the same final prompt. [P32](p32/README.md) tests whether an error survives restoring an unrelated list. [P33](p33/README.md) asks for an ID and a destination in a single reply.
 
 [Text updates](#p24-and-p25--what-happens-without-changing-the-cache) · [Stale reuse](#p26--reusing-a-list-after-revising-the-choice) · [Timing](#p28--timing-one-generation-after-the-edit) · [Identifier overlap](#p31--can-an-unrelated-object-with-the-same-letter-carry-the-error)
 

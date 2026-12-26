@@ -2,7 +2,7 @@
 
 **Can two words remember a color?** In one Qwen3-4B example, swapping the cached states for “did too” left both answers alone. Swapping the states for the color itself changed **both** answers, even with the next 20 positions left untouched.
 
-**[Explore the 31 experiments](research/README.md)** · In [P28](research/repair/README.md#p28--timing-one-generation-after-the-edit), Qwen could name a corrected choice and both colors correctly, yet gave the old choice’s color in 38 of 48 layouts when we reused an outdated list. The colors arrived **after** the edit. Recomputing two rows fixed all 38 errors in these four synthetic stories. [Inspect the cases](research/repair/p28/attempt-01.pairs.csv) or [replay the earlier timing experiment](research/retrieval/p11/attempt-01.html).
+**[Explore the 33 experiments](research/README.md)** · In [P28](research/repair/README.md#p28--timing-one-generation-after-the-edit), Qwen could name a corrected choice and both colors correctly, yet gave the old choice’s color in 38 of 48 layouts when we reused an outdated list. The colors arrived **after** the edit. Recomputing two rows fixed all 38 errors in these four synthetic stories. [Inspect the cases](research/repair/p28/attempt-01.pairs.csv) or [replay the earlier timing experiment](research/retrieval/p11/attempt-01.html).
 
 [![A heatmap of 36 Qwen layers. A single highlighted position changes Paul’s and Sam’s answers from green to yellow.](preview.png)](index.html)
 

@@ -22,6 +22,12 @@ In [P31](repair/README.md#p31--can-an-unrelated-object-with-the-same-letter-carr
 
 These 48 layouts reuse four synthetic stories and one quantized Qwen3-4B model. The experiments deliberately reuse state beyond a changed token. Ordinary caching restricted to an identical prefix avoids this mismatch. Other wordings failed controls, including [P30](repair/README.md#p30--move-the-letter-without-changing-any-other-facts). The timings describe this implementation, with no claim of a general serving speedup.
 
+## What survived a second test?
+
+In [P32](repair/p32/README.md), two previous choices led to the same corrected prompt. After restoring an unrelated list, the freshly computed rows still differed internally, but the chosen color was identical across the two histories in all 48 pairs.
+
+In [P33](repair/p33/README.md), Qwen generated a tour ID and its destination in one reply. Two pairs produced the correct ID followed by each former tour’s destination. Both came from one layout, and a clean format check failed. We kept the pilot inconclusive.
+
 ## Explore by question
 
 | Experiments | Question | Recorded examples |
@@ -31,6 +37,8 @@ These 48 layouts reuse four synthetic stories and one quantized Qwen3-4B model. 
 | [P13–P15 · Ordering](ordering/README.md) | Can position, distance or renaming explain the effect? | [P13 replay](ordering/p13/attempt-01.html) |
 | [P16–P23 · Binding](binding/README.md) | Can a choice transfer between tables that share no colors? | [P20 cases](binding/p20/attempt-01.pairs.csv) |
 | [P24–P31 · Repair](repair/README.md) | Which entries need refreshing after an edit? | [P31 cases](repair/p31/attempt-01.pairs.csv) |
+| [P32 · Restored lists](repair/p32/README.md) | Do different stored states change the answer? | [P32 replay](repair/p32/choice-history.html) |
+| [P33 · Joint answers](repair/p33/README.md) | Can a correct ID precede the wrong city? | [P33 cases](repair/p33/attempt-01.pairs.csv) |
 
 Download the HTML replays and open them locally. Each experiment folder contains the frozen prompts, runners, raw event logs, answer comparisons and summaries. P14 includes a separate development run. P01 and P18 retain failed first attempts.
 

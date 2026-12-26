@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from workspace import ROOT, PILOTS, archived_path, workspace
+from workspace import ROOT, PILOTS, archived_path, scorer, workspace
 
 
 def reproduce(pilot, model, output):
@@ -26,8 +26,8 @@ def reproduce(pilot, model, output):
         fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
         folder = root / archived_path(pilot)
         # Each runner opens its output exclusively. Keep even a partial log on error.
-        for script in ("run.py", "summarize.py"):
-            subprocess.run([sys.executable, folder / script, output], cwd=root, check=True)
+        for script in (folder / "run.py", scorer(folder)):
+            subprocess.run([sys.executable, script, output], cwd=root, check=True)
 
 
 if __name__ == "__main__":

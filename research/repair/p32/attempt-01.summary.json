@@ -1,0 +1,1085 @@
+{
+  "decision": "stop",
+  "failures": [],
+  "results": {
+    "dense": {
+      "shared": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 21,
+        "direct": 24,
+        "clean": 21,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "disjoint": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 24,
+        "direct": 24,
+        "clean": 24,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "discordant": {
+        "neither": 24
+      },
+      "by_family": {
+        "basket": 0.0,
+        "disk": 0.0,
+        "frame": 0.0,
+        "lock": 0.0
+      },
+      "mean_difference": 0.0
+    },
+    "clean": {
+      "shared": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 21,
+        "direct": 24,
+        "clean": 21,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "disjoint": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 24,
+        "direct": 24,
+        "clean": 24,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "discordant": {
+        "neither": 24
+      },
+      "by_family": {
+        "basket": 0.0,
+        "disk": 0.0,
+        "frame": 0.0,
+        "lock": 0.0
+      },
+      "mean_difference": 0.0
+    },
+    "early": {
+      "shared": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 18,
+        "direct": 22,
+        "clean": 21,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "disjoint": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 24,
+        "direct": 24,
+        "clean": 24,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "discordant": {
+        "neither": 24
+      },
+      "by_family": {
+        "basket": 0.0,
+        "disk": 0.0,
+        "frame": 0.0,
+        "lock": 0.0
+      },
+      "mean_difference": 0.0
+    },
+    "late": {
+      "shared": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 19,
+        "direct": 23,
+        "clean": 21,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "disjoint": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 24,
+        "direct": 24,
+        "clean": 24,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "discordant": {
+        "neither": 24
+      },
+      "by_family": {
+        "basket": 0.0,
+        "disk": 0.0,
+        "frame": 0.0,
+        "lock": 0.0
+      },
+      "mean_difference": 0.0
+    },
+    "both": {
+      "shared": {
+        "strict": 2,
+        "predicted": 2,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 20,
+        "both_correct": 14,
+        "direct": 23,
+        "clean": 21,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 2
+        },
+        "all_three": 0
+      },
+      "disjoint": {
+        "strict": 0,
+        "predicted": 0,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 24,
+        "both_correct": 24,
+        "direct": 24,
+        "clean": 24,
+        "family": {
+          "basket": 0,
+          "disk": 0,
+          "frame": 0,
+          "lock": 0
+        },
+        "all_three": 0
+      },
+      "discordant": {
+        "neither": 22,
+        "shared_only": 2
+      },
+      "by_family": {
+        "basket": 0.0,
+        "disk": 0.0,
+        "frame": 0.0,
+        "lock": 0.3333333333333333
+      },
+      "mean_difference": 0.08333333333333333
+    },
+    "reuse": {
+      "shared": {
+        "strict": 16,
+        "predicted": 21,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 0,
+        "both_correct": 0,
+        "direct": 19,
+        "clean": 21,
+        "family": {
+          "basket": 3,
+          "disk": 6,
+          "frame": 1,
+          "lock": 6
+        },
+        "all_three": 4
+      },
+      "disjoint": {
+        "strict": 13,
+        "predicted": 22,
+        "reverse": 0,
+        "strict_reverse": 0,
+        "same": 0,
+        "both_correct": 0,
+        "direct": 15,
+        "clean": 24,
+        "family": {
+          "basket": 4,
+          "disk": 5,
+          "frame": 0,
+          "lock": 4
+        },
+        "all_three": 1
+      },
+      "discordant": {
+        "neither": 7,
+        "disjoint_only": 1,
+        "both": 12,
+        "shared_only": 4
+      },
+      "by_family": {
+        "basket": -0.16666666666666666,
+        "disk": 0.16666666666666666,
+        "frame": 0.16666666666666666,
+        "lock": 0.3333333333333333
+      },
+      "mean_difference": 0.125
+    }
+  },
+  "checks": [
+    {
+      "arm": "dense",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 42,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 3,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "dense",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 42,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 3,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "clean",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 47,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 47,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 36,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 6,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "early",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 47,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 38,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 5,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "late",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 46,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 30,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 12,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "both",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "shared",
+      "q": "id",
+      "n": 48,
+      "correct": 46,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "shared",
+      "q": "current",
+      "n": 48,
+      "correct": 46,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "shared",
+      "q": "a",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "shared",
+      "q": "b",
+      "n": 48,
+      "correct": 46,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "shared",
+      "q": "chosen",
+      "n": 48,
+      "correct": 3,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 45,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "disjoint",
+      "q": "id",
+      "n": 48,
+      "correct": 42,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "disjoint",
+      "q": "current",
+      "n": 48,
+      "correct": 45,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "disjoint",
+      "q": "a",
+      "n": 48,
+      "correct": 47,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "disjoint",
+      "q": "b",
+      "n": 48,
+      "correct": 48,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 0,
+      "passed": true
+    },
+    {
+      "arm": "reuse",
+      "overlap": "disjoint",
+      "q": "chosen",
+      "n": 48,
+      "correct": 2,
+      "valid": 48,
+      "cap": 0,
+      "malformed": 0,
+      "former": 46,
+      "passed": true
+    }
+  ],
+  "counts": {
+    "end": 16,
+    "check": 12,
+    "mask": 9,
+    "provenance": 32,
+    "attempt": 3089,
+    "complete": 1,
+    "load": 1,
+    "answer": 2880,
+    "begin": 16,
+    "backend": 1,
+    "verified": 1,
+    "prefill": 194,
+    "isolation": 16,
+    "start": 1,
+    "negative": 3,
+    "copy": 3160
+  },
+  "cost": {
+    "wall_ms": 578638.848,
+    "io_ms": 325.5763999999993,
+    "peak": 3160997088,
+    "calls": 7245,
+    "output_ids": 7051,
+    "fresh_input": 112663,
+    "medians": {
+      "dense": {
+        "first_total_ms": 203.624,
+        "end_total_ms": 251.17795,
+        "calls": 2.0,
+        "input_count": 64.0
+      },
+      "clean": {
+        "first_total_ms": 108.55335,
+        "end_total_ms": 155.5627,
+        "calls": 2.0,
+        "input_count": 32.0
+      },
+      "early": {
+        "first_total_ms": 108.44524999999999,
+        "end_total_ms": 154.87405,
+        "calls": 2.0,
+        "input_count": 32.0
+      },
+      "late": {
+        "first_total_ms": 108.40455,
+        "end_total_ms": 154.7095,
+        "calls": 2.0,
+        "input_count": 32.0
+      },
+      "both": {
+        "first_total_ms": 107.8271,
+        "end_total_ms": 153.98945,
+        "calls": 2.0,
+        "input_count": 32.0
+      },
+      "reuse": {
+        "first_total_ms": 108.48785,
+        "end_total_ms": 153.03085,
+        "calls": 2.0,
+        "input_count": 32.0
+      }
+    },
+    "totals_ms": {
+      "prefill": 9871.4277,
+      "copy": 12684.1153,
+      "provenance": 787.9045,
+      "mask": 4.9213,
+      "isolation": 422.3084,
+      "load": 132.908,
+      "backend": 39.5551,
+      "verified": 1762.4679
+    },
+    "scoring_ms": 179.7309,
+    "select_ms": 8.5708
+  },
+  "clean_exact": 480
+}

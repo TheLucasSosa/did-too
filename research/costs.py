@@ -12,7 +12,11 @@ def metrics(trace):
         row = json.loads(line)
         events[row["event"]].append(row)
     end, = events["complete"]
-    checks, reads, prefills = events["check"], events["read"], events["prefill"]
+    checks = events["check"] + events["negative"]
+    reads = events["read"] or events["answer"]
+    prefills = events["prefill"]
+    copies = "copy" if events["copy"] else "fork"
+    prefill_tokens = sum(r["n"] if "n" in r else len(r["ids"]) for r in prefills)
     emitted = reads + checks
     calls = sum(r["calls"] for r in emitted)
     assert calls == sum(len(r["output"]) for r in emitted)
@@ -27,28 +31,38 @@ def metrics(trace):
         "Input and model checks (s)": seconds("verified"),
         "Backend and loading (s)": seconds("backend") + seconds("load"),
         "Prefills": len(prefills),
-        "Prefill tokens": sum(r["n"] for r in prefills),
+        "Prefill tokens": prefill_tokens,
         "Prefill (s)": seconds("prefill"),
-        "Cache copies": len(events["fork"]),
-        "Cache copies including checks (s)": seconds("fork"),
+        "Cache copies": len(events[copies]),
+        "Cache copies including checks (s)": seconds(copies),
         "Readouts excluding sanity checks": len(reads),
         "Readout input tokens": sum(r["input_count"] for r in reads),
         "Readout output tokens": sum(r["calls"] for r in reads),
-        "Readout time (s)": seconds("read","completion_ms"),
+        "Readout time (s)": sum(r["completion_ms"] for r in reads)/1000,
         "Median first token (ms)": median(e["first_ms"] for e in reads),
         "Median subsequent token (ms)": median(other_ids) if other_ids else "—",
         "Median completion (ms)": median(e["completion_ms"] for e in reads),
         "Capped answers": sum(not r["stopped"] for r in reads),
         "Malformed answers": sum(not r.get("well_formed",True) for r in reads),
-        "Sanity checks (s)": seconds("check","completion_ms"),
+        "Sanity checks (s)": seconds("check","completion_ms") + seconds("negative","completion_ms"),
         "First check, included (s)": checks[0]["completion_ms"]/1000,
         "Decode checks (s)": sum(r["decode_check_ms"] for r in emitted)/1000,
-        "Scoring (s)": seconds("read","score_ms"),
+        "Scoring (s)": sum(r.get("score_ms", 0) for r in reads)/1000,
         "Trace logging (s)": end["io_ms"]/1000,
-        "Total input tokens": sum(e["input_count"] for e in emitted) + sum(e["n"] for e in prefills),
+        "Total input tokens": sum(e["input_count"] for e in emitted) + prefill_tokens,
         "Total output tokens": calls,
         "Total model calls": len(prefills) + calls,
     }
+    if events["answer"]:
+        data["Row selection (ms)"] = seconds("answer", "select_ms") * 1000
+        data["Mask checks (s)"] = seconds("mask")
+    if "parse_ms" in reads[0]:
+        del data["Scoring (s)"]
+        data["Malformed answers"] = sum(r["stopped"] and r["label"] is None and r["city"] is None for r in reads)
+        data["Parsing (ms)"] = seconds("answer","parse_ms") * 1000
+        data["Software lookup (ms)"] = seconds("answer","lookup_ms") * 1000
+        data["Reusing old spans (s)"] = seconds("reuse")
+        data["Request checks (s)"] = seconds("answer","validation_ms")
     if events["select"]:
         data["Row selection (ms)"] = seconds("select") * 1000
         data["Reusing old spans (s)"] = seconds("reuse")
@@ -67,6 +81,9 @@ def report():
     yield ("For P28–P31, the basic readout timings start at the final prompt call. Request timings include "
            "the revision and cache operations across all questions and repeats. For the chosen-color question "
            "alone, use the [P28 paired requests](repair/p28/attempt-01.pairs.csv).\n")
+    yield ("P32 includes three extra identity and reverse-order checks. P32 and P33 readout times begin at "
+           "the final prompt call. See [P33](repair/p33/README.md) for request timings including row selection, "
+           "copying, parsing and any software lookup. Its scoring runs offline.\n")
     for topic, numbers in TOPICS.items():
         yield f"## {topic.title()}\n"
         paths = [p for name, p in sorted(PILOTS.items()) if int(name[1:3]) in numbers]
