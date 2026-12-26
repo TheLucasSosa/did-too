@@ -1,0 +1,898 @@
+{
+  "ellipsis": {
+    "green": {
+      "form": "ellipsis",
+      "color": "green",
+      "story": "The gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam did too after lunch. The floor was clean and dry.",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        785,
+        18046,
+        1030,
+        825,
+        10023,
+        315,
+        1817,
+        1894,
+        11,
+        678,
+        8356,
+        311,
+        279,
+        7002,
+        13,
+        6898,
+        14554,
+        279,
+        6176,
+        10023,
+        304,
+        279,
+        1887,
+        13994,
+        11,
+        323,
+        8224,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        6422,
+        572,
+        4240,
+        323,
+        9058,
+        382
+      ],
+      "edit": 33,
+      "tokens": [
+        "<|im_start|>",
+        "user",
+        "\n",
+        "Read",
+        " the",
+        " record",
+        ".",
+        " Answer",
+        " with",
+        " just",
+        " the",
+        " requested",
+        " attribute",
+        " word",
+        ".\n\n",
+        "The",
+        " gallery",
+        " had",
+        " one",
+        " tile",
+        " of",
+        " each",
+        " color",
+        ",",
+        " all",
+        " fixed",
+        " to",
+        " the",
+        " wall",
+        ".",
+        " Paul",
+        " chose",
+        " the",
+        " green",
+        " tile",
+        " in",
+        " the",
+        " main",
+        " hall",
+        ",",
+        " and",
+        " Sam",
+        " did",
+        " too",
+        " after",
+        " lunch",
+        ".",
+        " The",
+        " floor",
+        " was",
+        " clean",
+        " and",
+        " dry",
+        ".\n\n"
+      ],
+      "queries": {
+        "Paul": {
+          "question": "What color tile did Paul choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            6898,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam did too after lunch. The floor was clean and dry.\n\nWhat color tile did Paul choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Sam": {
+          "question": "What color tile did Sam choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            8224,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam did too after lunch. The floor was clean and dry.\n\nWhat color tile did Sam choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "answers": {
+        "green": {
+          "green": [
+            13250
+          ],
+          " green": [
+            6176
+          ],
+          "Green": [
+            19576
+          ],
+          " Green": [
+            7840
+          ]
+        },
+        "yellow": {
+          "yellow": [
+            27869
+          ],
+          " yellow": [
+            13753
+          ],
+          "Yellow": [
+            47699
+          ],
+          " Yellow": [
+            25462
+          ]
+        }
+      },
+      "spans": {
+        "clean": null,
+        "identity": [
+          42,
+          46
+        ],
+        "before": [
+          35,
+          39
+        ],
+        "cue": [
+          42,
+          44
+        ],
+        "predicate": [
+          42,
+          46
+        ],
+        "after": [
+          49,
+          53
+        ],
+        "suffix": [
+          34,
+          54
+        ]
+      }
+    },
+    "yellow": {
+      "form": "ellipsis",
+      "color": "yellow",
+      "story": "The gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam did too after lunch. The floor was clean and dry.",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        785,
+        18046,
+        1030,
+        825,
+        10023,
+        315,
+        1817,
+        1894,
+        11,
+        678,
+        8356,
+        311,
+        279,
+        7002,
+        13,
+        6898,
+        14554,
+        279,
+        13753,
+        10023,
+        304,
+        279,
+        1887,
+        13994,
+        11,
+        323,
+        8224,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        6422,
+        572,
+        4240,
+        323,
+        9058,
+        382
+      ],
+      "edit": 33,
+      "tokens": [
+        "<|im_start|>",
+        "user",
+        "\n",
+        "Read",
+        " the",
+        " record",
+        ".",
+        " Answer",
+        " with",
+        " just",
+        " the",
+        " requested",
+        " attribute",
+        " word",
+        ".\n\n",
+        "The",
+        " gallery",
+        " had",
+        " one",
+        " tile",
+        " of",
+        " each",
+        " color",
+        ",",
+        " all",
+        " fixed",
+        " to",
+        " the",
+        " wall",
+        ".",
+        " Paul",
+        " chose",
+        " the",
+        " yellow",
+        " tile",
+        " in",
+        " the",
+        " main",
+        " hall",
+        ",",
+        " and",
+        " Sam",
+        " did",
+        " too",
+        " after",
+        " lunch",
+        ".",
+        " The",
+        " floor",
+        " was",
+        " clean",
+        " and",
+        " dry",
+        ".\n\n"
+      ],
+      "queries": {
+        "Paul": {
+          "question": "What color tile did Paul choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            6898,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam did too after lunch. The floor was clean and dry.\n\nWhat color tile did Paul choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Sam": {
+          "question": "What color tile did Sam choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            8224,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam did too after lunch. The floor was clean and dry.\n\nWhat color tile did Sam choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "answers": {
+        "green": {
+          "green": [
+            13250
+          ],
+          " green": [
+            6176
+          ],
+          "Green": [
+            19576
+          ],
+          " Green": [
+            7840
+          ]
+        },
+        "yellow": {
+          "yellow": [
+            27869
+          ],
+          " yellow": [
+            13753
+          ],
+          "Yellow": [
+            47699
+          ],
+          " Yellow": [
+            25462
+          ]
+        }
+      },
+      "spans": {
+        "clean": null,
+        "identity": [
+          42,
+          46
+        ],
+        "before": [
+          35,
+          39
+        ],
+        "cue": [
+          42,
+          44
+        ],
+        "predicate": [
+          42,
+          46
+        ],
+        "after": [
+          49,
+          53
+        ],
+        "suffix": [
+          34,
+          54
+        ]
+      }
+    }
+  },
+  "overt": {
+    "green": {
+      "form": "overt",
+      "color": "green",
+      "story": "The gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        785,
+        18046,
+        1030,
+        825,
+        10023,
+        315,
+        1817,
+        1894,
+        11,
+        678,
+        8356,
+        311,
+        279,
+        7002,
+        13,
+        6898,
+        14554,
+        279,
+        6176,
+        10023,
+        304,
+        279,
+        1887,
+        13994,
+        11,
+        323,
+        8224,
+        14554,
+        279,
+        1852,
+        10023,
+        1283,
+        15786,
+        13,
+        576,
+        6422,
+        572,
+        4240,
+        323,
+        9058,
+        382
+      ],
+      "edit": 33,
+      "tokens": [
+        "<|im_start|>",
+        "user",
+        "\n",
+        "Read",
+        " the",
+        " record",
+        ".",
+        " Answer",
+        " with",
+        " just",
+        " the",
+        " requested",
+        " attribute",
+        " word",
+        ".\n\n",
+        "The",
+        " gallery",
+        " had",
+        " one",
+        " tile",
+        " of",
+        " each",
+        " color",
+        ",",
+        " all",
+        " fixed",
+        " to",
+        " the",
+        " wall",
+        ".",
+        " Paul",
+        " chose",
+        " the",
+        " green",
+        " tile",
+        " in",
+        " the",
+        " main",
+        " hall",
+        ",",
+        " and",
+        " Sam",
+        " chose",
+        " the",
+        " same",
+        " tile",
+        " after",
+        " lunch",
+        ".",
+        " The",
+        " floor",
+        " was",
+        " clean",
+        " and",
+        " dry",
+        ".\n\n"
+      ],
+      "queries": {
+        "Paul": {
+          "question": "What color tile did Paul choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            6898,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.\n\nWhat color tile did Paul choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Sam": {
+          "question": "What color tile did Sam choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            8224,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the green tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.\n\nWhat color tile did Sam choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "answers": {
+        "green": {
+          "green": [
+            13250
+          ],
+          " green": [
+            6176
+          ],
+          "Green": [
+            19576
+          ],
+          " Green": [
+            7840
+          ]
+        },
+        "yellow": {
+          "yellow": [
+            27869
+          ],
+          " yellow": [
+            13753
+          ],
+          "Yellow": [
+            47699
+          ],
+          " Yellow": [
+            25462
+          ]
+        }
+      },
+      "spans": {
+        "clean": null,
+        "identity": [
+          42,
+          46
+        ],
+        "before": [
+          35,
+          39
+        ],
+        "cue": [
+          44,
+          46
+        ],
+        "predicate": [
+          42,
+          46
+        ],
+        "after": [
+          51,
+          55
+        ],
+        "suffix": [
+          34,
+          56
+        ]
+      }
+    },
+    "yellow": {
+      "form": "overt",
+      "color": "yellow",
+      "story": "The gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        785,
+        18046,
+        1030,
+        825,
+        10023,
+        315,
+        1817,
+        1894,
+        11,
+        678,
+        8356,
+        311,
+        279,
+        7002,
+        13,
+        6898,
+        14554,
+        279,
+        13753,
+        10023,
+        304,
+        279,
+        1887,
+        13994,
+        11,
+        323,
+        8224,
+        14554,
+        279,
+        1852,
+        10023,
+        1283,
+        15786,
+        13,
+        576,
+        6422,
+        572,
+        4240,
+        323,
+        9058,
+        382
+      ],
+      "edit": 33,
+      "tokens": [
+        "<|im_start|>",
+        "user",
+        "\n",
+        "Read",
+        " the",
+        " record",
+        ".",
+        " Answer",
+        " with",
+        " just",
+        " the",
+        " requested",
+        " attribute",
+        " word",
+        ".\n\n",
+        "The",
+        " gallery",
+        " had",
+        " one",
+        " tile",
+        " of",
+        " each",
+        " color",
+        ",",
+        " all",
+        " fixed",
+        " to",
+        " the",
+        " wall",
+        ".",
+        " Paul",
+        " chose",
+        " the",
+        " yellow",
+        " tile",
+        " in",
+        " the",
+        " main",
+        " hall",
+        ",",
+        " and",
+        " Sam",
+        " chose",
+        " the",
+        " same",
+        " tile",
+        " after",
+        " lunch",
+        ".",
+        " The",
+        " floor",
+        " was",
+        " clean",
+        " and",
+        " dry",
+        ".\n\n"
+      ],
+      "queries": {
+        "Paul": {
+          "question": "What color tile did Paul choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            6898,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.\n\nWhat color tile did Paul choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Sam": {
+          "question": "What color tile did Sam choose?",
+          "ids": [
+            3838,
+            1894,
+            10023,
+            1521,
+            8224,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nThe gallery had one tile of each color, all fixed to the wall. Paul chose the yellow tile in the main hall, and Sam chose the same tile after lunch. The floor was clean and dry.\n\nWhat color tile did Sam choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "answers": {
+        "green": {
+          "green": [
+            13250
+          ],
+          " green": [
+            6176
+          ],
+          "Green": [
+            19576
+          ],
+          " Green": [
+            7840
+          ]
+        },
+        "yellow": {
+          "yellow": [
+            27869
+          ],
+          " yellow": [
+            13753
+          ],
+          "Yellow": [
+            47699
+          ],
+          " Yellow": [
+            25462
+          ]
+        }
+      },
+      "spans": {
+        "clean": null,
+        "identity": [
+          42,
+          46
+        ],
+        "before": [
+          35,
+          39
+        ],
+        "cue": [
+          44,
+          46
+        ],
+        "predicate": [
+          42,
+          46
+        ],
+        "after": [
+          51,
+          55
+        ],
+        "suffix": [
+          34,
+          56
+        ]
+      }
+    }
+  }
+}

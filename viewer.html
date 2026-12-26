@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did Too · Inside a language model’s KV cache</title>
+<style>
+:root{--ink:#142540;--muted:#495a70;--line:#cdd5da;--paper:#f7f7f1;--blue:#2149cf;--fresh:#fff0a2;--old:#c9f4d9;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1110px;margin:auto;padding:0 32px 50px}
+nav,.row,.controls,.legend,.between{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:21px;letter-spacing:-.8px;font-weight:800;display:flex;align-items:center;gap:10px}
+.brand:before{content:"";height:23px;width:25px;background:repeating-linear-gradient(90deg,var(--blue) 0 5px,transparent 5px 9px);transform:skewX(-14deg)}
+.label,th,small,.eyebrow{font:600 11px/1.6 var(--mono);letter-spacing:1px;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(34px,5vw,62px);line-height:1.04;letter-spacing:-.052em;font-weight:700}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.6px}
+header{padding:38px 0 27px}
+header p{max-width:740px;font-size:18px;color:var(--muted);margin-top:15px}
+.controls{justify-content:flex-start;gap:15px 36px;margin-bottom:22px}
+.control{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+button{cursor:pointer;color:inherit;font:inherit;background:none;border:0}
+button:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid #5385ff;outline-offset:4px}
+.group{display:flex;border-radius:8px;border:1px solid #b7c1cd;overflow:hidden}
+.group button{font-size:14px;font-weight:550;min-height:39px;padding:8px 14px}
+button:hover{background:#e4ebf5}
+button[aria-pressed="true"]{background:var(--ink);color:white}
+.group:focus-within{overflow:visible}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pane{padding:24px 28px}
+.eyebrow{color:var(--blue)}
+.story{font:clamp(21px,2.45vw,30px)/1.46 Georgia,serif;letter-spacing:-.02em;margin:12px 0 16px}
+mark,.chip{color:#162d3d;border-radius:4px;padding:0 .11em}
+.green{background:var(--old)}
+.yellow{background:var(--fresh)}
+mark.patched{border-bottom:3px solid var(--blue)}
+.legend,.hint,.note{color:var(--muted);font-size:14px}
+.legend{justify-content:flex-start;gap:9px 20px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{height:12px;width:12px;display:inline-block;border-radius:3px;border:1px solid #14254030}
+#sites{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0}
+#sites button{font-weight:530;font-size:14px;border:1px solid #cbd5df;border-radius:7px;padding:9px 12px}
+#sites button[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.rule{border-top:1px solid #dce1e7}
+.answers{display:grid;grid-template-columns:1fr 1fr;background:#f4f7fc;border-top:1px solid #dce1e7}
+.answers>div{padding:20px 28px}
+.answers>div+div{border-left:1px solid var(--line)}
+.answer{font-size:clamp(23px,3vw,36px);font-weight:650;letter-spacing:-1.2px;margin:7px 0 4px;display:flex;align-items:center;gap:12px}
+.answer span:first-child{font-weight:450;color:#586b80}
+.arrow{font-weight:400;color:#68798e}
+.note{margin-top:7px;font-variant-numeric:tabular-nums}
+.map{margin:22px 0;background:#112239;color:white;border-radius:16px;padding:25px 28px}
+.map .hint{color:#c5d3e1;margin-top:9px;max-width:790px}
+canvas{display:block;width:100%;height:270px;touch-action:pan-y}
+#map{margin:14px 0;cursor:crosshair}
+.scale{height:9px;width:112px;background:linear-gradient(90deg,#213750,#245f81,#269e9c,#76dcc0,#ffdf6a);border-radius:2px}
+.scaleWrap,#inspect{font:12px/1.5 var(--mono);color:#dcf4ff}
+.scaleWrap{display:flex;gap:9px;align-items:center}
+#inspect{min-height:20px;margin:4px 0}
+summary{cursor:pointer;font-size:18px;font-weight:650;letter-spacing:-.25px;padding:16px 0}
+details{border-bottom:1px solid var(--line)}
+details p{margin:0 0 16px;max-width:820px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:15px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+th,td{padding:9px 12px;border-bottom:1px solid #d9dfe5}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600}
+tr.selected{background:#e0eaff}
+footer{font-size:14px;margin-top:24px;color:var(--muted)}
+#card{display:none}
+body.share main{display:none}
+body.share #card{display:block;width:1200px;height:675px;padding:38px 55px;background:#102037;color:white}
+#card .brand{font-size:25px}
+#card .brand:before{background:repeating-linear-gradient(90deg,#7ee3c2 0 5px,transparent 5px 9px)}
+#card .label{color:#9ce5da;font-size:16px;letter-spacing:1.6px}
+#card h1{font-size:64px;margin:23px 0 13px}
+#card p{font:30px Georgia,serif;color:#deebfa}
+#card canvas{height:235px;margin:12px 0 4px}
+#card .stats{display:flex;gap:70px;margin-top:15px;border-top:1px solid #3b5067;padding-top:17px}
+#card .answer{font-size:33px;letter-spacing:-1px;margin:2px 0}
+#card .answer span:first-child{color:#91e5bb}
+#card .answer b{color:#ffe775}
+#card .aside{margin-left:auto;align-self:center;font-size:18px;line-height:1.42;color:#d5e3f5}
+@media(max-width:660px){
+ main{padding:0 14px 32px}nav{padding:14px 0}nav small{font-size:10px}
+ header{padding:25px 2px 20px}header p{font-size:16px}
+ .control{gap:6px;display:grid}.controls{gap:10px}
+ .group button{font-size:13px;padding:8px 10px}
+ .pane,.map,.answers>div{padding:16px}.answers{grid-template-columns:1fr}
+ .answers>div+div{border-left:0;border-top:1px solid var(--line)}
+ .story{font-size:21px}.map{margin:14px 0}#sites button{font-size:13px;padding:8px 10px}
+ .map .between{gap:10px}#map{height:266px}.note{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><span class="brand">Did Too</span><small>Qwen3-4B · 4-bit · MLX</small></nav>
+<header>
+<h1>Can two words remember a color?</h1>
+<p>Paul chose a tile, and Sam did too. Qwen read two versions of the story with different colors. Swap a piece of its saved memory and see what it answered for each person.</p>
+</header>
+<div class="controls">
+<div class="control"><span class="label">From → to</span><div class="group" id="direction" role="group" aria-label="Color direction"></div></div>
+<div class="control"><span class="label">Wording</span><div class="group" id="form" role="group" aria-label="Wording"></div></div>
+</div>
+<section class="panel">
+<div class="pane">
+<div class="between"><span class="eyebrow">01 &nbsp; The original record</span><small id="position"></small></div>
+<div id="story" class="story"></div>
+<div class="legend" id="legend"></div>
+</div>
+<div class="pane rule">
+<div class="eyebrow">02 &nbsp; Choose which memory to replace</div>
+<div id="sites" role="group" aria-label="Positions to swap"></div>
+<p class="hint" id="operation"></p>
+</div>
+<div class="answers" aria-live="polite" id="results"></div>
+</section>
+<section class="map">
+<div class="between"><h2>What changed inside the cache?</h2><div class="scaleWrap">0 <i class="scale"></i> 1+</div></div>
+<p class="hint">Each cell compares the two original runs at one layer and token. Brighter cells mean a bigger change in keys and values. A gold outline marks the swap.</p>
+<canvas tabindex="0" id="map" aria-label="KV differences. Use arrow keys to inspect a token and layer."></canvas>
+<div id="inspect" aria-live="polite"></div>
+<p class="hint" id="finding"></p>
+</section>
+<details open>
+<summary>How can one position change both answers?</summary>
+<p>At each layer, Qwen saves keys and values for every token it reads. When a question comes in, the keys help the model decide where to look. The values supply information from those positions. Together they form the KV cache.</p>
+<p>The two records differ at a single token. Earlier tokens cannot see that edit. So taking just the color position from the second cache gives the same result as taking the second cache and restoring the entire first record after the color. The audit checked every saved key and value across all 36 layers.</p>
+<p>Both people’s answers followed the color in this story. That leaves open how the model got the answer. A changed state can carry information even if swapping it leaves the final word unchanged.</p>
+</details>
+<details>
+<summary>All swaps and first-token scores</summary>
+<div class="scroll"><table><thead><tr><th>Swap</th><th>Paul</th><th>Δ score</th><th>Sam</th><th>Δ score</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p id="explain"></p>
+<p>The original run scored lowercase tokens. The generated answers began with capitals. These scores probe a pair of possible tokens, not the probability of the displayed answers.</p>
+</details>
+<details>
+<summary>What was measured?</summary>
+<p>One story, two wordings, two edit directions, two questions and seven cache conditions produced 56 readouts. Eight more checked the equivalent one-position swap. These are repeated measurements on one example. The questions were appended separately to private copies of the same record. All outputs used greedy generation.</p>
+<p>The chart starts at Paul. Unshown earlier tokens all have zero change. Each cell is the Euclidean distance between concatenated key and value vectors divided by the root mean square of the two vector lengths. Color uses a square-root scale capped at 1. The inspected number is uncapped. Layer numbers start at 1 and token positions at 0.</p>
+<p>Both full records were processed to supply the swap. This replay measures neither a speedup nor how often other models or stories behave this way. The raw runs and exact prompts are included with the source.</p>
+</details>
+<footer>Offline replay · No live model or network connection required.</footer>
+</main>
+<div id="card">
+<div class="between"><span class="brand">Did Too</span><span class="label">Qwen3-4B &nbsp;/&nbsp; 36 layers &nbsp;/&nbsp; One story</span></div>
+<h1>One token changed both answers.</h1>
+<p>Paul chose the <mark class="green">green</mark> tile in the main hall, and Sam did too after lunch.</p>
+<canvas id="social"></canvas>
+<div class="between"><div class="label">KV change across 36 layers</div><div class="scaleWrap">No change <i class="scale"></i> Larger change</div></div>
+<div class="stats" id="stats"></div>
+</div>
+<script type="application/json" id="data">/*RUN_DATA*/</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const card=new URLSearchParams(location.search).has('card');
+if(card)document.body.classList.add('share');
+const state={form:'ellipsis',from:'green',site:'source'};
+const people=['Paul','Sam'];
+const to=()=>state.from==='green'?'yellow':'green';
+const doc=()=>data.docs[state.form][state.from];
+const map=()=>data.maps[state.form];
+const labels=()=>({clean:'No swap',source:'Color only',cue:state.form==='ellipsis'?'“did too”':'“same tile”',predicate:'Full window',before:'Before',after:'After',suffix:'All after color',identity:'Self-copy',whole:'Whole record'});
+function span(){
+ const d=doc();
+ if(state.site==='source')return [d.edit,d.edit+1];
+ if(state.site==='whole')return [0,d.prefix.length];
+ return d.spans[state.site];
+}
+function result(site,person){
+ const color=(site==='source'||site==='whole')?to():state.from;
+ return data.rows.find(r=>r.form===state.form&&r.new===color&&r.person===person&&r.site===(site==='whole'?'clean':site));
+}
+function change(site,person){
+ const margin=r=>r.logits[to()]-r.logits[state.from];
+ const d=margin(result(site,person))-margin(result('clean',person));
+ return (d>0?'+':'')+d.toFixed(3);
+}
+function group(id,options,field){
+ const box=$(id);
+ box.replaceChildren();
+ for(const [key,label] of Object.entries(options)){
+  const button=document.createElement('button');
+  button.textContent=label;
+  button.setAttribute('aria-pressed',state[field]===key);
+  button.onclick=()=>{state[field]=key;render();box.children[Object.keys(options).indexOf(key)].focus({preventScroll:true})};
+  box.append(button);
+ }
+}
+function answers(){
+ const d=doc(),s=span(),a=state.from,b=to();
+ const start=d.tokens.join('').indexOf(d.story);
+ const first=d.tokens.slice(0,s?s[0]:0).join('').length;
+ const last=d.tokens.slice(0,s?s[1]:0).join('').length;
+ const highlight=state.site==='identity'?a:b;
+ const lo=Math.max(0,first-start),hi=Math.max(0,Math.min(last-start,d.story.length));
+ $('story').replaceChildren();
+ if(s){
+  const tag=document.createElement('mark');
+  tag.className=highlight+' patched';
+  const leading=d.story[lo]===' '?1:0;
+  tag.textContent=d.story.slice(lo+leading,hi);
+  $('story').append(d.story.slice(0,lo+leading),tag,d.story.slice(hi));
+ }else $('story').textContent=d.story;
+ $('position').textContent=s?(s[1]-s[0])+' of '+d.prefix.length+' positions':'No positions replaced';
+ $('legend').innerHTML='<span><i class="'+a+'"></i> Original cache · '+a+'</span><span><i class="'+b+'"></i> Donor cache · '+b+'</span>';
+ const action={clean:'Use the original cache to answer each question independently.',source:'Replace only the color’s keys and values with those from “'+b+'”. Leave every later position alone.',suffix:'Keep “'+a+'” and replace every later position with states from the '+b+' record.',identity:'Copy four positions from the original back onto themselves. This checks that copying alone has no effect.',whole:'Use the complete '+b+' record as a reference.'};
+ $('operation').textContent=action[state.site]||'Replace the highlighted positions with the same words from the '+b+' record, across all 36 layers.';
+ const content=people.map(p=>{
+  const original=result('clean',p).text,answer=result(state.site,p).text;
+  return '<div><div class="'+(card?'label':'question')+'">'+(card?p:d.queries[p].question)+'</div><div class="answer"><span>'+original+'</span><span class="arrow">→</span><b class="'+(card?'':'chip '+answer.toLowerCase().replace('.',''))+'">'+answer+'</b></div>'+(card?'':'<div class="note">Original → after swap · '+(original===answer?'unchanged':'changed')+'</div>')+'</div>';
+ }).join('');
+ $('results').innerHTML=content;
+ $('stats').innerHTML=content+'<div class="aside">Only the color’s KV entries were swapped.<br>All 20 later positions stayed in the old cache.</div>';
+ $('matrix').innerHTML=Object.entries(labels()).map(([k,v])=>'<tr class="'+(state.site===k?'selected':'')+'"><td>'+v+'</td>'+people.map(p=>'<td>'+result(k,p).text+'</td><td>'+change(k,p)+'</td>').join('')+'</tr>').join('');
+ $('explain').textContent='Each Δ is the change from the original in the first-token logit for “'+b+'” minus the one for “'+a+'”. Positive values favor '+b+' more than before. The whole-record row uses the other clean run.';
+ const changed=map()[0].slice(d.edit+1).map((_,i)=>map().some(r=>r[d.edit+1+i]>0)).filter(Boolean).length;
+ $('finding').textContent='The edit changed saved states at all '+changed+' later positions. Restoring those old states still left both answers correct. Move over the grid or use the arrow keys to inspect the values.';
+}
+const ramp=[[33,55,80],[36,95,129],[38,158,156],[118,220,192],[255,223,106]];
+function paint(value){
+ const k=Math.sqrt(Math.min(value,1))*4,lo=Math.min(3,Math.floor(k));
+ return 'rgb('+ramp[lo].map((v,i)=>Math.round(v+(ramp[lo+1][i]-v)*(k-lo))).join(',')+')';
+}
+let plot,inspect;
+function draw(){
+ const canvas=$(card?'social':'map'),ctx=canvas.getContext('2d');
+ const w=canvas.clientWidth,h=canvas.clientHeight,dpr=window.devicePixelRatio||1;
+ canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);
+ const d=doc(),start=d.tokens.indexOf(' Paul'),tokens=d.tokens.slice(start);
+ const left=34,top=card?44:60,n=tokens.length,dx=(w-left-4)/n,dy=(h-top-3)/36;
+ plot={left,top,start,dx,dy,n};
+ ctx.font=(card?'14px':dx<13?'10px':'12px')+' ui-monospace, monospace';
+ const s=span();
+ tokens.forEach((t,i)=>{
+  const x=left+i*dx,selected=s&&i+start>=s[0]&&i+start<s[1];
+  ctx.fillStyle=selected?'#ffe578':'#d1dce8';
+  ctx.save();ctx.translate(x+dx/2,top-10);
+  if(dx<31){ctx.rotate(-Math.PI/2);ctx.textAlign='left'}
+  else{ctx.rotate(-.54);ctx.textAlign='left'}
+  ctx.fillText(t.trim(),0,0);ctx.restore();
+  map().forEach((row,j)=>{
+   ctx.fillStyle=paint(row[i+start]);
+   ctx.fillRect(x,top+j*dy,dx-Math.min(1,dx*.11),dy-.4);
+  });
+ });
+ ctx.fillStyle='#abc4d6';ctx.textAlign='right';
+ for(const j of [1,12,24,36])ctx.fillText(j,left-8,top+(j-1)*dy+4);
+ if(s){
+  const x=left+Math.max(0,s[0]-start)*dx;
+  ctx.strokeStyle='#ffec92';ctx.lineWidth=2;
+  ctx.strokeRect(x-1,top-2,(s[1]-Math.max(s[0],start))*dx+1,dy*36+3);
+ }
+ if(!card&&inspect){
+  const i=inspect[0],j=inspect[1];
+  ctx.strokeStyle='white';ctx.lineWidth=1.5;
+  ctx.strokeRect(left+(i-start)*dx,top+j*dy,dx-1,dy);
+  $('inspect').textContent='Layer '+(j+1)+'  ·  Token '+i+' “'+d.tokens[i].trim()+'”  ·  Relative change '+map()[j][i].toFixed(5);
+ }
+}
+function render(){
+ group('direction',{green:'Green → Yellow',yellow:'Yellow → Green'},'from');
+ group('form',{ellipsis:'did too',overt:'chose the same tile'},'form');
+ group('sites',labels(),'site');
+ answers();
+ inspect=[doc().spans.cue[0],17];
+ draw();
+}
+$('map').onpointermove=$('map').onpointerdown=e=>{
+ const {left,top,start,dx,dy,n}=plot;
+ const i=Math.floor((e.offsetX-left)/dx),j=Math.floor((e.offsetY-top)/dy);
+ if(i>=0&&i<n&&j>=0&&j<36){inspect=[i+start,j];draw()}
+};
+$('map').onkeydown=e=>{
+ if(!e.key.startsWith('Arrow'))return;
+ e.preventDefault();
+ const {start,n}=plot;
+ inspect=[Math.min(start+n-1,Math.max(start,inspect[0]+(e.key==='ArrowRight')-(e.key==='ArrowLeft'))),
+          Math.min(35,Math.max(0,inspect[1]+(e.key==='ArrowDown')-(e.key==='ArrowUp')))];
+ draw();
+};
+window.addEventListener('resize',draw);
+render();
+</script>
+</body>
+</html>
