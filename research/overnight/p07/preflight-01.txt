@@ -1,0 +1,73 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+kite-ellipsis <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each kite has a unique letter. Diana chose kite F, and Max did too.
+Kite F is red. Kite J is blue. Kite K is yellow.
+
+Copy list: J, K, F.
+
+
+kite-overt <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each kite has a unique letter. Diana chose kite F, and Max chose the same kite.
+Kite F is red. Kite J is blue. Kite K is yellow.
+
+Copy list: J, K, F.
+
+
+cup-ellipsis <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each cup has a unique letter. Tom chose cup P, and Vera did too.
+Cup L is black. Cup P is white. Cup T is green.
+
+Copy list: T, L, P.
+
+
+cup-overt <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each cup has a unique letter. Tom chose cup P, and Vera chose the same cup.
+Cup L is black. Cup P is white. Cup T is green.
+
+Copy list: T, L, P.
+
+
+box-ellipsis <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each box has a unique letter. Iris chose box D, and Dean did too.
+Box R is purple. Box B is pink. Box D is orange.
+
+Copy list: B, D, R.
+
+
+box-overt <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each box has a unique letter. Iris chose box D, and Dean chose the same box.
+Box R is purple. Box B is pink. Box D is orange.
+
+Copy list: B, D, R.
+
+
+bag-ellipsis <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bag has a unique letter. Alan chose bag S, and Zoe did too.
+Bag S is gold. Bag V is brown. Bag M is gray.
+
+Copy list: M, S, V.
+
+
+bag-overt <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bag has a unique letter. Alan chose bag S, and Zoe chose the same bag.
+Bag S is gold. Bag V is brown. Bag M is gray.
+
+Copy list: M, S, V.
+
+

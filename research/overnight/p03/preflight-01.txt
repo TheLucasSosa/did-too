@@ -1,0 +1,73 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+tent-ellipsis-J-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each tent has a unique letter. Rose chose tent J, and Oscar did too at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.
+
+
+['What is the letter of the tent Rose chose?', 'What is the color of the tent Rose chose?', 'What is the letter of the tent Oscar chose?', 'What is the color of the tent Oscar chose?']
+tent-overt-J-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each tent has a unique letter. Rose chose tent J, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.
+
+
+['What is the letter of the tent Rose chose?', 'What is the color of the tent Rose chose?', 'What is the letter of the tent Oscar chose?', 'What is the color of the tent Oscar chose?']
+van-ellipsis-C-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each van has a unique letter. Henry selected van C, and Anna did too after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.
+
+
+['What is the letter of the van Henry selected?', 'What is the color of the van Henry selected?', 'What is the letter of the van Anna selected?', 'What is the color of the van Anna selected?']
+van-overt-C-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each van has a unique letter. Henry selected van C, and Anna selected the same van after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.
+
+
+['What is the letter of the van Henry selected?', 'What is the color of the van Henry selected?', 'What is the letter of the van Anna selected?', 'What is the color of the van Anna selected?']
+cap-ellipsis-B-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each cap has a unique letter. Lisa picked cap B, and Mark did too before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.
+
+
+['What is the letter of the cap Lisa picked?', 'What is the color of the cap Lisa picked?', 'What is the letter of the cap Mark picked?', 'What is the color of the cap Mark picked?']
+cap-overt-B-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each cap has a unique letter. Lisa picked cap B, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.
+
+
+['What is the letter of the cap Lisa picked?', 'What is the color of the cap Lisa picked?', 'What is the letter of the cap Mark picked?', 'What is the color of the cap Mark picked?']
+chair-ellipsis-Q-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Peter chose chair Q, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.
+
+
+['What is the letter of the chair Peter chose?', 'What is the color of the chair Peter chose?', 'What is the letter of the chair Jane chose?', 'What is the color of the chair Jane chose?']
+chair-overt-Q-0 [25, 26] <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each chair has a unique letter. Peter chose chair Q, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.
+
+
+['What is the letter of the chair Peter chose?', 'What is the color of the chair Peter chose?', 'What is the letter of the chair Jane chose?', 'What is the color of the chair Jane chose?']

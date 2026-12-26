@@ -1,0 +1,559 @@
+{
+  "ellipsis": {
+    "clean": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        46,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": 0.0,
+        "title1": 0.0,
+        "lower0": 0.0,
+        "lower1": 0.0,
+        "title_diff": 0.0
+      }
+    },
+    "identity": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        46,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": 0.0,
+        "title1": 0.0,
+        "lower0": 0.0,
+        "lower1": 0.0,
+        "title_diff": 0.0
+      }
+    },
+    "write": {
+      "clean_pair": 44,
+      "correct": 42,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": 0.022135416666666668,
+        "title1": 0.0234375,
+        "lower0": 0.01953125,
+        "lower1": 0.015625,
+        "title_diff": 0.0013020833333333322
+      }
+    },
+    "read": {
+      "clean_pair": 44,
+      "correct": 43,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        45,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": 0.010416666666666666,
+        "title1": 0.02734375,
+        "lower0": 0.0,
+        "lower1": 0.01171875,
+        "title_diff": 0.016927083333333336
+      }
+    },
+    "both": {
+      "clean_pair": 44,
+      "correct": 41,
+      "selective": 1,
+      "foil_only": 2,
+      "signed": -1,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        45
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": 0.005208333333333333,
+        "title1": 0.006510416666666667,
+        "lower0": 0.006510416666666667,
+        "lower1": 0.026041666666666668,
+        "title_diff": 0.001302083333333334
+      }
+    },
+    "neutral": {
+      "clean_pair": 44,
+      "correct": 42,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": -0.0078125,
+        "title1": 0.040364583333333336,
+        "lower0": 0.005208333333333333,
+        "lower1": 0.037760416666666664,
+        "title_diff": 0.048177083333333336
+      }
+    },
+    "cue": {
+      "clean_pair": 44,
+      "correct": 42,
+      "selective": 1,
+      "foil_only": 1,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        46
+      ],
+      "actor_donor": [
+        0,
+        1
+      ],
+      "shift": {
+        "title0": -0.0026041666666666665,
+        "title1": -0.014322916666666666,
+        "lower0": -0.00390625,
+        "lower1": -0.026041666666666668,
+        "title_diff": -0.01171875
+      }
+    },
+    "source": {
+      "clean_pair": 44,
+      "correct": 0,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 4,
+      "both_wrong": 43,
+      "both_donor": 40,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        0,
+        5
+      ],
+      "actor_donor": [
+        47,
+        40
+      ],
+      "shift": {
+        "title0": 16.735677083333332,
+        "title1": 13.709635416666666,
+        "lower0": 19.03515625,
+        "lower1": 15.015625,
+        "title_diff": -3.026041666666666
+      }
+    }
+  },
+  "overt": {
+    "clean": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": 0.0,
+        "title1": 0.0,
+        "lower0": 0.0,
+        "lower1": 0.0,
+        "title_diff": 0.0
+      }
+    },
+    "identity": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": 0.0,
+        "title1": 0.0,
+        "lower0": 0.0,
+        "lower1": 0.0,
+        "title_diff": 0.0
+      }
+    },
+    "write": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": 0.005208333333333333,
+        "title1": 0.052083333333333336,
+        "lower0": 0.016927083333333332,
+        "lower1": 0.049479166666666664,
+        "title_diff": 0.046875
+      }
+    },
+    "read": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": -0.0013020833333333333,
+        "title1": 0.037760416666666664,
+        "lower0": -0.016927083333333332,
+        "lower1": 0.044270833333333336,
+        "title_diff": 0.0390625
+      }
+    },
+    "both": {
+      "clean_pair": 44,
+      "correct": 45,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        45,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": -0.005208333333333333,
+        "title1": 0.09895833333333333,
+        "lower0": 0.01171875,
+        "lower1": 0.11067708333333333,
+        "title_diff": 0.10416666666666666
+      }
+    },
+    "neutral": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": -0.013020833333333334,
+        "title1": -0.005208333333333333,
+        "lower0": -0.026041666666666668,
+        "lower1": 0.010416666666666666,
+        "title_diff": 0.0078125
+      }
+    },
+    "cue": {
+      "clean_pair": 44,
+      "correct": 44,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 0,
+      "both_wrong": 0,
+      "both_donor": 0,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        44,
+        48
+      ],
+      "actor_donor": [
+        0,
+        0
+      ],
+      "shift": {
+        "title0": -0.014322916666666666,
+        "title1": 0.03515625,
+        "lower0": -0.01953125,
+        "lower1": 0.01953125,
+        "title_diff": 0.049479166666666664
+      }
+    },
+    "source": {
+      "clean_pair": 44,
+      "correct": 0,
+      "selective": 0,
+      "foil_only": 0,
+      "signed": 0,
+      "mirror": 3,
+      "both_wrong": 44,
+      "both_donor": 43,
+      "cross": 0,
+      "from_clean": 0,
+      "actor_gold": [
+        0,
+        4
+      ],
+      "actor_donor": [
+        47,
+        43
+      ],
+      "shift": {
+        "title0": 16.944010416666668,
+        "title1": 14.02734375,
+        "lower0": 18.8359375,
+        "lower1": 15.114583333333334,
+        "title_diff": -2.916666666666668
+      }
+    }
+  },
+  "families": {
+    "boat": {
+      "ellipsis": 0,
+      "overt": 0,
+      "contrast": 0
+    },
+    "bus": {
+      "ellipsis": 0,
+      "overt": 0,
+      "contrast": 0
+    },
+    "desk": {
+      "ellipsis": 0,
+      "overt": 0,
+      "contrast": 0
+    },
+    "flag": {
+      "ellipsis": 0,
+      "overt": 0,
+      "contrast": 0
+    }
+  },
+  "control": {
+    "joined": {
+      "n": 96,
+      "changed_ids": 7,
+      "maxerr": 1.5
+    },
+    "identity": {
+      "n": 96,
+      "changed_ids": 0,
+      "maxerr": 0.0
+    },
+    "reset": {
+      "n": 96,
+      "changed_ids": 0,
+      "maxerr": 0.0
+    }
+  },
+  "propagation": {
+    "phrase": 96,
+    "neutral": 96,
+    "cue": 96,
+    "source": 96
+  },
+  "quality": {
+    "main": 1344,
+    "clean": 96,
+    "correct": 92,
+    "malformed": 0,
+    "caps": 0,
+    "all_malformed": 0,
+    "all_caps": 0
+  },
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 227217.1543,
+      "io_ms": 282.8438,
+      "peak": 3165633748,
+      "copies": 2448
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 2100,
+      "check": 12,
+      "prefill": 552,
+      "fork": 2448,
+      "read": 1536,
+      "influence": 384,
+      "restore": 288,
+      "block": 8,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1507.3821,
+      "backend": 33.6176,
+      "load": 117.9575,
+      "prefill": 38970.5923,
+      "fork": 16695.8474,
+      "influence": 4530.7437,
+      "restore": 1328.0411
+    },
+    "prefill_ids": 11076,
+    "main": {
+      "input_count": 21504,
+      "calls": 3729,
+      "first_ms": 70383.7106,
+      "completion_ms": 135251.7444,
+      "decode_check_ms": 516.9706,
+      "outputs": 3729,
+      "median_first": 52.298249999999996,
+      "median_completion": 105.5983
+    },
+    "all_reads": {
+      "input_count": 24576,
+      "calls": 4262,
+      "first_ms": 80508.2049,
+      "completion_ms": 154752.5929,
+      "decode_check_ms": 593.1758,
+      "outputs": 4262,
+      "median_first": 52.2946,
+      "median_completion": 105.5566
+    },
+    "checks": {
+      "input_count": 261,
+      "calls": 30,
+      "first_ms": 1200.328,
+      "completion_ms": 1715.2857999999999,
+      "decode_check_ms": 5.3376,
+      "outputs": 30,
+      "median_first": 97.42685,
+      "median_completion": 153.72465
+    },
+    "score_ms": 4405.512,
+    "warmup_ms": 153.5005
+  },
+  "run_sha256": "a34a42a2969a1581d71f1e0af8103f171f925b28519409b6ae25842a0d3dfcd4"
+}

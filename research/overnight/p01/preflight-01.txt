@@ -1,0 +1,67 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+48 documents
+bus-ellipsis-K-0 {'source': [25, 26], 'cue': [29, 31], 'phrase': [29, 33], 'neutral': [36, 40]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bus has a unique letter. Grace chose bus K, and Ben did too at noon. The sky was clear and bright.
+
+Bus K is black. Bus M is white. Bus T is pink.
+
+
+bus-overt-K-0 {'source': [25, 26], 'cue': [31, 33], 'phrase': [29, 33], 'neutral': [38, 42]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bus has a unique letter. Grace chose bus K, and Ben chose the same bus at noon. The sky was clear and bright.
+
+Bus K is black. Bus M is white. Bus T is pink.
+
+
+boat-ellipsis-D-0 {'source': [25, 26], 'cue': [29, 31], 'phrase': [29, 33], 'neutral': [36, 40]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each boat has a unique letter. David selected boat D, and Alice did too after lunch. The lake was calm and still.
+
+Boat G is red. Boat D is brown. Boat F is blue.
+
+
+boat-overt-D-0 {'source': [25, 26], 'cue': [31, 33], 'phrase': [29, 33], 'neutral': [38, 42]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each boat has a unique letter. David selected boat D, and Alice selected the same boat after lunch. The lake was calm and still.
+
+Boat G is red. Boat D is brown. Boat F is blue.
+
+
+flag-ellipsis-P-0 {'source': [25, 26], 'cue': [29, 31], 'phrase': [29, 33], 'neutral': [36, 40]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each flag has a unique letter. Kate picked flag P, and Luke did too that morning. The room was warm and quiet.
+
+Flag S is yellow. Flag V is green. Flag P is purple.
+
+
+flag-overt-P-0 {'source': [25, 26], 'cue': [31, 33], 'phrase': [29, 33], 'neutral': [38, 42]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each flag has a unique letter. Kate picked flag P, and Luke picked the same flag that morning. The room was warm and quiet.
+
+Flag S is yellow. Flag V is green. Flag P is purple.
+
+
+desk-ellipsis-H-0 {'source': [25, 26], 'cue': [29, 31], 'phrase': [29, 33], 'neutral': [36, 40]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each desk has a unique letter. James chose desk H, and Emma did too on Friday. The floor was smooth and flat.
+
+Desk H is orange. Desk R is white. Desk N is gray.
+
+
+desk-overt-H-0 {'source': [25, 26], 'cue': [31, 33], 'phrase': [29, 33], 'neutral': [38, 42]} <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each desk has a unique letter. James chose desk H, and Emma chose the same desk on Friday. The floor was smooth and flat.
+
+Desk H is orange. Desk R is white. Desk N is gray.
+
+
+.venv/bin/python overnight/p01/materials.py  0.74s user 0.12s system 78% cpu 1.096 total

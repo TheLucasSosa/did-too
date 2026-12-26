@@ -1,0 +1,5 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+tent-ellipsis-J-0 [('What is the color of the tent Rose chose?', 24), ('What is the color of the tent marked with the letter you just gave?', 29), ('What is the color of tent J?', 22), ('What letter did you just give?', 21)]
+van-ellipsis-C-0 [('What is the color of the van Henry selected?', 24), ('What is the color of the van marked with the letter you just gave?', 29), ('What is the color of van C?', 22), ('What letter did you just give?', 21)]
+cap-ellipsis-B-0 [('What is the color of the cap Lisa picked?', 24), ('What is the color of the cap marked with the letter you just gave?', 29), ('What is the color of cap B?', 22), ('What letter did you just give?', 21)]
+chair-ellipsis-Q-0 [('What is the color of the chair Peter chose?', 24), ('What is the color of the chair marked with the letter you just gave?', 29), ('What is the color of chair Q?', 22), ('What letter did you just give?', 21)]

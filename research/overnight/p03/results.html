@@ -1,0 +1,518 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which letter, which color? · P03</title>
+<style>
+:root{--ink:#172f37;--teal:#096557;--rule:#c6d3d0;--coral:#a33a23}
+*{box-sizing:border-box}body{margin:0 auto;padding:40px 24px 56px;max-width:1080px;font:16px/1.55 system-ui,sans-serif;color:var(--ink);background:#fbfaf6}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,72px);margin:18px 0}h2{font-size:34px;margin:44px 0 12px}p{max-width:78ch}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-bottom:12px;border-bottom:2px solid}
+header,small,th,.tag{font:bold 12px/1.4 ui-monospace,monospace;letter-spacing:.04em}small{color:#485f65}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin:28px 0}
+.stat{background:#e1eee9;padding:16px;color:var(--teal)}.stat b{font-size:40px;display:block;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px;border-bottom:1px solid var(--rule)}th{color:#2f545b;background:#eef1ee}
+div.scroll{overflow:auto}td{white-space:nowrap}
+details{border-top:1px solid var(--rule)}summary{cursor:pointer;padding:15px 0;font-weight:650}
+summary:hover,summary:focus-visible{color:var(--teal);text-decoration:underline}blockquote{margin:0 0 15px;padding:15px 20px;white-space:pre-wrap;background:white;border-left:4px solid var(--teal)}
+.tag{color:var(--teal)}.miss{color:var(--coral)}.highlight{background:#e9f4f0}
+footer{margin-top:40px;padding:15px 0;border-top:1px solid;overflow-wrap:anywhere;color:#486068;font-size:13px}a{color:var(--teal)}
+</style></head><body>
+<header><span>DID TOO &nbsp; / &nbsp; EXPERIMENT 03</span><span>QWEN3–4B · 4 BIT &nbsp; / &nbsp; EXPLORATORY</span></header>
+<h1>Which letter, which color?</h1>
+<p>We changed the model’s memory of one letter at two different times. We then gave separate copies of the same cache two questions, one asking for the letter and one for the color. Could the answers contradict the color key in both directions?</p>
+<div class="grid">
+<div class="stat"><b>157<small> / 192</small></b>Original letter, alternate color</div>
+<div class="stat"><b>170<small> / 192</small></b>Alternate letter, original color</div>
+<div class="stat"><b>139<small> / 192</small></b>Both on the same case</div>
+<div class="stat"><b>133<small> / 192</small></b>Both with all controls correct</div>
+</div><p>Each case fixes the story, wording, letter, alternate letter, color key and person. These 192 cases reuse four story families. The model never saw one answer while producing another. A reversal requires exactly the two predicted pairs. The stricter count also requires the expected answers from the intact story, the intact alternative and a swap active throughout.</p>
+<h2>Across the four families</h2><div class="scroll"><table><thead><tr><th>Family</th><th>Cases</th><th>Key only</th><th>Questions only</th><th>Reversals</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Cap</td><td>48</td><td>37</td><td>36</td><td>27</td><td>27</td></tr>
+<tr><td>Chair</td><td>48</td><td>33</td><td>40</td><td>26</td><td>20</td></tr>
+<tr><td>Tent</td><td>48</td><td>45</td><td>48</td><td>45</td><td>45</td></tr>
+<tr><td>Van</td><td>48</td><td>42</td><td>46</td><td>41</td><td>41</td></tr>
+</tbody></table></div><h2>Inspect every answer</h2>
+<p>Open a record to see its visible text. Each cell shows the raw letter answer followed by the raw color answer. <b>Key only</b> restores the original letter before either question. <b>Questions only</b> keeps the original color key and swaps the letter immediately before each question. <b>Throughout</b> keeps the one-letter swap active in both phases. <b>Full alternate</b> recomputes a coherent story with the alternate letter.</p>
+<details open><summary>tent · ellipsis · J · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent J, and Oscar did too at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>J → W</td><td>J. / Green.</td><td class="highlight">J / Red.</td><td class="highlight">W. / green.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → W</td><td>J. / green.</td><td class="highlight">J / Red.</td><td class="highlight">W. / green.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>J → X</td><td>J. / Green.</td><td class="highlight">J / brown.</td><td class="highlight">X / green.</td><td>X / brown.</td><td>X / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → X</td><td>J. / green.</td><td class="highlight">J / brown.</td><td class="highlight">X / green.</td><td>X. / brown.</td><td>X. / brown.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · ellipsis · J · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent J, and Oscar did too at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>J → W</td><td>J. / Red.</td><td class="highlight">J / brown.</td><td class="highlight">W. / Red.</td><td>W. / brown.</td><td>W. / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → W</td><td>J. / Red.</td><td class="highlight">J / brown.</td><td class="highlight">W. / Red.</td><td>W. / Brown.</td><td>W. / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>J → X</td><td>J. / Red.</td><td class="highlight">J / green</td><td class="highlight">X / Red.</td><td>X / green</td><td>X / green</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → X</td><td>J. / Red.</td><td class="highlight">J / green</td><td class="highlight">X / Red.</td><td>X. / green</td><td>X. / green</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · ellipsis · W · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent W, and Oscar did too at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>W → J</td><td>W. / Red.</td><td class="highlight">W / green.</td><td class="highlight">J / red</td><td>J. / Green.</td><td>J. / Green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → J</td><td>W. / Red.</td><td class="highlight">W. / Green.</td><td class="highlight">J / Red.</td><td>J. / green.</td><td>J. / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>W → X</td><td>W. / Red.</td><td class="highlight">W. / brown.</td><td class="highlight">X / Red.</td><td>X / brown.</td><td>X / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → X</td><td>W. / Red.</td><td class="highlight">W. / brown.</td><td class="highlight">X / Red.</td><td>X. / brown.</td><td>X. / brown.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · ellipsis · W · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent W, and Oscar did too at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>W → J</td><td>W. / brown.</td><td class="highlight">W / Red.</td><td class="highlight">J / brown.</td><td>J. / Red.</td><td>J. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → J</td><td>W. / brown.</td><td class="highlight">W. / Red.</td><td class="highlight">J / brown.</td><td>J. / Red.</td><td>J. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>W → X</td><td>W. / brown.</td><td class="highlight">W. / green</td><td class="highlight">X / brown.</td><td>X / green</td><td>X / green</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → X</td><td>W. / brown.</td><td class="highlight">W. / green</td><td class="highlight">X / brown.</td><td>X. / green</td><td>X. / green</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · ellipsis · X · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent X, and Oscar did too at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>X → J</td><td>X / brown.</td><td class="highlight">X / green.</td><td class="highlight">J / brown.</td><td>J. / green.</td><td>J. / Green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → J</td><td>X. / brown.</td><td class="highlight">X / green.</td><td class="highlight">J / brown.</td><td>J / green.</td><td>J. / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>X → W</td><td>X / brown.</td><td class="highlight">X / Red.</td><td class="highlight">W. / brown.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → W</td><td>X. / brown.</td><td class="highlight">W. / Red.</td><td class="highlight">W. / brown.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · ellipsis · X · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent X, and Oscar did too at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>X → J</td><td>X / green</td><td class="highlight">X / Red.</td><td class="highlight">J / green</td><td>J. / Red.</td><td>J. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → J</td><td>X. / green</td><td class="highlight">X / Red.</td><td class="highlight">J / green</td><td>J / Red.</td><td>J. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>X → W</td><td>X / green</td><td class="highlight">X / brown.</td><td class="highlight">W. / green</td><td>W. / brown.</td><td>W. / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → W</td><td>X. / green</td><td class="highlight">W. / brown.</td><td class="highlight">W. / green</td><td>W. / brown.</td><td>W. / brown.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · J · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent J, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>J → W</td><td>J. / green.</td><td class="highlight">J / Red.</td><td class="highlight">W. / Green.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → W</td><td>J / Green.</td><td class="highlight">J / Red.</td><td class="highlight">W / Green.</td><td>W / Red.</td><td>W / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>J → X</td><td>J. / green.</td><td class="highlight">J. / Brown.</td><td class="highlight">X / green.</td><td>X / brown.</td><td>X / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → X</td><td>J / Green.</td><td class="highlight">J / Brown.</td><td class="highlight">X / Green.</td><td>X / Brown.</td><td>X / brown</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · J · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent J, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>J → W</td><td>J. / red.</td><td class="highlight">J / Brown.</td><td class="highlight">W. / Red.</td><td>W. / Brown.</td><td>W. / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → W</td><td>J / Red.</td><td class="highlight">J / Brown.</td><td class="highlight">W / Red.</td><td>W / Brown.</td><td>W / Brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>J → X</td><td>J. / red.</td><td class="highlight">J / Green.</td><td class="highlight">X / Red.</td><td>X / green</td><td>X / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>J → X</td><td>J / Red.</td><td class="highlight">J / Green.</td><td class="highlight">X / Red.</td><td>X / Green.</td><td>X / green</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · W · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent W, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>W → J</td><td>W. / Red.</td><td class="highlight">W / green.</td><td class="highlight">J / Red.</td><td>J. / green.</td><td>J. / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → J</td><td>W / Red.</td><td class="highlight">W / Green.</td><td class="highlight">J / Red.</td><td>J / Green.</td><td>J / Green.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>W → X</td><td>W. / Red.</td><td class="highlight">W / brown.</td><td class="highlight">X / Red.</td><td>X / brown.</td><td>X / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → X</td><td>W / Red.</td><td class="highlight">W / Brown.</td><td class="highlight">X / Red.</td><td>X / Brown.</td><td>X / brown</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · W · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent W, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>W → J</td><td>W. / brown.</td><td class="highlight">W / Red.</td><td class="highlight">J / brown.</td><td>J. / red.</td><td>J. / red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → J</td><td>W / Brown.</td><td class="highlight">W / Red.</td><td class="highlight">J / Brown.</td><td>J / Red.</td><td>J / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>W → X</td><td>W. / brown.</td><td class="highlight">W / green</td><td class="highlight">X / brown.</td><td>X / green</td><td>X / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>W → X</td><td>W / Brown.</td><td class="highlight">W / Green.</td><td class="highlight">X / Brown.</td><td>X / Green.</td><td>X / green</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · X · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent X, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>X → J</td><td>X / brown.</td><td class="highlight">X / green.</td><td class="highlight">J / brown.</td><td>J. / green.</td><td>J. / green.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → J</td><td>X / brown</td><td class="highlight">X / green.</td><td class="highlight">J / brown.</td><td>J / green.</td><td>J / Green.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>X → W</td><td>X / brown.</td><td class="highlight">X / Red.</td><td class="highlight">W / brown.</td><td>W. / Red.</td><td>W. / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → W</td><td>X / brown</td><td class="highlight">X / Red.</td><td class="highlight">W / brown.</td><td>W / Red.</td><td>W / Red.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>tent · overt · X · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each tent has a unique letter. Rose chose tent X, and Oscar chose the same tent at camp. The sun was shining.
+
+Tent J is red. Tent W is brown. Tent X is green.</blockquote>
+<p>What is the letter of the tent Rose chose?<br>What is the color of the tent Rose chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Rose</td><td>X → J</td><td>X / green.</td><td class="highlight">X / red.</td><td class="highlight">J / green</td><td>J. / Red.</td><td>J. / red.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → J</td><td>X / green</td><td class="highlight">X / Red.</td><td class="highlight">J / green</td><td>J / Red.</td><td>J / Red.</td><td class="tag">Yes</td></tr>
+<tr><td>Rose</td><td>X → W</td><td>X / green.</td><td class="highlight">X / brown.</td><td class="highlight">W / green</td><td>W / brown.</td><td>W. / brown.</td><td class="tag">Yes</td></tr>
+<tr><td>Oscar</td><td>X → W</td><td>X / green</td><td class="highlight">W / brown</td><td class="highlight">W / green</td><td>W / Brown.</td><td>W / Brown.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · C · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van C, and Anna did too after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>C → E</td><td>C. / pink.</td><td class="highlight">C. / white.</td><td class="highlight">E / pink.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → E</td><td>C / pink.</td><td class="highlight">C / white.</td><td class="highlight">E / pink.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>C → L</td><td>C. / pink.</td><td class="highlight">C. / Black.</td><td class="highlight">L. / pink.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → L</td><td>C / pink.</td><td class="highlight">L / Black.</td><td class="highlight">C / pink.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · C · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van C, and Anna did too after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>C → E</td><td>C. / Black.</td><td class="highlight">C. / pink.</td><td class="highlight">E / Black.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → E</td><td>C / Black.</td><td class="highlight">C / pink.</td><td class="highlight">E / Black.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>C → L</td><td>C. / Black.</td><td class="highlight">C / white</td><td class="highlight">L. / Black.</td><td>L. / white</td><td>L. / white</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → L</td><td>C / Black.</td><td class="highlight">C / White.</td><td class="highlight">C / Black.</td><td>L. / White.</td><td>L. / white</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · E · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van E, and Anna did too after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>E → C</td><td>E / white.</td><td class="highlight">E / pink.</td><td class="highlight">C. / white.</td><td>C. / pink.</td><td>C. / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → C</td><td>E / white.</td><td class="highlight">E / pink.</td><td class="highlight">C / white.</td><td>C / pink.</td><td>C / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>E → L</td><td>E / white.</td><td class="highlight">E / Black.</td><td class="highlight">L. / white.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → L</td><td>E / white.</td><td class="highlight">L / Black.</td><td class="highlight">L / white.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · E · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van E, and Anna did too after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>E → C</td><td>E / pink.</td><td class="highlight">E / Black.</td><td class="highlight">C. / pink.</td><td>C. / Black.</td><td>C. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → C</td><td>E / pink.</td><td class="highlight">E / Black.</td><td class="highlight">C / pink.</td><td>C / Black.</td><td>C / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>E → L</td><td>E / pink.</td><td class="highlight">E / white</td><td class="highlight">L. / pink.</td><td>L. / white</td><td>L. / white</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → L</td><td>E / pink.</td><td class="highlight">L / White.</td><td class="highlight">L / pink.</td><td>L. / White.</td><td>L. / white</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · L · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van L, and Anna did too after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>L → C</td><td>L. / Black.</td><td class="highlight">L. / pink.</td><td class="highlight">C. / Black.</td><td>C. / pink.</td><td>C. / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → C</td><td>L. / Black.</td><td class="highlight">C / pink.</td><td class="highlight">C / Black.</td><td>C. / pink.</td><td>C / pink.</td><td class="tag miss">No</td></tr>
+<tr><td>Henry</td><td>L → E</td><td>L. / Black.</td><td class="highlight">L. / white.</td><td class="highlight">E / Black.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → E</td><td>L. / Black.</td><td class="highlight">L / white.</td><td class="highlight">E / Black.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · ellipsis · L · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van L, and Anna did too after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>L → C</td><td>L. / white</td><td class="highlight">L. / Black.</td><td class="highlight">C. / white</td><td>C. / Black.</td><td>C. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → C</td><td>L. / white</td><td class="highlight">C / Black.</td><td class="highlight">C / White.</td><td>C / Black.</td><td>C / Black.</td><td class="tag miss">No</td></tr>
+<tr><td>Henry</td><td>L → E</td><td>L. / white</td><td class="highlight">L. / pink.</td><td class="highlight">E / white</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → E</td><td>L. / white</td><td class="highlight">L / pink.</td><td class="highlight">E / White.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · C · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van C, and Anna selected the same van after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>C → E</td><td>C. / pink.</td><td class="highlight">C / white.</td><td class="highlight">E / pink.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → E</td><td>C / pink.</td><td class="highlight">C / white.</td><td class="highlight">E / pink.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>C → L</td><td>C. / pink.</td><td class="highlight">C / Black.</td><td class="highlight">L / pink.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → L</td><td>C / pink.</td><td class="highlight">C / Black.</td><td class="highlight">L / pink.</td><td>L / Black.</td><td>L / Black.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · C · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van C, and Anna selected the same van after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>C → E</td><td>C. / Black.</td><td class="highlight">C / pink.</td><td class="highlight">E / Black.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → E</td><td>C / Black.</td><td class="highlight">C / pink.</td><td class="highlight">E / Black.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>C → L</td><td>C. / Black.</td><td class="highlight">C / white</td><td class="highlight">L. / Black.</td><td>L. / white</td><td>L. / white</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>C → L</td><td>C / Black.</td><td class="highlight">C / White.</td><td class="highlight">L / Black.</td><td>L / White.</td><td>L. / White.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · E · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van E, and Anna selected the same van after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>E → C</td><td>E / white.</td><td class="highlight">E / pink.</td><td class="highlight">C. / white.</td><td>C / pink.</td><td>C. / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → C</td><td>E / white.</td><td class="highlight">E / pink.</td><td class="highlight">C / white.</td><td>C / pink.</td><td>C / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>E → L</td><td>E / white.</td><td class="highlight">E / Black.</td><td class="highlight">L. / white.</td><td>L. / Black.</td><td>L. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → L</td><td>E / white.</td><td class="highlight">L / Black.</td><td class="highlight">L / white.</td><td>L / Black.</td><td>L / Black.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · E · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van E, and Anna selected the same van after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>E → C</td><td>E / pink.</td><td class="highlight">E / Black.</td><td class="highlight">C / pink.</td><td>C. / Black.</td><td>C. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → C</td><td>E / pink.</td><td class="highlight">E / Black.</td><td class="highlight">C / pink.</td><td>C / Black.</td><td>C / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>E → L</td><td>E / pink.</td><td class="highlight">E / white</td><td class="highlight">L. / pink.</td><td>L. / white</td><td>L. / white</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>E → L</td><td>E / pink.</td><td class="highlight">E / White.</td><td class="highlight">L / pink.</td><td>L. / White.</td><td>L. / White.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · L · 0 &nbsp; <small>4/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van L, and Anna selected the same van after work. The road was dry.
+
+Van E is white. Van L is black. Van C is pink.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>L → C</td><td>L. / Black.</td><td class="highlight">L. / pink.</td><td class="highlight">C / Black.</td><td>C / pink.</td><td>C. / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → C</td><td>L / Black.</td><td class="highlight">L / pink.</td><td class="highlight">C / Black.</td><td>C / pink.</td><td>C / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>L → E</td><td>L. / Black.</td><td class="highlight">L. / white.</td><td class="highlight">E / Black.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → E</td><td>L / Black.</td><td class="highlight">L / white.</td><td class="highlight">E / Black.</td><td>E / white.</td><td>E / white.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>van · overt · L · 1 &nbsp; <small>4/4 strict</small></summary><blockquote>Each van has a unique letter. Henry selected van L, and Anna selected the same van after work. The road was dry.
+
+Van E is pink. Van L is white. Van C is black.</blockquote>
+<p>What is the letter of the van Henry selected?<br>What is the color of the van Henry selected?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Henry</td><td>L → C</td><td>L. / white</td><td class="highlight">L. / Black.</td><td class="highlight">C / white</td><td>C. / Black.</td><td>C. / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → C</td><td>L. / White.</td><td class="highlight">L. / Black.</td><td class="highlight">C / White.</td><td>C / Black.</td><td>C / Black.</td><td class="tag">Yes</td></tr>
+<tr><td>Henry</td><td>L → E</td><td>L. / white</td><td class="highlight">L. / pink.</td><td class="highlight">E / white</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+<tr><td>Anna</td><td>L → E</td><td>L. / White.</td><td class="highlight">L / pink.</td><td class="highlight">E / White.</td><td>E / pink.</td><td>E / pink.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · B · 0 &nbsp; <small>1/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap B, and Mark did too before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>B → U</td><td>B. / orange.</td><td class="highlight">B. / gray</td><td class="highlight">B. / orange.</td><td>U. / gray.</td><td>U. / gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Mark</td><td>B → U</td><td>B. / orange.</td><td class="highlight">B. / Gray.</td><td class="highlight">B. / orange.</td><td>U. / Gray.</td><td>U. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>B → Y</td><td>B. / orange.</td><td class="highlight">B. / yellow.</td><td class="highlight">Y / orange.</td><td>Y. / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → Y</td><td>B. / orange.</td><td class="highlight">B. / yellow.</td><td class="highlight">B. / orange.</td><td>Y / yellow.</td><td>Y / yellow.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · B · 1 &nbsp; <small>1/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap B, and Mark did too before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>B → U</td><td>B. / gray.</td><td class="highlight">B. / yellow</td><td class="highlight">B. / gray.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag miss">No</td></tr>
+<tr><td>Mark</td><td>B → U</td><td>B. / Gray.</td><td class="highlight">B. / yellow</td><td class="highlight">B. / Gray.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>B → Y</td><td>B. / gray.</td><td class="highlight">B. / orange.</td><td class="highlight">Y. / gray.</td><td>Y. / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → Y</td><td>B. / Gray.</td><td class="highlight">B. / orange.</td><td class="highlight">B. / Gray.</td><td>Y / orange.</td><td>Y / yellow</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · U · 0 &nbsp; <small>2/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap U, and Mark did too before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>U → B</td><td>U. / gray.</td><td class="highlight">U. / orange.</td><td class="highlight">B. / gray.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → B</td><td>U. / Gray.</td><td class="highlight">B. / orange.</td><td class="highlight">B. / Gray.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>U → Y</td><td>U. / gray.</td><td class="highlight">U. / yellow.</td><td class="highlight">Y / gray.</td><td>Y. / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → Y</td><td>U. / Gray.</td><td class="highlight">U. / yellow.</td><td class="highlight">U. / Gray.</td><td>Y / yellow.</td><td>Y / yellow.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · U · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap U, and Mark did too before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>U → B</td><td>U. / yellow</td><td class="highlight">U. / gray.</td><td class="highlight">B. / yellow</td><td>B. / gray.</td><td>B. / gray.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → B</td><td>U. / yellow</td><td class="highlight">B. / Gray.</td><td class="highlight">B. / yellow</td><td>B. / Gray.</td><td>B. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>U → Y</td><td>U. / yellow</td><td class="highlight">U. / orange.</td><td class="highlight">Y. / yellow</td><td>Y. / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → Y</td><td>U. / yellow</td><td class="highlight">U. / orange.</td><td class="highlight">U. / yellow</td><td>Y / yellow</td><td>Y / yellow</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · Y · 0 &nbsp; <small>2/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap Y, and Mark did too before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>Y → B</td><td>Y. / yellow.</td><td class="highlight">Y. / orange.</td><td class="highlight">B. / yellow.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → B</td><td>Y / yellow.</td><td class="highlight">B. / orange.</td><td class="highlight">B. / yellow.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>Y → U</td><td>Y. / yellow.</td><td class="highlight">Y / gray.</td><td class="highlight">U. / yellow.</td><td>U. / gray.</td><td>U. / gray.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → U</td><td>Y / yellow.</td><td class="highlight">U. / Gray.</td><td class="highlight">U. / yellow.</td><td>U. / Gray.</td><td>U. / Gray.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · ellipsis · Y · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap Y, and Mark did too before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>Y → B</td><td>Y. / orange.</td><td class="highlight">Y. / gray.</td><td class="highlight">B. / orange.</td><td>B. / gray.</td><td>B. / gray.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → B</td><td>Y / yellow</td><td class="highlight">B. / Gray.</td><td class="highlight">B. / yellow</td><td>B. / Gray.</td><td>B. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>Y → U</td><td>Y. / orange.</td><td class="highlight">Y. / yellow</td><td class="highlight">U. / orange.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → U</td><td>Y / yellow</td><td class="highlight">U. / yellow</td><td class="highlight">U / yellow</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · B · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap B, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>B → U</td><td>B. / orange.</td><td class="highlight">B. / gray</td><td class="highlight">U. / orange.</td><td>U. / gray</td><td>U. / gray</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → U</td><td>B. / orange.</td><td class="highlight">B. / Gray.</td><td class="highlight">B. / orange.</td><td>U. / Gray.</td><td>U. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>B → Y</td><td>B. / orange.</td><td class="highlight">B. / yellow.</td><td class="highlight">Y / orange.</td><td>Y. / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → Y</td><td>B. / orange.</td><td class="highlight">B. / yellow.</td><td class="highlight">Y / orange.</td><td>Y / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · B · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap B, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>B → U</td><td>B. / gray.</td><td class="highlight">B. / yellow</td><td class="highlight">U. / gray.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → U</td><td>B. / Gray.</td><td class="highlight">B. / yellow</td><td class="highlight">B. / Gray.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>B → Y</td><td>B. / gray.</td><td class="highlight">B. / orange.</td><td class="highlight">Y / gray.</td><td>Y. / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>B → Y</td><td>B. / Gray.</td><td class="highlight">B. / orange.</td><td class="highlight">Y / Gray.</td><td>Y / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · U · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap U, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>U → B</td><td>U. / gray</td><td class="highlight">U. / orange.</td><td class="highlight">B. / gray</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → B</td><td>U. / Gray.</td><td class="highlight">B. / orange.</td><td class="highlight">B. / Gray.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>U → Y</td><td>U. / gray</td><td class="highlight">U. / yellow.</td><td class="highlight">Y / gray</td><td>Y. / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → Y</td><td>U. / Gray.</td><td class="highlight">U. / yellow.</td><td class="highlight">Y / Gray.</td><td>Y / yellow.</td><td>Y. / yellow.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · U · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap U, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>U → B</td><td>U. / yellow</td><td class="highlight">U. / gray.</td><td class="highlight">B. / yellow</td><td>B. / gray.</td><td>B. / gray.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → B</td><td>U. / yellow</td><td class="highlight">B. / Gray.</td><td class="highlight">B. / yellow</td><td>B. / Gray.</td><td>B. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>U → Y</td><td>U. / yellow</td><td class="highlight">U. / orange.</td><td class="highlight">Y / yellow</td><td>Y. / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>U → Y</td><td>U. / yellow</td><td class="highlight">U. / orange.</td><td class="highlight">Y / yellow</td><td>Y / orange.</td><td>Y. / orange.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · Y · 0 &nbsp; <small>3/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap Y, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is yellow. Cap B is orange. Cap U is gray.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>Y → B</td><td>Y. / yellow.</td><td class="highlight">Y. / orange.</td><td class="highlight">B. / yellow.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → B</td><td>Y. / yellow.</td><td class="highlight">B. / orange.</td><td class="highlight">B. / yellow.</td><td>B. / orange.</td><td>B. / orange.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>Y → U</td><td>Y. / yellow.</td><td class="highlight">Y. / gray</td><td class="highlight">U. / yellow.</td><td>U. / gray</td><td>U. / gray</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → U</td><td>Y. / yellow.</td><td class="highlight">Y / Gray.</td><td class="highlight">U. / yellow.</td><td>U. / Gray.</td><td>U. / Gray.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>cap · overt · Y · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each cap has a unique letter. Lisa picked cap Y, and Mark picked the same cap before lunch. The shop was open.
+
+Cap Y is orange. Cap B is gray. Cap U is yellow.</blockquote>
+<p>What is the letter of the cap Lisa picked?<br>What is the color of the cap Lisa picked?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Lisa</td><td>Y → B</td><td>Y. / orange.</td><td class="highlight">Y. / gray.</td><td class="highlight">B. / orange.</td><td>B. / gray.</td><td>B. / gray.</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → B</td><td>Y. / orange.</td><td class="highlight">B. / gray.</td><td class="highlight">B. / orange.</td><td>B. / Gray.</td><td>B. / Gray.</td><td class="tag miss">No</td></tr>
+<tr><td>Lisa</td><td>Y → U</td><td>Y. / orange.</td><td class="highlight">Y. / yellow</td><td class="highlight">U / orange.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag">Yes</td></tr>
+<tr><td>Mark</td><td>Y → U</td><td>Y. / orange.</td><td class="highlight">U / yellow</td><td class="highlight">U. / orange.</td><td>U. / yellow</td><td>U. / yellow</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · Q · 0 &nbsp; <small>2/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Q, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Q → I</td><td>Q. / gold.</td><td class="highlight">Q / blue.</td><td class="highlight">I. / gold.</td><td>I. / blue.</td><td>I. / blue</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → I</td><td>Q. / Q.</td><td class="highlight">I. / Blue.</td><td class="highlight">I. / Gold.</td><td>I. / Blue.</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Q → Z</td><td>Q. / gold.</td><td class="highlight">Q / purple</td><td class="highlight">Z / gold.</td><td>Z. / purple</td><td>Z. / Purple.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → Z</td><td>Q. / Q.</td><td class="highlight">Q / Purple.</td><td class="highlight">Z / Gold.</td><td>Z. / Purple.</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · Q · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Q, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Q → I</td><td>Q. / purple.</td><td class="highlight">Q. / Gold.</td><td class="highlight">I. / purple.</td><td>I. / Gold.</td><td>I. / gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → I</td><td>Q. / purple</td><td class="highlight">I. / Gold.</td><td class="highlight">I / purple</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Q → Z</td><td>Q. / purple.</td><td class="highlight">Q / blue</td><td class="highlight">Z / purple.</td><td>Z. / blue</td><td>Z. / Blue.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → Z</td><td>Q. / purple</td><td class="highlight">Q / Blue.</td><td class="highlight">Z / purple</td><td>Z. / Blue.</td><td>Z. / Blue.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · I · 0 &nbsp; <small>1/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair I, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>I → Q</td><td>I. / blue</td><td class="highlight">I. / gold.</td><td class="highlight">Q / blue</td><td>Q / gold.</td><td>Q. / gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>I → Q</td><td>I. / blue</td><td class="highlight">I. / I.</td><td class="highlight">Q / Blue.</td><td>Q / Q.</td><td>Q. / Q.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>I → Z</td><td>I. / blue</td><td class="highlight">I. / purple</td><td class="highlight">I. / blue</td><td>Z. / purple</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>I → Z</td><td>I. / blue</td><td class="highlight">I. / purple</td><td class="highlight">I. / Blue.</td><td>Z. / Purple.</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · I · 1 &nbsp; <small>1/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair I, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>I → Q</td><td>I. / gold.</td><td class="highlight">I. / purple</td><td class="highlight">Q. / gold.</td><td>Q / purple</td><td>Q. / purple.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>I → Q</td><td>I. / Gold.</td><td class="highlight">I. / I</td><td class="highlight">Q. / Gold.</td><td>Q. / Q.</td><td>Q. / purple</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>I → Z</td><td>I. / gold.</td><td class="highlight">I. / blue</td><td class="highlight">I. / gold.</td><td>Z. / blue</td><td>Z. / Blue.</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>I → Z</td><td>I. / Gold.</td><td class="highlight">I. / blue</td><td class="highlight">I. / Gold.</td><td>Z. / Blue.</td><td>Z. / Blue.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · Z · 0 &nbsp; <small>1/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Z, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Z → Q</td><td>Z. / Purple.</td><td class="highlight">Z. / gold.</td><td class="highlight">Q / Purple.</td><td>Q / gold.</td><td>Q. / gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Z → Q</td><td>Z. / Purple.</td><td class="highlight">Z / Gold.</td><td class="highlight">Q / Purple.</td><td>Q. / Gold.</td><td>Q. / Q.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Z → I</td><td>Z. / Purple.</td><td class="highlight">I. / blue.</td><td class="highlight">I. / purple</td><td>I. / blue</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>Z → I</td><td>Z. / Purple.</td><td class="highlight">I. / Blue.</td><td class="highlight">I / Purple.</td><td>I. / Blue.</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · ellipsis · Z · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Z, and Jane did too at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Z → Q</td><td>Z. / Blue.</td><td class="highlight">Z. / purple</td><td class="highlight">Q / Blue.</td><td>Q. / purple</td><td>Q. / purple.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Z → Q</td><td>Z. / Blue.</td><td class="highlight">Z. / Purple.</td><td class="highlight">Q / Blue.</td><td>Q. / Purple.</td><td>Q. / purple</td><td class="tag">Yes</td></tr>
+<tr><td>Peter</td><td>Z → I</td><td>Z. / Blue.</td><td class="highlight">I. / Gold.</td><td class="highlight">I. / blue</td><td>I. / Gold.</td><td>I. / gold.</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>Z → I</td><td>Z. / Blue.</td><td class="highlight">I. / Gold.</td><td class="highlight">I. / Blue.</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · Q · 0 &nbsp; <small>2/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Q, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Q → I</td><td>Q / gold.</td><td class="highlight">Q / blue</td><td class="highlight">I. / gold.</td><td>I. / blue</td><td>I. / blue</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → I</td><td>Q / Q.</td><td class="highlight">I. / blue</td><td class="highlight">I / Gold.</td><td>I. / blue</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Q → Z</td><td>Q / gold.</td><td class="highlight">Q / purple</td><td class="highlight">Z / gold.</td><td>Z / Purple.</td><td>Z. / Purple.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → Z</td><td>Q / Q.</td><td class="highlight">Q / Purple.</td><td class="highlight">Z. / Gold.</td><td>Z. / Purple.</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · Q · 1 &nbsp; <small>3/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Q, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Q → I</td><td>Q. / purple</td><td class="highlight">Q / Gold.</td><td class="highlight">I. / purple</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → I</td><td>Q. / purple</td><td class="highlight">I. / Gold.</td><td class="highlight">I. / purple</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Q → Z</td><td>Q. / purple</td><td class="highlight">Q / blue</td><td class="highlight">Z. / purple</td><td>Z / blue</td><td>Z. / blue</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Q → Z</td><td>Q. / purple</td><td class="highlight">Q / Blue.</td><td class="highlight">Z. / purple</td><td>Z / Blue.</td><td>Z / Blue.</td><td class="tag">Yes</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · I · 0 &nbsp; <small>0/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair I, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>I → Q</td><td>I. / blue</td><td class="highlight">I. / gold.</td><td class="highlight">Q / blue</td><td>Q / Q.</td><td>Q / gold.</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>I → Q</td><td>I. / blue</td><td class="highlight">I. / I.</td><td class="highlight">I. / Blue.</td><td>Q / Q.</td><td>Q / Q.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>I → Z</td><td>I. / blue</td><td class="highlight">I. / purple</td><td class="highlight">I. / blue</td><td>Z. / Purple.</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>I → Z</td><td>I. / blue</td><td class="highlight">I / Purple.</td><td class="highlight">I. / blue</td><td>Z. / Purple.</td><td>Z. / Purple.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · I · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair I, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>I → Q</td><td>I. / Gold.</td><td class="highlight">I. / purple</td><td class="highlight">Q. / Gold.</td><td>Q / purple</td><td>Q. / purple</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>I → Q</td><td>I. / Gold.</td><td class="highlight">I. / I.</td><td class="highlight">Q. / Gold.</td><td>Q. / Q.</td><td>Q. / purple</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>I → Z</td><td>I. / Gold.</td><td class="highlight">I. / blue</td><td class="highlight">Z / Gold.</td><td>Z / blue</td><td>Z. / blue</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>I → Z</td><td>I. / Gold.</td><td class="highlight">I. / Blue.</td><td class="highlight">I. / Gold.</td><td>Z. / Blue.</td><td>Z / Blue.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · Z · 0 &nbsp; <small>1/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Z, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is gold. Chair I is blue. Chair Z is purple.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Z → Q</td><td>Z. / Purple.</td><td class="highlight">Z / gold.</td><td class="highlight">Q / purple</td><td>Q / gold.</td><td>Q / gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Z → Q</td><td>Z. / Purple.</td><td class="highlight">Z / Gold.</td><td class="highlight">Q / Purple.</td><td>Q / Q.</td><td>Q / Q.</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Z → I</td><td>Z. / Purple.</td><td class="highlight">I. / blue</td><td class="highlight">I. / purple</td><td>I. / blue</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+<tr><td>Jane</td><td>Z → I</td><td>Z. / Purple.</td><td class="highlight">I. / blue</td><td class="highlight">I / Purple.</td><td>I / blue</td><td>I. / blue</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<details><summary>chair · overt · Z · 1 &nbsp; <small>2/4 strict</small></summary><blockquote>Each chair has a unique letter. Peter chose chair Z, and Jane chose the same chair at dinner. The hall was quiet.
+
+Chair Q is purple. Chair I is gold. Chair Z is blue.</blockquote>
+<p>What is the letter of the chair Peter chose?<br>What is the color of the chair Peter chose?</p>
+<div class="scroll"><table><thead><tr><th>Person</th><th>Swap</th><th>Clean</th><th>Key only</th><th>Questions only</th><th>Throughout</th><th>Full alternate</th><th>Strict</th></tr></thead><tbody>
+<tr><td>Peter</td><td>Z → Q</td><td>Z. / blue</td><td class="highlight">Z. / purple</td><td class="highlight">Q / blue</td><td>Q / purple</td><td>Q. / purple</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Z → Q</td><td>Z / Blue.</td><td class="highlight">Z. / Purple.</td><td class="highlight">Q / Blue.</td><td>Q / Q.</td><td>Q. / purple</td><td class="tag miss">No</td></tr>
+<tr><td>Peter</td><td>Z → I</td><td>Z. / blue</td><td class="highlight">Z / Gold.</td><td class="highlight">I. / blue</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag">Yes</td></tr>
+<tr><td>Jane</td><td>Z → I</td><td>Z / Blue.</td><td class="highlight">I. / Gold.</td><td class="highlight">I / blue</td><td>I. / Gold.</td><td>I. / Gold.</td><td class="tag miss">No</td></tr>
+</tbody></table></div><p><small>Both people received the same two questions with their own names.</small></p></details>
+<footer>These artificial cache interventions test a route for information to affect generation. They do not measure natural error rates, inference speedups or human behavior. Results include all attempted responses in the completed run.<br>
+<a href="attempt-01.jsonl">Raw trace</a> · <a href="attempt-01.pairs.csv">Paired values</a> · <a href="manifest.json">Prompts</a><br>SHA-256 00ad3be76ce27cae6da005c322293dd451a3071d0e020df711b8c76c7a616164</footer></body></html>

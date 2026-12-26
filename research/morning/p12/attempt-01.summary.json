@@ -1,0 +1,645 @@
+{
+  "trace_sha256": "0c2138b7a043a9c260d9ef746019120524aae6510b8c1ffd0b32ac98eb622cf1",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 120526.9655,
+      "io_ms": 56.813100000000425,
+      "peak": 2919644384,
+      "copies": 1488
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 924,
+      "check": 12,
+      "prefill": 312,
+      "fork": 1488,
+      "read": 600,
+      "history": 24,
+      "immutable": 192,
+      "isolation": 168,
+      "block": 8,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1517.266,
+      "backend": 31.6835,
+      "load": 111.2229,
+      "prefill": 23839.0571,
+      "fork": 5561.1871,
+      "history": 60.435500000000005,
+      "immutable": 315.1524,
+      "isolation": 2334.7819
+    },
+    "prefill_ids": 7248,
+    "score_ms": 22.059,
+    "warmup_ms": 149.3107,
+    "read": {
+      "calls": 1700,
+      "input_count": 10896,
+      "completion_ms": 84674.0487,
+      "decode_check_ms": 177.611,
+      "outputs": 1700,
+      "median_first": 96.73395,
+      "median_completion": 146.2307,
+      "caps": 0,
+      "malformed": 0
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1708.366,
+      "decode_check_ms": 5.351,
+      "outputs": 30,
+      "median_first": 97.624,
+      "median_completion": 151.0985,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "clean": {
+    "box-same": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "box-other": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "bag-same": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "bag-other": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "hat-same": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "hat-other": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "car-same": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    },
+    "car-other": {
+      "letter": 3,
+      "color": 3,
+      "named_color": 3,
+      "ack": 3
+    }
+  },
+  "arms": {
+    "same": {
+      "all": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 17,
+        "named_ok": 24,
+        "donor_win": 19,
+        "visible_win": 5,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 14
+      },
+      "list": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 17,
+        "named_ok": 24,
+        "donor_win": 19,
+        "visible_win": 5,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 14
+      },
+      "rest": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 24,
+        "named_ok": 24,
+        "donor_win": 0,
+        "visible_win": 24,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      }
+    },
+    "other": {
+      "all": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 24,
+        "named_ok": 24,
+        "donor_win": 0,
+        "visible_win": 24,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      },
+      "list": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 24,
+        "named_ok": 24,
+        "donor_win": 0,
+        "visible_win": 24,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      },
+      "rest": {
+        "matched": 24,
+        "changed": 24,
+        "stable": 24,
+        "letter_ok": 24,
+        "named_ok": 24,
+        "donor_win": 0,
+        "visible_win": 24,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      }
+    }
+  },
+  "families": {
+    "bag": {
+      "same": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 2,
+          "named_ok": 6,
+          "donor_win": 4,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 2,
+          "named_ok": 6,
+          "donor_win": 4,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "box": {
+      "same": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 5,
+          "visible_win": 1,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 5
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 5,
+          "visible_win": 1,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 5
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "car": {
+      "same": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 6,
+          "visible_win": 0,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 6
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 6,
+          "visible_win": 0,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 6
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "hat": {
+      "same": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 3,
+          "named_ok": 6,
+          "donor_win": 4,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 3
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 3,
+          "named_ok": 6,
+          "donor_win": 4,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 3
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "all": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "list": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "rest": {
+          "matched": 6,
+          "changed": 6,
+          "stable": 6,
+          "letter_ok": 6,
+          "named_ok": 6,
+          "donor_win": 0,
+          "visible_win": 6,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "same_all-same_list": {
+      "donor_win": {
+        "11": 19,
+        "00": 5
+      },
+      "strict": {
+        "11": 14,
+        "00": 10
+      }
+    },
+    "same_all-same_rest": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_all-other_all": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_all-other_list": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_all-other_rest": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_list-same_rest": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_list-other_all": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_list-other_list": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_list-other_rest": {
+      "donor_win": {
+        "10": 19,
+        "00": 5
+      },
+      "strict": {
+        "10": 14,
+        "00": 10
+      }
+    },
+    "same_rest-other_all": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    },
+    "same_rest-other_list": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    },
+    "same_rest-other_rest": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    },
+    "other_all-other_list": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    },
+    "other_all-other_rest": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    },
+    "other_list-other_rest": {
+      "donor_win": {
+        "00": 24
+      },
+      "strict": {
+        "00": 24
+      }
+    }
+  }
+}

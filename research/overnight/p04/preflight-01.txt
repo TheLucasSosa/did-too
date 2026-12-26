@@ -1,0 +1,31 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+tent-ellipsis-J-0 ['J', 'W', 'X'] W
+tent-overt-J-0 ['J', 'W', 'X'] W
+van-ellipsis-C-0 ['E', 'L', 'C'] E
+van-overt-C-0 ['E', 'L', 'C'] E
+cap-ellipsis-B-0 ['Y', 'B', 'U'] U
+cap-overt-B-0 ['Y', 'B', 'U'] U
+chair-ellipsis-Q-0 ['Q', 'I', 'Z'] I
+chair-overt-Q-0 ['Q', 'I', 'Z'] I
+<|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each tent has a unique letter. Rose chose tent J, and Oscar did too at camp. The sun was shining.
+
+Tent J is green. Tent W is red. Tent X is brown.
+
+What is the letter of the tent Rose chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+J<|im_end|>
+<|im_start|>user
+What is the color of the tent Rose chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+

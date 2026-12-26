@@ -1,0 +1,445 @@
+{
+  "sha256": "b0ef14f4927720b77424bb6628f0808d6842dda2d7b2c4cbf6c5900d60ef7a07",
+  "all": {
+    "actor": {
+      "three": 0,
+      "tracking": 94,
+      "foil": 1,
+      "invariant": 92,
+      "correct": 142,
+      "invalid": 3
+    },
+    "previous": {
+      "three": 0,
+      "tracking": 98,
+      "foil": 6,
+      "invariant": 78,
+      "correct": 98,
+      "invalid": 4
+    },
+    "named": {
+      "three": 95,
+      "tracking": 287,
+      "foil": 96,
+      "invariant": 0,
+      "correct": 287,
+      "invalid": 1
+    },
+    "repeat": {
+      "three": 52,
+      "tracking": 243,
+      "foil": 52,
+      "invariant": 1,
+      "correct": 243,
+      "invalid": 14
+    }
+  },
+  "families": {
+    "cap": {
+      "actor": {
+        "three": 0,
+        "tracking": 24,
+        "foil": 0,
+        "invariant": 24,
+        "correct": 36,
+        "invalid": 0
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 27,
+        "foil": 1,
+        "invariant": 19,
+        "correct": 27,
+        "invalid": 0
+      },
+      "named": {
+        "three": 24,
+        "tracking": 72,
+        "foil": 24,
+        "invariant": 0,
+        "correct": 72,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 15,
+        "tracking": 63,
+        "foil": 15,
+        "invariant": 0,
+        "correct": 63,
+        "invalid": 0
+      }
+    },
+    "chair": {
+      "actor": {
+        "three": 0,
+        "tracking": 22,
+        "foil": 1,
+        "invariant": 20,
+        "correct": 34,
+        "invalid": 3
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 19,
+        "foil": 1,
+        "invariant": 16,
+        "correct": 19,
+        "invalid": 4
+      },
+      "named": {
+        "three": 23,
+        "tracking": 71,
+        "foil": 24,
+        "invariant": 0,
+        "correct": 71,
+        "invalid": 1
+      },
+      "repeat": {
+        "three": 5,
+        "tracking": 52,
+        "foil": 5,
+        "invariant": 1,
+        "correct": 52,
+        "invalid": 14
+      }
+    },
+    "tent": {
+      "actor": {
+        "three": 0,
+        "tracking": 24,
+        "foil": 0,
+        "invariant": 24,
+        "correct": 36,
+        "invalid": 0
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 26,
+        "foil": 2,
+        "invariant": 21,
+        "correct": 26,
+        "invalid": 0
+      },
+      "named": {
+        "three": 24,
+        "tracking": 72,
+        "foil": 24,
+        "invariant": 0,
+        "correct": 72,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 13,
+        "tracking": 61,
+        "foil": 13,
+        "invariant": 0,
+        "correct": 61,
+        "invalid": 0
+      }
+    },
+    "van": {
+      "actor": {
+        "three": 0,
+        "tracking": 24,
+        "foil": 0,
+        "invariant": 24,
+        "correct": 36,
+        "invalid": 0
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 26,
+        "foil": 2,
+        "invariant": 22,
+        "correct": 26,
+        "invalid": 0
+      },
+      "named": {
+        "three": 24,
+        "tracking": 72,
+        "foil": 24,
+        "invariant": 0,
+        "correct": 72,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 19,
+        "tracking": 67,
+        "foil": 19,
+        "invariant": 0,
+        "correct": 67,
+        "invalid": 0
+      }
+    }
+  },
+  "arms": {
+    "read": {
+      "actor": {
+        "three": 0,
+        "tracking": 48,
+        "foil": 1,
+        "invariant": 46,
+        "correct": 142,
+        "invalid": 1
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 48,
+        "foil": 1,
+        "invariant": 42,
+        "correct": 48,
+        "invalid": 0
+      },
+      "named": {
+        "three": 48,
+        "tracking": 144,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 144,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 24,
+        "tracking": 120,
+        "foil": 24,
+        "invariant": 0,
+        "correct": 120,
+        "invalid": 8
+      }
+    },
+    "write": {
+      "actor": {
+        "three": 0,
+        "tracking": 46,
+        "foil": 0,
+        "invariant": 46,
+        "correct": 0,
+        "invalid": 2
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 50,
+        "foil": 5,
+        "invariant": 36,
+        "correct": 50,
+        "invalid": 4
+      },
+      "named": {
+        "three": 47,
+        "tracking": 143,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 143,
+        "invalid": 1
+      },
+      "repeat": {
+        "three": 28,
+        "tracking": 123,
+        "foil": 28,
+        "invariant": 1,
+        "correct": 123,
+        "invalid": 6
+      }
+    }
+  },
+  "forms": {
+    "ellipsis": {
+      "actor": {
+        "three": 0,
+        "tracking": 45,
+        "foil": 0,
+        "invariant": 45,
+        "correct": 71,
+        "invalid": 3
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 45,
+        "foil": 2,
+        "invariant": 42,
+        "correct": 45,
+        "invalid": 2
+      },
+      "named": {
+        "three": 47,
+        "tracking": 143,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 143,
+        "invalid": 1
+      },
+      "repeat": {
+        "three": 21,
+        "tracking": 116,
+        "foil": 21,
+        "invariant": 1,
+        "correct": 116,
+        "invalid": 7
+      }
+    },
+    "overt": {
+      "actor": {
+        "three": 0,
+        "tracking": 49,
+        "foil": 1,
+        "invariant": 47,
+        "correct": 71,
+        "invalid": 0
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 53,
+        "foil": 4,
+        "invariant": 36,
+        "correct": 53,
+        "invalid": 2
+      },
+      "named": {
+        "three": 48,
+        "tracking": 144,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 144,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 31,
+        "tracking": 127,
+        "foil": 31,
+        "invariant": 0,
+        "correct": 127,
+        "invalid": 7
+      }
+    }
+  },
+  "roles": {
+    "0": {
+      "actor": {
+        "three": 0,
+        "tracking": 47,
+        "foil": 0,
+        "invariant": 47,
+        "correct": 72,
+        "invalid": 1
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 50,
+        "foil": 2,
+        "invariant": 42,
+        "correct": 50,
+        "invalid": 1
+      },
+      "named": {
+        "three": 47,
+        "tracking": 143,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 143,
+        "invalid": 1
+      },
+      "repeat": {
+        "three": 18,
+        "tracking": 113,
+        "foil": 18,
+        "invariant": 1,
+        "correct": 113,
+        "invalid": 6
+      }
+    },
+    "1": {
+      "actor": {
+        "three": 0,
+        "tracking": 47,
+        "foil": 1,
+        "invariant": 45,
+        "correct": 70,
+        "invalid": 2
+      },
+      "previous": {
+        "three": 0,
+        "tracking": 48,
+        "foil": 4,
+        "invariant": 36,
+        "correct": 48,
+        "invalid": 3
+      },
+      "named": {
+        "three": 48,
+        "tracking": 144,
+        "foil": 48,
+        "invariant": 0,
+        "correct": 144,
+        "invalid": 0
+      },
+      "repeat": {
+        "three": 34,
+        "tracking": 130,
+        "foil": 34,
+        "invariant": 0,
+        "correct": 130,
+        "invalid": 8
+      }
+    }
+  },
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 224533.8943,
+      "io_ms": 96.13030000000012,
+      "peak": 3012017376,
+      "copies": 2040
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 1932,
+      "check": 12,
+      "prefill": 768,
+      "fork": 2040,
+      "restore": 24,
+      "read": 1152,
+      "history": 288,
+      "immutable": 48,
+      "block": 8,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 2064.8872,
+      "backend": 38.3826,
+      "load": 110.4998,
+      "prefill": 32364.9025,
+      "fork": 5822.0157,
+      "restore": 391.0712,
+      "history": 426.2516,
+      "immutable": 92.95700000000001
+    },
+    "prefill_ids": 4458,
+    "score_ms": 5532.7091,
+    "warmup_ms": 157.4404,
+    "reads": {
+      "calls": 3526,
+      "input_count": 27648,
+      "completion_ms": 175277.3688,
+      "decode_check_ms": 341.1664,
+      "outputs": 3526,
+      "median_first": 99.3579,
+      "median_completion": 149.1673,
+      "caps": 14,
+      "malformed": 14
+    },
+    "checks": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1724.7853,
+      "decode_check_ms": 5.6068,
+      "outputs": 30,
+      "median_first": 97.75245,
+      "median_completion": 152.61855,
+      "caps": 0,
+      "malformed": 0
+    }
+  }
+}

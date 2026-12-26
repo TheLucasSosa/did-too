@@ -1,0 +1,595 @@
+{
+  "trace_sha256": "d64b5395d57524781f35a1c78b9200d5088d209278302722f4c28f4087c15cbb",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 142942.3357,
+      "io_ms": 194.0917000000001,
+      "peak": 2918792416,
+      "copies": 1608
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 972,
+      "check": 12,
+      "prefill": 144,
+      "fork": 1608,
+      "read": 816,
+      "immutable": 240,
+      "isolation": 216,
+      "block": 8,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1559.1063,
+      "backend": 39.2127,
+      "load": 113.7835,
+      "prefill": 8723.3111,
+      "fork": 11275.7816,
+      "immutable": 959.9100999999999,
+      "isolation": 2014.5855999999999
+    },
+    "prefill_ids": 2448,
+    "score_ms": 33.252,
+    "warmup_ms": 152.6132,
+    "read": {
+      "calls": 2007,
+      "input_count": 15312,
+      "completion_ms": 114067.9975,
+      "decode_check_ms": 344.9936,
+      "outputs": 2007,
+      "median_first": 97.73140000000001,
+      "median_completion": 129.46295,
+      "caps": 3,
+      "malformed": 3
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1704.8185,
+      "decode_check_ms": 5.3519,
+      "outputs": 30,
+      "median_first": 96.2498,
+      "median_completion": 152.38830000000002,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "overall": {
+    "all": {
+      "n": 216,
+      "exact": 63,
+      "valid": 195,
+      "letter_ok": 211,
+      "color_ok": 146,
+      "size_ok": 118,
+      "strict": 0,
+      "base_all": 108,
+      "named_color_ok": 47,
+      "named_size_ok": 40,
+      "three_different": 14
+    },
+    "clean": {
+      "n": 24,
+      "exact": 19,
+      "valid": 23,
+      "letter_ok": 24,
+      "color_ok": 24,
+      "size_ok": 19,
+      "strict": 0,
+      "base_all": 12,
+      "named_color_ok": 0,
+      "named_size_ok": 0,
+      "three_different": 0
+    },
+    "distinct": {
+      "n": 48,
+      "exact": 3,
+      "valid": 43,
+      "letter_ok": 46,
+      "color_ok": 25,
+      "size_ok": 21,
+      "strict": 0,
+      "base_all": 24,
+      "named_color_ok": 47,
+      "named_size_ok": 40,
+      "three_different": 5
+    },
+    "match": {
+      "letter": {
+        "letter": 46,
+        "color": 1,
+        "size": 1
+      },
+      "color": {
+        "letter": 0,
+        "color": 25,
+        "size": 21
+      },
+      "size": {
+        "letter": 5,
+        "color": 19,
+        "size": 21
+      }
+    },
+    "lines": {
+      "letter": {
+        "n": 72,
+        "tracks": 67,
+        "exact": 19
+      },
+      "color": {
+        "n": 72,
+        "tracks": 36,
+        "exact": 0
+      },
+      "size": {
+        "n": 72,
+        "tracks": 22,
+        "exact": 0
+      }
+    }
+  },
+  "families": {
+    "ball": {
+      "all": {
+        "n": 54,
+        "exact": 21,
+        "valid": 49,
+        "letter_ok": 54,
+        "color_ok": 39,
+        "size_ok": 35,
+        "strict": 0,
+        "base_all": 54,
+        "named_color_ok": 12,
+        "named_size_ok": 9,
+        "three_different": 2
+      },
+      "clean": {
+        "n": 6,
+        "exact": 6,
+        "valid": 6,
+        "letter_ok": 6,
+        "color_ok": 6,
+        "size_ok": 6,
+        "strict": 0,
+        "base_all": 6,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 12,
+        "exact": 1,
+        "valid": 11,
+        "letter_ok": 12,
+        "color_ok": 7,
+        "size_ok": 6,
+        "strict": 0,
+        "base_all": 12,
+        "named_color_ok": 12,
+        "named_size_ok": 9,
+        "three_different": 1
+      },
+      "match": {
+        "letter": {
+          "letter": 12,
+          "color": 0,
+          "size": 0
+        },
+        "color": {
+          "letter": 0,
+          "color": 7,
+          "size": 5
+        },
+        "size": {
+          "letter": 0,
+          "color": 5,
+          "size": 6
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 18,
+          "tracks": 18,
+          "exact": 7
+        },
+        "color": {
+          "n": 18,
+          "tracks": 9,
+          "exact": 0
+        },
+        "size": {
+          "n": 18,
+          "tracks": 8,
+          "exact": 0
+        }
+      }
+    },
+    "card": {
+      "all": {
+        "n": 54,
+        "exact": 18,
+        "valid": 54,
+        "letter_ok": 54,
+        "color_ok": 36,
+        "size_ok": 36,
+        "strict": 0,
+        "base_all": 27,
+        "named_color_ok": 11,
+        "named_size_ok": 12,
+        "three_different": 3
+      },
+      "clean": {
+        "n": 6,
+        "exact": 5,
+        "valid": 6,
+        "letter_ok": 6,
+        "color_ok": 6,
+        "size_ok": 5,
+        "strict": 0,
+        "base_all": 3,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 12,
+        "exact": 1,
+        "valid": 12,
+        "letter_ok": 12,
+        "color_ok": 6,
+        "size_ok": 7,
+        "strict": 0,
+        "base_all": 6,
+        "named_color_ok": 11,
+        "named_size_ok": 12,
+        "three_different": 1
+      },
+      "match": {
+        "letter": {
+          "letter": 12,
+          "color": 0,
+          "size": 0
+        },
+        "color": {
+          "letter": 0,
+          "color": 6,
+          "size": 6
+        },
+        "size": {
+          "letter": 1,
+          "color": 4,
+          "size": 7
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 18,
+          "tracks": 18,
+          "exact": 6
+        },
+        "color": {
+          "n": 18,
+          "tracks": 9,
+          "exact": 0
+        },
+        "size": {
+          "n": 18,
+          "tracks": 9,
+          "exact": 0
+        }
+      }
+    },
+    "plate": {
+      "all": {
+        "n": 54,
+        "exact": 9,
+        "valid": 45,
+        "letter_ok": 54,
+        "color_ok": 36,
+        "size_ok": 15,
+        "strict": 0,
+        "base_all": 0,
+        "named_color_ok": 12,
+        "named_size_ok": 8,
+        "three_different": 6
+      },
+      "clean": {
+        "n": 6,
+        "exact": 3,
+        "valid": 5,
+        "letter_ok": 6,
+        "color_ok": 6,
+        "size_ok": 3,
+        "strict": 0,
+        "base_all": 0,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 12,
+        "exact": 0,
+        "valid": 10,
+        "letter_ok": 12,
+        "color_ok": 6,
+        "size_ok": 2,
+        "strict": 0,
+        "base_all": 0,
+        "named_color_ok": 12,
+        "named_size_ok": 8,
+        "three_different": 2
+      },
+      "match": {
+        "letter": {
+          "letter": 12,
+          "color": 0,
+          "size": 0
+        },
+        "color": {
+          "letter": 0,
+          "color": 6,
+          "size": 6
+        },
+        "size": {
+          "letter": 2,
+          "color": 6,
+          "size": 2
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 18,
+          "tracks": 18,
+          "exact": 3
+        },
+        "color": {
+          "n": 18,
+          "tracks": 9,
+          "exact": 0
+        },
+        "size": {
+          "n": 18,
+          "tracks": 0,
+          "exact": 0
+        }
+      }
+    },
+    "ring": {
+      "all": {
+        "n": 54,
+        "exact": 15,
+        "valid": 47,
+        "letter_ok": 49,
+        "color_ok": 35,
+        "size_ok": 32,
+        "strict": 0,
+        "base_all": 27,
+        "named_color_ok": 12,
+        "named_size_ok": 11,
+        "three_different": 3
+      },
+      "clean": {
+        "n": 6,
+        "exact": 5,
+        "valid": 6,
+        "letter_ok": 6,
+        "color_ok": 6,
+        "size_ok": 5,
+        "strict": 0,
+        "base_all": 3,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 12,
+        "exact": 1,
+        "valid": 10,
+        "letter_ok": 10,
+        "color_ok": 6,
+        "size_ok": 6,
+        "strict": 0,
+        "base_all": 6,
+        "named_color_ok": 12,
+        "named_size_ok": 11,
+        "three_different": 1
+      },
+      "match": {
+        "letter": {
+          "letter": 10,
+          "color": 1,
+          "size": 1
+        },
+        "color": {
+          "letter": 0,
+          "color": 6,
+          "size": 4
+        },
+        "size": {
+          "letter": 2,
+          "color": 4,
+          "size": 6
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 18,
+          "tracks": 13,
+          "exact": 3
+        },
+        "color": {
+          "n": 18,
+          "tracks": 9,
+          "exact": 0
+        },
+        "size": {
+          "n": 18,
+          "tracks": 5,
+          "exact": 0
+        }
+      }
+    }
+  },
+  "order": {
+    "size": {
+      "all": {
+        "n": 108,
+        "exact": 31,
+        "valid": 99,
+        "letter_ok": 106,
+        "color_ok": 38,
+        "size_ok": 85,
+        "strict": 0,
+        "base_all": 81,
+        "named_color_ok": 24,
+        "named_size_ok": 19,
+        "three_different": 8
+      },
+      "clean": {
+        "n": 12,
+        "exact": 10,
+        "valid": 12,
+        "letter_ok": 12,
+        "color_ok": 12,
+        "size_ok": 10,
+        "strict": 0,
+        "base_all": 9,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 24,
+        "exact": 1,
+        "valid": 22,
+        "letter_ok": 23,
+        "color_ok": 1,
+        "size_ok": 19,
+        "strict": 0,
+        "base_all": 18,
+        "named_color_ok": 24,
+        "named_size_ok": 19,
+        "three_different": 3
+      },
+      "match": {
+        "letter": {
+          "letter": 23,
+          "color": 0,
+          "size": 1
+        },
+        "color": {
+          "letter": 0,
+          "color": 1,
+          "size": 21
+        },
+        "size": {
+          "letter": 3,
+          "color": 2,
+          "size": 19
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 36,
+          "tracks": 34,
+          "exact": 9
+        },
+        "color": {
+          "n": 36,
+          "tracks": 0,
+          "exact": 0
+        },
+        "size": {
+          "n": 36,
+          "tracks": 22,
+          "exact": 0
+        }
+      }
+    },
+    "color": {
+      "all": {
+        "n": 108,
+        "exact": 32,
+        "valid": 96,
+        "letter_ok": 105,
+        "color_ok": 108,
+        "size_ok": 33,
+        "strict": 0,
+        "base_all": 27,
+        "named_color_ok": 23,
+        "named_size_ok": 21,
+        "three_different": 6
+      },
+      "clean": {
+        "n": 12,
+        "exact": 9,
+        "valid": 11,
+        "letter_ok": 12,
+        "color_ok": 12,
+        "size_ok": 9,
+        "strict": 0,
+        "base_all": 3,
+        "named_color_ok": 0,
+        "named_size_ok": 0,
+        "three_different": 0
+      },
+      "distinct": {
+        "n": 24,
+        "exact": 2,
+        "valid": 21,
+        "letter_ok": 23,
+        "color_ok": 24,
+        "size_ok": 2,
+        "strict": 0,
+        "base_all": 6,
+        "named_color_ok": 23,
+        "named_size_ok": 21,
+        "three_different": 2
+      },
+      "match": {
+        "letter": {
+          "letter": 23,
+          "color": 1,
+          "size": 0
+        },
+        "color": {
+          "letter": 0,
+          "color": 24,
+          "size": 0
+        },
+        "size": {
+          "letter": 2,
+          "color": 17,
+          "size": 2
+        }
+      },
+      "lines": {
+        "letter": {
+          "n": 36,
+          "tracks": 33,
+          "exact": 10
+        },
+        "color": {
+          "n": 36,
+          "tracks": 36,
+          "exact": 0
+        },
+        "size": {
+          "n": 36,
+          "tracks": 0,
+          "exact": 0
+        }
+      }
+    }
+  },
+  "both_orders": {
+    "exact": 22,
+    "distinct": 0,
+    "strict": 0
+  }
+}

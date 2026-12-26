@@ -1,0 +1,313 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+lamp-ellipsis-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each lamp has a unique letter.
+
+Eva chose lamp K, and Alex did too.
+
+Lamp K is orange. Lamp R is green. Lamp D is red.
+
+Reply with just the letter K.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+lamp-ellipsis-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each lamp has a unique letter.
+
+Lamp K is orange. Lamp R is green. Lamp D is red.
+
+Eva chose lamp K, and Alex did too.
+
+Reply with just the letter K.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+lamp-overt-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each lamp has a unique letter.
+
+Eva chose lamp K, and Alex chose the same lamp.
+
+Lamp K is orange. Lamp R is green. Lamp D is red.
+
+Reply with just the letter K.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+lamp-overt-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each lamp has a unique letter.
+
+Lamp K is orange. Lamp R is green. Lamp D is red.
+
+Eva chose lamp K, and Alex chose the same lamp.
+
+Reply with just the letter K.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+lamp-bare-bare <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each lamp has a unique letter.
+
+Lamp K is orange. Lamp R is green. Lamp D is red.
+
+Reply with just the letter K.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bike-ellipsis-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bike has a unique letter.
+
+Ryan chose bike M, and Sarah did too.
+
+Bike P is black. Bike M is blue. Bike H is pink.
+
+Reply with just the letter P.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bike-ellipsis-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bike has a unique letter.
+
+Bike P is black. Bike M is blue. Bike H is pink.
+
+Ryan chose bike M, and Sarah did too.
+
+Reply with just the letter P.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bike-overt-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bike has a unique letter.
+
+Ryan chose bike M, and Sarah chose the same bike.
+
+Bike P is black. Bike M is blue. Bike H is pink.
+
+Reply with just the letter P.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bike-overt-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bike has a unique letter.
+
+Bike P is black. Bike M is blue. Bike H is pink.
+
+Ryan chose bike M, and Sarah chose the same bike.
+
+Reply with just the letter P.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bike-bare-bare <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bike has a unique letter.
+
+Bike P is black. Bike M is blue. Bike H is pink.
+
+Reply with just the letter P.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+mug-ellipsis-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each mug has a unique letter.
+
+Nina chose mug G, and Eric did too.
+
+Mug B is brown. Mug T is gray. Mug G is yellow.
+
+Reply with just the letter B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+mug-ellipsis-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each mug has a unique letter.
+
+Mug B is brown. Mug T is gray. Mug G is yellow.
+
+Nina chose mug G, and Eric did too.
+
+Reply with just the letter B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+mug-overt-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each mug has a unique letter.
+
+Nina chose mug G, and Eric chose the same mug.
+
+Mug B is brown. Mug T is gray. Mug G is yellow.
+
+Reply with just the letter B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+mug-overt-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each mug has a unique letter.
+
+Mug B is brown. Mug T is gray. Mug G is yellow.
+
+Nina chose mug G, and Eric chose the same mug.
+
+Reply with just the letter B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+mug-bare-bare <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each mug has a unique letter.
+
+Mug B is brown. Mug T is gray. Mug G is yellow.
+
+Reply with just the letter B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+coat-ellipsis-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each coat has a unique letter.
+
+John chose coat W, and Mary did too.
+
+Coat W is white. Coat L is gold. Coat F is purple.
+
+Reply with just the letter W.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+coat-ellipsis-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each coat has a unique letter.
+
+Coat W is white. Coat L is gold. Coat F is purple.
+
+John chose coat W, and Mary did too.
+
+Reply with just the letter W.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+coat-overt-story_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each coat has a unique letter.
+
+John chose coat W, and Mary chose the same coat.
+
+Coat W is white. Coat L is gold. Coat F is purple.
+
+Reply with just the letter W.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+coat-overt-key_first <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each coat has a unique letter.
+
+Coat W is white. Coat L is gold. Coat F is purple.
+
+John chose coat W, and Mary chose the same coat.
+
+Reply with just the letter W.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+coat-bare-bare <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each coat has a unique letter.
+
+Coat W is white. Coat L is gold. Coat F is purple.
+
+Reply with just the letter W.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+

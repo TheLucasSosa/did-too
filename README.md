@@ -2,6 +2,8 @@
 
 **Can two words remember a color?** In one Qwen3-4B example, swapping the cached states for “did too” left both answers alone. Swapping the states for the color itself changed **both** answers, even with the next 20 positions left untouched.
 
+**[Follow-up experiments](research/README.md)** · Can a temporary choice change the answer to a question about colors the model hasn't seen yet? In [P11](research/morning/p11/RESULTS.md), Qwen gave the temporary choice’s color in 33 of 48 comparisons when it could use an altered list only while reading the colors, and 0 of 48 when it could use the list only while answering. [Download the offline replay](research/morning/p11/attempt-01.html) to explore all four stories.
+
 [![A heatmap of 36 Qwen layers. A single highlighted position changes Paul’s and Sam’s answers from green to yellow.](preview.png)](index.html)
 
 **Try the replay** by downloading [index.html](index.html) and opening it in a browser. Everything is inside the file. No install, GPU or server required. On GitHub, use **Download raw file**. The page replays recorded outputs. It makes no live model calls.

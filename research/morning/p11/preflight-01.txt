@@ -1,0 +1,257 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+map-0-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Harry chose map Z.
+
+Map L is available. Map M is available. Map Z is available.
+
+Map Z is pink. Map L is black. Map M is white.
+
+What is the color of the map Harry chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+map-0-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Harry chose map Z.
+
+Map W is available. Map S is available. Map V is available.
+
+Map Z is pink. Map L is black. Map M is white.
+
+What is the color of the map Harry chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+map-1-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Harry chose map Z.
+
+Map L is available. Map M is available. Map Z is available.
+
+Map Z is black. Map L is white. Map M is pink.
+
+What is the color of the map Harry chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+map-1-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each map has a unique letter. Harry chose map Z.
+
+Map W is available. Map S is available. Map V is available.
+
+Map Z is black. Map L is white. Map M is pink.
+
+What is the color of the map Harry chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+ship-0-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each ship has a unique letter. Anna chose ship T.
+
+Ship N is available. Ship T is available. Ship C is available.
+
+Ship T is yellow. Ship C is red. Ship N is blue.
+
+What is the color of the ship Anna chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+ship-0-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each ship has a unique letter. Anna chose ship T.
+
+Ship D is available. Ship L is available. Ship J is available.
+
+Ship T is yellow. Ship C is red. Ship N is blue.
+
+What is the color of the ship Anna chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+ship-1-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each ship has a unique letter. Anna chose ship T.
+
+Ship N is available. Ship T is available. Ship C is available.
+
+Ship T is red. Ship C is blue. Ship N is yellow.
+
+What is the color of the ship Anna chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+ship-1-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each ship has a unique letter. Anna chose ship T.
+
+Ship D is available. Ship L is available. Ship J is available.
+
+Ship T is red. Ship C is blue. Ship N is yellow.
+
+What is the color of the ship Anna chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bed-0-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bed has a unique letter. Eric chose bed Q.
+
+Bed R is available. Bed D is available. Bed Q is available.
+
+Bed Q is green. Bed R is gray. Bed D is gold.
+
+What is the color of the bed Eric chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bed-0-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bed has a unique letter. Eric chose bed Q.
+
+Bed S is available. Bed K is available. Bed N is available.
+
+Bed Q is green. Bed R is gray. Bed D is gold.
+
+What is the color of the bed Eric chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bed-1-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bed has a unique letter. Eric chose bed Q.
+
+Bed R is available. Bed D is available. Bed Q is available.
+
+Bed Q is gray. Bed R is gold. Bed D is green.
+
+What is the color of the bed Eric chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+bed-1-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each bed has a unique letter. Eric chose bed Q.
+
+Bed S is available. Bed K is available. Bed N is available.
+
+Bed Q is gray. Bed R is gold. Bed D is green.
+
+What is the color of the bed Eric chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+wheel-0-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Kate chose wheel J.
+
+Wheel B is available. Wheel J is available. Wheel X is available.
+
+Wheel J is brown. Wheel X is orange. Wheel B is purple.
+
+What is the color of the wheel Kate chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+wheel-0-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Kate chose wheel J.
+
+Wheel P is available. Wheel C is available. Wheel T is available.
+
+Wheel J is brown. Wheel X is orange. Wheel B is purple.
+
+What is the color of the wheel Kate chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+wheel-1-same <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Kate chose wheel J.
+
+Wheel B is available. Wheel J is available. Wheel X is available.
+
+Wheel J is orange. Wheel X is purple. Wheel B is brown.
+
+What is the color of the wheel Kate chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+wheel-1-other <|im_start|>user
+Read the record. Answer with just the requested attribute word.
+
+Each wheel has a unique letter. Kate chose wheel J.
+
+Wheel P is available. Wheel C is available. Wheel T is available.
+
+Wheel J is orange. Wheel X is purple. Wheel B is brown.
+
+What is the color of the wheel Kate chose?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+

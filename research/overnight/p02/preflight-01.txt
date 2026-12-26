@@ -1,0 +1,8 @@
+bus-ellipsis-K-0 26 41 ', and Ben did too at noon. The sky was clear and bright.\n\n'
+bus-overt-K-0 26 43 ', and Ben chose the same bus at noon. The sky was clear and bright.\n\n'
+boat-ellipsis-D-0 26 41 ', and Alice did too after lunch. The lake was calm and still.\n\n'
+boat-overt-D-0 26 43 ', and Alice selected the same boat after lunch. The lake was calm and still.\n\n'
+flag-ellipsis-P-0 26 41 ', and Luke did too that morning. The room was warm and quiet.\n\n'
+flag-overt-P-0 26 43 ', and Luke picked the same flag that morning. The room was warm and quiet.\n\n'
+desk-ellipsis-H-0 26 41 ', and Emma did too on Friday. The floor was smooth and flat.\n\n'
+desk-overt-H-0 26 43 ', and Emma chose the same desk on Friday. The floor was smooth and flat.\n\n'

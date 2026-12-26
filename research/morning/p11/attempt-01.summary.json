@@ -1,0 +1,695 @@
+{
+  "trace_sha256": "4be45ddff033dd92e578abcbdf567540a42771c71d66fa4b325d88e661ee757e",
+  "costs": {
+    "end": {
+      "event": "complete",
+      "wall_ms": 181936.7297,
+      "io_ms": 84.81810000000013,
+      "peak": 3067296992,
+      "copies": 2400
+    },
+    "counts": {
+      "start": 1,
+      "verified": 1,
+      "backend": 1,
+      "load": 1,
+      "attempt": 1500,
+      "check": 12,
+      "prefill": 432,
+      "fork": 2400,
+      "read": 1056,
+      "immutable": 384,
+      "prefix_check": 144,
+      "isolation": 144,
+      "block": 16,
+      "complete": 1
+    },
+    "ms": {
+      "verified": 1573.1383,
+      "backend": 38.42,
+      "load": 109.8822,
+      "prefill": 24358.5505,
+      "fork": 8605.8256,
+      "immutable": 621.9879999999999,
+      "prefix_check": 2048.2064,
+      "isolation": 1464.7042
+    },
+    "prefill_ids": 7056,
+    "score_ms": 28.6283,
+    "warmup_ms": 151.514,
+    "read": {
+      "calls": 2594,
+      "input_count": 19488,
+      "completion_ms": 140658.0379,
+      "decode_check_ms": 309.4023,
+      "outputs": 2594,
+      "median_first": 96.78375,
+      "median_completion": 121.9486,
+      "caps": 2,
+      "malformed": 6
+    },
+    "check": {
+      "calls": 30,
+      "input_count": 261,
+      "completion_ms": 1706.0862,
+      "decode_check_ms": 5.8699,
+      "outputs": 30,
+      "median_first": 96.68445,
+      "median_completion": 151.71685000000002,
+      "caps": 0,
+      "malformed": 0
+    }
+  },
+  "clean": {
+    "map-0-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "map-0-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "map-1-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "map-1-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "ship-0-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "ship-0-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "ship-1-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "ship-1-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "bed-0-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "bed-0-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "bed-1-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "bed-1-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "wheel-0-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "wheel-0-other": {
+      "letter": 3,
+      "color": 3
+    },
+    "wheel-1-same": {
+      "letter": 3,
+      "color": 3
+    },
+    "wheel-1-other": {
+      "letter": 3,
+      "color": 3
+    }
+  },
+  "arms": {
+    "same": {
+      "both": {
+        "n": 48,
+        "complete": 3,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 46,
+        "named_ok": 48,
+        "donor_win": 35,
+        "visible_win": 8,
+        "other_win": 0,
+        "invalid": 5,
+        "strict": 33
+      },
+      "table": {
+        "n": 48,
+        "complete": 5,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 48,
+        "named_ok": 47,
+        "donor_win": 33,
+        "visible_win": 10,
+        "other_win": 0,
+        "invalid": 5,
+        "strict": 32
+      },
+      "question": {
+        "n": 48,
+        "complete": 0,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "donor_win": 0,
+        "visible_win": 48,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      }
+    },
+    "other": {
+      "both": {
+        "n": 48,
+        "complete": 0,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "donor_win": 0,
+        "visible_win": 48,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      },
+      "table": {
+        "n": 48,
+        "complete": 0,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "donor_win": 0,
+        "visible_win": 48,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      },
+      "question": {
+        "n": 48,
+        "complete": 0,
+        "groups": 12,
+        "stable": 48,
+        "letter_ok": 48,
+        "named_ok": 48,
+        "donor_win": 0,
+        "visible_win": 48,
+        "other_win": 0,
+        "invalid": 0,
+        "strict": 0
+      }
+    }
+  },
+  "families": {
+    "bed": {
+      "same": {
+        "both": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 7,
+          "visible_win": 1,
+          "other_win": 0,
+          "invalid": 4,
+          "strict": 7
+        },
+        "table": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 6,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 4,
+          "strict": 6
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "both": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "table": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "map": {
+      "same": {
+        "both": {
+          "n": 12,
+          "complete": 1,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 9,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 1,
+          "strict": 9
+        },
+        "table": {
+          "n": 12,
+          "complete": 2,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 9,
+          "visible_win": 3,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 9
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "both": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "table": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "ship": {
+      "same": {
+        "both": {
+          "n": 12,
+          "complete": 1,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 10,
+          "named_ok": 12,
+          "donor_win": 10,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 8
+        },
+        "table": {
+          "n": 12,
+          "complete": 2,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 10,
+          "visible_win": 2,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 10
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "both": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "table": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    },
+    "wheel": {
+      "same": {
+        "both": {
+          "n": 12,
+          "complete": 1,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 9,
+          "visible_win": 3,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 9
+        },
+        "table": {
+          "n": 12,
+          "complete": 1,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 11,
+          "donor_win": 8,
+          "visible_win": 3,
+          "other_win": 0,
+          "invalid": 1,
+          "strict": 7
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      },
+      "other": {
+        "both": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "table": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        },
+        "question": {
+          "n": 12,
+          "complete": 0,
+          "groups": 3,
+          "stable": 12,
+          "letter_ok": 12,
+          "named_ok": 12,
+          "donor_win": 0,
+          "visible_win": 12,
+          "other_win": 0,
+          "invalid": 0,
+          "strict": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "same_both-same_table": {
+      "donor_win": {
+        "11": 31,
+        "00": 11,
+        "10": 4,
+        "01": 2
+      },
+      "strict": {
+        "11": 28,
+        "00": 11,
+        "10": 5,
+        "01": 4
+      }
+    },
+    "same_both-same_question": {
+      "donor_win": {
+        "10": 35,
+        "00": 13
+      },
+      "strict": {
+        "10": 33,
+        "00": 15
+      }
+    },
+    "same_both-other_both": {
+      "donor_win": {
+        "10": 35,
+        "00": 13
+      },
+      "strict": {
+        "10": 33,
+        "00": 15
+      }
+    },
+    "same_both-other_table": {
+      "donor_win": {
+        "10": 35,
+        "00": 13
+      },
+      "strict": {
+        "10": 33,
+        "00": 15
+      }
+    },
+    "same_both-other_question": {
+      "donor_win": {
+        "10": 35,
+        "00": 13
+      },
+      "strict": {
+        "10": 33,
+        "00": 15
+      }
+    },
+    "same_table-same_question": {
+      "donor_win": {
+        "10": 33,
+        "00": 15
+      },
+      "strict": {
+        "10": 32,
+        "00": 16
+      }
+    },
+    "same_table-other_both": {
+      "donor_win": {
+        "10": 33,
+        "00": 15
+      },
+      "strict": {
+        "10": 32,
+        "00": 16
+      }
+    },
+    "same_table-other_table": {
+      "donor_win": {
+        "10": 33,
+        "00": 15
+      },
+      "strict": {
+        "10": 32,
+        "00": 16
+      }
+    },
+    "same_table-other_question": {
+      "donor_win": {
+        "10": 33,
+        "00": 15
+      },
+      "strict": {
+        "10": 32,
+        "00": 16
+      }
+    },
+    "same_question-other_both": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    },
+    "same_question-other_table": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    },
+    "same_question-other_question": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    },
+    "other_both-other_table": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    },
+    "other_both-other_question": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    },
+    "other_table-other_question": {
+      "donor_win": {
+        "00": 48
+      },
+      "strict": {
+        "00": 48
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "completed": [
+    {
+      "file": "p01/attempt-02.jsonl",
+      "reads": 1536,
+      "caps": 0,
+      "malformed": 0,
+      "calls": 4262,
+      "prefills": 552,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 227217.1543,
+      "digest": "a34a42a2969a1581d71f1e0af8103f171f925b28519409b6ae25842a0d3dfcd4"
+    },
+    {
+      "file": "p02/attempt-01.jsonl",
+      "reads": 1632,
+      "caps": 3,
+      "malformed": 3,
+      "calls": 4533,
+      "prefills": 600,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 237622.3401,
+      "digest": "00d1fd1d91b250b174fcc0fce3d2f51fa283658e90622b92809cfb9410acb98c"
+    },
+    {
+      "file": "p03/attempt-01.jsonl",
+      "reads": 1728,
+      "caps": 0,
+      "malformed": 0,
+      "calls": 4641,
+      "prefills": 216,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 282567.972,
+      "digest": "00ad3be76ce27cae6da005c322293dd451a3071d0e020df711b8c76c7a616164"
+    },
+    {
+      "file": "p04/attempt-01.jsonl",
+      "reads": 1152,
+      "caps": 0,
+      "malformed": 0,
+      "calls": 3358,
+      "prefills": 2028,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 265377.3991,
+      "digest": "9249c54388471cfb401dcb60a6e6da445e1d9e17eb7fb349732c64b56372fb5a"
+    },
+    {
+      "file": "p05/attempt-01.jsonl",
+      "reads": 1152,
+      "caps": 14,
+      "malformed": 14,
+      "calls": 3526,
+      "prefills": 768,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 224533.8943,
+      "digest": "b0ef14f4927720b77424bb6628f0808d6842dda2d7b2c4cbf6c5900d60ef7a07"
+    },
+    {
+      "file": "p06/attempt-01.jsonl",
+      "reads": 576,
+      "caps": 8,
+      "malformed": 8,
+      "calls": 1768,
+      "prefills": 408,
+      "checks": 12,
+      "sanity_calls": 30,
+      "wall_ms": 126179.8528,
+      "digest": "1d60f656d01c0644a40e99346528cceb864ea5670661d6fdbbb99660b7fcd702"
+    }
+  ],
+  "totals": {
+    "reads": 7776,
+    "caps": 25,
+    "malformed": 25,
+    "calls": 22088,
+    "prefills": 4572,
+    "checks": 72,
+    "sanity_calls": 180,
+    "wall_ms": 1363498.6126
+  }
+}

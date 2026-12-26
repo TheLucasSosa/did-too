@@ -1,0 +1,7733 @@
+{
+  "split": "exploratory-only",
+  "revision": "4dcb3d101c2a062e5c1d4bb173588c54ea6c4d25",
+  "seed": 251226,
+  "conditions": {
+    "clean": [
+      null,
+      null
+    ],
+    "identity": [
+      "self",
+      "self"
+    ],
+    "write": [
+      "phrase",
+      null
+    ],
+    "read": [
+      null,
+      "phrase"
+    ],
+    "both": [
+      "phrase",
+      "phrase"
+    ],
+    "neutral": [
+      "neutral",
+      null
+    ],
+    "cue": [
+      "cue",
+      null
+    ],
+    "source": [
+      "source",
+      "source"
+    ]
+  },
+  "docs": [
+    {
+      "key": "bus-ellipsis-K-0",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "K",
+      "legend_number": 0,
+      "donors": [
+        "M",
+        "T"
+      ],
+      "mapping": {
+        "K": "black",
+        "M": "white",
+        "T": "pink"
+      },
+      "gold": "black",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        730,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-ellipsis-K-1",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "K",
+      "legend_number": 1,
+      "donors": [
+        "M",
+        "T"
+      ],
+      "mapping": {
+        "K": "black",
+        "M": "pink",
+        "T": "white"
+      },
+      "gold": "black",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        730,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        18217,
+        13,
+        18598,
+        350,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is pink. Bus T is white.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is pink. Bus T is white.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-ellipsis-M-0",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "M",
+      "legend_number": 0,
+      "donors": [
+        "K",
+        "T"
+      ],
+      "mapping": {
+        "M": "white",
+        "K": "black",
+        "T": "pink"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        386,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-ellipsis-M-1",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "M",
+      "legend_number": 1,
+      "donors": [
+        "K",
+        "T"
+      ],
+      "mapping": {
+        "M": "white",
+        "K": "pink",
+        "T": "black"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        386,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        18217,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        3691,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben did too at noon. The sky was clear and bright.\n\nBus K is pink. Bus M is white. Bus T is black.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben did too at noon. The sky was clear and bright.\n\nBus K is pink. Bus M is white. Bus T is black.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-ellipsis-T-0",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "T",
+      "legend_number": 0,
+      "donors": [
+        "K",
+        "M"
+      ],
+      "mapping": {
+        "T": "pink",
+        "K": "black",
+        "M": "white"
+      },
+      "gold": "pink",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        350,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben did too at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-ellipsis-T-1",
+      "family": "bus",
+      "form": "ellipsis",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "T",
+      "legend_number": 1,
+      "donors": [
+        "K",
+        "M"
+      ],
+      "mapping": {
+        "T": "pink",
+        "K": "white",
+        "M": "black"
+      },
+      "gold": "pink",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        350,
+        11,
+        323,
+        7355,
+        1521,
+        2238,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        4158,
+        13,
+        18598,
+        386,
+        374,
+        3691,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben did too at noon. The sky was clear and bright.\n\nBus K is white. Bus M is black. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben did too at noon. The sky was clear and bright.\n\nBus K is white. Bus M is black. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-K-0",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "K",
+      "legend_number": 0,
+      "donors": [
+        "M",
+        "T"
+      ],
+      "mapping": {
+        "K": "black",
+        "M": "white",
+        "T": "pink"
+      },
+      "gold": "black",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        730,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-K-1",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "K",
+      "legend_number": 1,
+      "donors": [
+        "M",
+        "T"
+      ],
+      "mapping": {
+        "K": "black",
+        "M": "pink",
+        "T": "white"
+      },
+      "gold": "black",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        730,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        18217,
+        13,
+        18598,
+        350,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is pink. Bus T is white.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus K, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is pink. Bus T is white.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-M-0",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "M",
+      "legend_number": 0,
+      "donors": [
+        "K",
+        "T"
+      ],
+      "mapping": {
+        "M": "white",
+        "K": "black",
+        "T": "pink"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        386,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-M-1",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "M",
+      "legend_number": 1,
+      "donors": [
+        "K",
+        "T"
+      ],
+      "mapping": {
+        "M": "white",
+        "K": "pink",
+        "T": "black"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        386,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        18217,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        3691,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is pink. Bus M is white. Bus T is black.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus M, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is pink. Bus M is white. Bus T is black.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-T-0",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "T",
+      "legend_number": 0,
+      "donors": [
+        "K",
+        "M"
+      ],
+      "mapping": {
+        "T": "pink",
+        "K": "black",
+        "M": "white"
+      },
+      "gold": "pink",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        350,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        3691,
+        13,
+        18598,
+        386,
+        374,
+        4158,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is black. Bus M is white. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "bus-overt-T-1",
+      "family": "bus",
+      "form": "overt",
+      "names": [
+        "Grace",
+        "Ben"
+      ],
+      "label": "T",
+      "legend_number": 1,
+      "donors": [
+        "K",
+        "M"
+      ],
+      "mapping": {
+        "T": "pink",
+        "K": "white",
+        "M": "black"
+      },
+      "gold": "pink",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5828,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        31071,
+        14554,
+        5828,
+        350,
+        11,
+        323,
+        7355,
+        14554,
+        279,
+        1852,
+        5828,
+        518,
+        37145,
+        13,
+        576,
+        12884,
+        572,
+        2797,
+        323,
+        9906,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        15073,
+        730,
+        374,
+        4158,
+        13,
+        18598,
+        386,
+        374,
+        3691,
+        13,
+        18598,
+        350,
+        374,
+        18217,
+        382
+      ],
+      "queries": {
+        "Grace": {
+          "question": "What color bus did Grace choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            31071,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is white. Bus M is black. Bus T is pink.\n\nWhat color bus did Grace choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Ben": {
+          "question": "What color bus did Ben choose?",
+          "ids": [
+            3838,
+            1894,
+            5828,
+            1521,
+            7355,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach bus has a unique letter. Grace chose bus T, and Ben chose the same bus at noon. The sky was clear and bright.\n\nBus K is white. Bus M is black. Bus T is pink.\n\nWhat color bus did Ben choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "black": 11453,
+        "Black": 14417,
+        " black": 3691,
+        " Black": 5235,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807,
+        "pink": 63249,
+        "Pink": 71352,
+        " pink": 18217,
+        " Pink": 26119
+      }
+    },
+    {
+      "key": "boat-ellipsis-D-0",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "D",
+      "legend_number": 0,
+      "donors": [
+        "F",
+        "G"
+      ],
+      "mapping": {
+        "D": "brown",
+        "F": "blue",
+        "G": "red"
+      },
+      "gold": "brown",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        422,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-ellipsis-D-1",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "D",
+      "legend_number": 1,
+      "donors": [
+        "F",
+        "G"
+      ],
+      "mapping": {
+        "D": "brown",
+        "F": "red",
+        "G": "blue"
+      },
+      "gold": "brown",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        422,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        6303,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        2518,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is blue. Boat D is brown. Boat F is red.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is blue. Boat D is brown. Boat F is red.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-ellipsis-F-0",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "F",
+      "legend_number": 0,
+      "donors": [
+        "D",
+        "G"
+      ],
+      "mapping": {
+        "F": "blue",
+        "D": "red",
+        "G": "brown"
+      },
+      "gold": "blue",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        434,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        13876,
+        13,
+        44232,
+        422,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is brown. Boat D is red. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is brown. Boat D is red. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-ellipsis-F-1",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "F",
+      "legend_number": 1,
+      "donors": [
+        "D",
+        "G"
+      ],
+      "mapping": {
+        "F": "blue",
+        "D": "brown",
+        "G": "red"
+      },
+      "gold": "blue",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        434,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-ellipsis-G-0",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "G",
+      "legend_number": 0,
+      "donors": [
+        "D",
+        "F"
+      ],
+      "mapping": {
+        "G": "red",
+        "D": "blue",
+        "F": "brown"
+      },
+      "gold": "red",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        479,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        13876,
+        13,
+        44232,
+        422,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is brown. Boat D is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is brown. Boat D is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-ellipsis-G-1",
+      "family": "boat",
+      "form": "ellipsis",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "G",
+      "legend_number": 1,
+      "donors": [
+        "D",
+        "F"
+      ],
+      "mapping": {
+        "G": "red",
+        "D": "brown",
+        "F": "blue"
+      },
+      "gold": "red",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        479,
+        11,
+        323,
+        29405,
+        1521,
+        2238,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is blue. Boat D is brown.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice did too after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is blue. Boat D is brown.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-D-0",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "D",
+      "legend_number": 0,
+      "donors": [
+        "F",
+        "G"
+      ],
+      "mapping": {
+        "D": "brown",
+        "F": "blue",
+        "G": "red"
+      },
+      "gold": "brown",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        422,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-D-1",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "D",
+      "legend_number": 1,
+      "donors": [
+        "F",
+        "G"
+      ],
+      "mapping": {
+        "D": "brown",
+        "F": "red",
+        "G": "blue"
+      },
+      "gold": "brown",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        422,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        6303,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        2518,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is blue. Boat D is brown. Boat F is red.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat D, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is blue. Boat D is brown. Boat F is red.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-F-0",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "F",
+      "legend_number": 0,
+      "donors": [
+        "D",
+        "G"
+      ],
+      "mapping": {
+        "F": "blue",
+        "D": "red",
+        "G": "brown"
+      },
+      "gold": "blue",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        434,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        13876,
+        13,
+        44232,
+        422,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is brown. Boat D is red. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is brown. Boat D is red. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-F-1",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "F",
+      "legend_number": 1,
+      "donors": [
+        "D",
+        "G"
+      ],
+      "mapping": {
+        "F": "blue",
+        "D": "brown",
+        "G": "red"
+      },
+      "gold": "blue",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        434,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat F, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat D is brown. Boat F is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-G-0",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "G",
+      "legend_number": 0,
+      "donors": [
+        "D",
+        "F"
+      ],
+      "mapping": {
+        "G": "red",
+        "D": "blue",
+        "F": "brown"
+      },
+      "gold": "red",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        479,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        13876,
+        13,
+        44232,
+        422,
+        374,
+        6303,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is brown. Boat D is blue.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is brown. Boat D is blue.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "boat-overt-G-1",
+      "family": "boat",
+      "form": "overt",
+      "names": [
+        "David",
+        "Alice"
+      ],
+      "label": "G",
+      "legend_number": 1,
+      "donors": [
+        "D",
+        "F"
+      ],
+      "mapping": {
+        "G": "red",
+        "D": "brown",
+        "F": "blue"
+      },
+      "gold": "red",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        15328,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        6798,
+        4091,
+        15328,
+        479,
+        11,
+        323,
+        29405,
+        4091,
+        279,
+        1852,
+        15328,
+        1283,
+        15786,
+        13,
+        576,
+        21800,
+        572,
+        19300,
+        323,
+        2058,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        1233,
+        266,
+        479,
+        374,
+        2518,
+        13,
+        44232,
+        434,
+        374,
+        6303,
+        13,
+        44232,
+        422,
+        374,
+        13876,
+        382
+      ],
+      "queries": {
+        "David": {
+          "question": "What color boat did David select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            6798,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is blue. Boat D is brown.\n\nWhat color boat did David select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Alice": {
+          "question": "What color boat did Alice select?",
+          "ids": [
+            3838,
+            1894,
+            15328,
+            1521,
+            29405,
+            3293,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach boat has a unique letter. David selected boat G, and Alice selected the same boat after lunch. The lake was calm and still.\n\nBoat G is red. Boat F is blue. Boat D is brown.\n\nWhat color boat did Alice select?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "blue": 12203,
+        "Blue": 10331,
+        " blue": 6303,
+        " Blue": 8697,
+        "red": 1151,
+        "Red": 6033,
+        " red": 2518,
+        " Red": 3731,
+        "brown": 64461,
+        "Brown": 48388,
+        " brown": 13876,
+        " Brown": 10471
+      }
+    },
+    {
+      "key": "flag-ellipsis-P-0",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "P",
+      "legend_number": 0,
+      "donors": [
+        "S",
+        "V"
+      ],
+      "mapping": {
+        "P": "purple",
+        "S": "yellow",
+        "V": "green"
+      },
+      "gold": "purple",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        393,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        13753,
+        13,
+        22666,
+        647,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is yellow. Flag V is green. Flag P is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is yellow. Flag V is green. Flag P is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-ellipsis-P-1",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "P",
+      "legend_number": 1,
+      "donors": [
+        "S",
+        "V"
+      ],
+      "mapping": {
+        "P": "purple",
+        "S": "green",
+        "V": "yellow"
+      },
+      "gold": "purple",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        393,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag V is yellow. Flag P is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag V is yellow. Flag P is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-ellipsis-S-0",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "S",
+      "legend_number": 0,
+      "donors": [
+        "P",
+        "V"
+      ],
+      "mapping": {
+        "S": "green",
+        "P": "yellow",
+        "V": "purple"
+      },
+      "gold": "green",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        328,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        13753,
+        13,
+        22666,
+        647,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is yellow. Flag V is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is yellow. Flag V is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-ellipsis-S-1",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "S",
+      "legend_number": 1,
+      "donors": [
+        "P",
+        "V"
+      ],
+      "mapping": {
+        "S": "green",
+        "P": "purple",
+        "V": "yellow"
+      },
+      "gold": "green",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        328,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is purple. Flag V is yellow.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke did too that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is purple. Flag V is yellow.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-ellipsis-V-0",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "V",
+      "legend_number": 0,
+      "donors": [
+        "P",
+        "S"
+      ],
+      "mapping": {
+        "V": "yellow",
+        "P": "purple",
+        "S": "green"
+      },
+      "gold": "yellow",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        647,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        393,
+        374,
+        24932,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        328,
+        374,
+        6176,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke did too that morning. The room was warm and quiet.\n\nFlag P is purple. Flag V is yellow. Flag S is green.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke did too that morning. The room was warm and quiet.\n\nFlag P is purple. Flag V is yellow. Flag S is green.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-ellipsis-V-1",
+      "family": "flag",
+      "form": "ellipsis",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "V",
+      "legend_number": 1,
+      "donors": [
+        "P",
+        "S"
+      ],
+      "mapping": {
+        "V": "yellow",
+        "P": "green",
+        "S": "purple"
+      },
+      "gold": "yellow",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        647,
+        11,
+        323,
+        24453,
+        1521,
+        2238,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        12135,
+        393,
+        374,
+        6176,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        328,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke did too that morning. The room was warm and quiet.\n\nFlag P is green. Flag V is yellow. Flag S is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke did too that morning. The room was warm and quiet.\n\nFlag P is green. Flag V is yellow. Flag S is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-P-0",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "P",
+      "legend_number": 0,
+      "donors": [
+        "S",
+        "V"
+      ],
+      "mapping": {
+        "P": "purple",
+        "S": "yellow",
+        "V": "green"
+      },
+      "gold": "purple",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        393,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        13753,
+        13,
+        22666,
+        647,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is yellow. Flag V is green. Flag P is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is yellow. Flag V is green. Flag P is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-P-1",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "P",
+      "legend_number": 1,
+      "donors": [
+        "S",
+        "V"
+      ],
+      "mapping": {
+        "P": "purple",
+        "S": "green",
+        "V": "yellow"
+      },
+      "gold": "purple",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        393,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag V is yellow. Flag P is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag P, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag V is yellow. Flag P is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-S-0",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "S",
+      "legend_number": 0,
+      "donors": [
+        "P",
+        "V"
+      ],
+      "mapping": {
+        "S": "green",
+        "P": "yellow",
+        "V": "purple"
+      },
+      "gold": "green",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        328,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        13753,
+        13,
+        22666,
+        647,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is yellow. Flag V is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is yellow. Flag V is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-S-1",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "S",
+      "legend_number": 1,
+      "donors": [
+        "P",
+        "V"
+      ],
+      "mapping": {
+        "S": "green",
+        "P": "purple",
+        "V": "yellow"
+      },
+      "gold": "green",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        328,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        328,
+        374,
+        6176,
+        13,
+        22666,
+        393,
+        374,
+        24932,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is purple. Flag V is yellow.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag S, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag S is green. Flag P is purple. Flag V is yellow.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-V-0",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "V",
+      "legend_number": 0,
+      "donors": [
+        "P",
+        "S"
+      ],
+      "mapping": {
+        "V": "yellow",
+        "P": "purple",
+        "S": "green"
+      },
+      "gold": "yellow",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        647,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        393,
+        374,
+        24932,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        328,
+        374,
+        6176,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag P is purple. Flag V is yellow. Flag S is green.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag P is purple. Flag V is yellow. Flag S is green.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "flag-overt-V-1",
+      "family": "flag",
+      "form": "overt",
+      "names": [
+        "Kate",
+        "Luke"
+      ],
+      "label": "V",
+      "legend_number": 1,
+      "donors": [
+        "P",
+        "S"
+      ],
+      "mapping": {
+        "V": "yellow",
+        "P": "green",
+        "S": "purple"
+      },
+      "gold": "yellow",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        5181,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        29201,
+        12771,
+        5181,
+        647,
+        11,
+        323,
+        24453,
+        12771,
+        279,
+        1852,
+        5181,
+        429,
+        6556,
+        13,
+        576,
+        3054,
+        572,
+        8205,
+        323,
+        11340,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        12135,
+        393,
+        374,
+        6176,
+        13,
+        22666,
+        647,
+        374,
+        13753,
+        13,
+        22666,
+        328,
+        374,
+        24932,
+        382
+      ],
+      "queries": {
+        "Kate": {
+          "question": "What color flag did Kate pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            29201,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag P is green. Flag V is yellow. Flag S is purple.\n\nWhat color flag did Kate pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Luke": {
+          "question": "What color flag did Luke pick?",
+          "ids": [
+            3838,
+            1894,
+            5181,
+            1521,
+            24453,
+            3735,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach flag has a unique letter. Kate picked flag V, and Luke picked the same flag that morning. The room was warm and quiet.\n\nFlag P is green. Flag V is yellow. Flag S is purple.\n\nWhat color flag did Luke pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "yellow": 27869,
+        "Yellow": 47699,
+        " yellow": 13753,
+        " Yellow": 25462,
+        "purple": 56507,
+        "Purple": 74513,
+        " purple": 24932,
+        " Purple": 40389,
+        "green": 13250,
+        "Green": 19576,
+        " green": 6176,
+        " Green": 7840
+      }
+    },
+    {
+      "key": "desk-ellipsis-H-0",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "H",
+      "legend_number": 0,
+      "donors": [
+        "N",
+        "R"
+      ],
+      "mapping": {
+        "H": "orange",
+        "N": "gray",
+        "R": "white"
+      },
+      "gold": "orange",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        472,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is white. Desk N is gray.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is white. Desk N is gray.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-ellipsis-H-1",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "H",
+      "legend_number": 1,
+      "donors": [
+        "N",
+        "R"
+      ],
+      "mapping": {
+        "H": "orange",
+        "N": "white",
+        "R": "gray"
+      },
+      "gold": "orange",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        472,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        17545,
+        13,
+        38694,
+        451,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is gray. Desk N is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is gray. Desk N is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-ellipsis-N-0",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "N",
+      "legend_number": 0,
+      "donors": [
+        "H",
+        "R"
+      ],
+      "mapping": {
+        "N": "gray",
+        "H": "orange",
+        "R": "white"
+      },
+      "gold": "gray",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        451,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        431,
+        374,
+        4158,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        18575,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk R is white. Desk N is gray. Desk H is orange.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk R is white. Desk N is gray. Desk H is orange.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-ellipsis-N-1",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "N",
+      "legend_number": 1,
+      "donors": [
+        "H",
+        "R"
+      ],
+      "mapping": {
+        "N": "gray",
+        "H": "white",
+        "R": "orange"
+      },
+      "gold": "gray",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        451,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        431,
+        374,
+        18575,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk R is orange. Desk N is gray. Desk H is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk R is orange. Desk N is gray. Desk H is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-ellipsis-R-0",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "R",
+      "legend_number": 0,
+      "donors": [
+        "H",
+        "N"
+      ],
+      "mapping": {
+        "R": "white",
+        "H": "orange",
+        "N": "gray"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        431,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk N is gray. Desk H is orange. Desk R is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk N is gray. Desk H is orange. Desk R is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-ellipsis-R-1",
+      "family": "desk",
+      "form": "ellipsis",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "R",
+      "legend_number": 1,
+      "donors": [
+        "H",
+        "N"
+      ],
+      "mapping": {
+        "R": "white",
+        "H": "gray",
+        "N": "orange"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        431,
+        11,
+        323,
+        34935,
+        1521,
+        2238,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          29,
+          31
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          36,
+          40
+        ]
+      },
+      "legend": [
+        69521,
+        451,
+        374,
+        18575,
+        13,
+        38694,
+        472,
+        374,
+        17545,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk N is orange. Desk H is gray. Desk R is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma did too on Friday. The floor was smooth and flat.\n\nDesk N is orange. Desk H is gray. Desk R is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-H-0",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "H",
+      "legend_number": 0,
+      "donors": [
+        "N",
+        "R"
+      ],
+      "mapping": {
+        "H": "orange",
+        "N": "gray",
+        "R": "white"
+      },
+      "gold": "orange",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        472,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is white. Desk N is gray.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is white. Desk N is gray.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-H-1",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "H",
+      "legend_number": 1,
+      "donors": [
+        "N",
+        "R"
+      ],
+      "mapping": {
+        "H": "orange",
+        "N": "white",
+        "R": "gray"
+      },
+      "gold": "orange",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        472,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        17545,
+        13,
+        38694,
+        451,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is gray. Desk N is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk H, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk H is orange. Desk R is gray. Desk N is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-N-0",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "N",
+      "legend_number": 0,
+      "donors": [
+        "H",
+        "R"
+      ],
+      "mapping": {
+        "N": "gray",
+        "H": "orange",
+        "R": "white"
+      },
+      "gold": "gray",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        451,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        431,
+        374,
+        4158,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        18575,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk R is white. Desk N is gray. Desk H is orange.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk R is white. Desk N is gray. Desk H is orange.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-N-1",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "N",
+      "legend_number": 1,
+      "donors": [
+        "H",
+        "R"
+      ],
+      "mapping": {
+        "N": "gray",
+        "H": "white",
+        "R": "orange"
+      },
+      "gold": "gray",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        451,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        431,
+        374,
+        18575,
+        13,
+        38694,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk R is orange. Desk N is gray. Desk H is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk N, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk R is orange. Desk N is gray. Desk H is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-R-0",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "R",
+      "legend_number": 0,
+      "donors": [
+        "H",
+        "N"
+      ],
+      "mapping": {
+        "R": "white",
+        "H": "orange",
+        "N": "gray"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        431,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        451,
+        374,
+        17545,
+        13,
+        38694,
+        472,
+        374,
+        18575,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk N is gray. Desk H is orange. Desk R is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk N is gray. Desk H is orange. Desk R is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    },
+    {
+      "key": "desk-overt-R-1",
+      "family": "desk",
+      "form": "overt",
+      "names": [
+        "James",
+        "Emma"
+      ],
+      "label": "R",
+      "legend_number": 1,
+      "donors": [
+        "H",
+        "N"
+      ],
+      "mapping": {
+        "R": "white",
+        "H": "gray",
+        "N": "orange"
+      },
+      "gold": "white",
+      "prefix": [
+        151644,
+        872,
+        198,
+        4418,
+        279,
+        3255,
+        13,
+        21806,
+        448,
+        1101,
+        279,
+        11223,
+        7035,
+        3409,
+        382,
+        4854,
+        18010,
+        702,
+        264,
+        4911,
+        6524,
+        13,
+        7801,
+        14554,
+        18010,
+        431,
+        11,
+        323,
+        34935,
+        14554,
+        279,
+        1852,
+        18010,
+        389,
+        6602,
+        13,
+        576,
+        6422,
+        572,
+        10876,
+        323,
+        10063,
+        382
+      ],
+      "spans": {
+        "source": [
+          25,
+          26
+        ],
+        "cue": [
+          31,
+          33
+        ],
+        "phrase": [
+          29,
+          33
+        ],
+        "neutral": [
+          38,
+          42
+        ]
+      },
+      "legend": [
+        69521,
+        451,
+        374,
+        18575,
+        13,
+        38694,
+        472,
+        374,
+        17545,
+        13,
+        38694,
+        431,
+        374,
+        4158,
+        382
+      ],
+      "queries": {
+        "James": {
+          "question": "What color desk did James choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            7801,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk N is orange. Desk H is gray. Desk R is white.\n\nWhat color desk did James choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        },
+        "Emma": {
+          "question": "What color desk did Emma choose?",
+          "ids": [
+            3838,
+            1894,
+            18010,
+            1521,
+            34935,
+            5157,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            151667,
+            271,
+            151668,
+            271
+          ],
+          "prompt": "<|im_start|>user\nRead the record. Answer with just the requested attribute word.\n\nEach desk has a unique letter. James chose desk R, and Emma chose the same desk on Friday. The floor was smooth and flat.\n\nDesk N is orange. Desk H is gray. Desk R is white.\n\nWhat color desk did Emma choose?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+        }
+      },
+      "colors": {
+        "orange": 34164,
+        "Orange": 41969,
+        " orange": 18575,
+        " Orange": 21958,
+        "gray": 11650,
+        "Gray": 28174,
+        " gray": 17545,
+        " Gray": 23366,
+        "white": 5782,
+        "White": 14075,
+        " white": 4158,
+        " White": 5807
+      }
+    }
+  ]
+}

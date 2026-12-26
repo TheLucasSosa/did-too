@@ -1,0 +1,6 @@
+# Preserve run hashes, generated whitespace and native CSV record endings.
+*.jsonl -text
+*.json -text
+*.py text eol=lf
+*.pairs.csv -text whitespace=cr-at-eol,-blank-at-eol
+preflight-*.txt -text whitespace=-blank-at-eof

@@ -1,0 +1,51 @@
+{
+  "all": {
+    "color": 45,
+    "size": 36,
+    "both": 33,
+    "final": 46,
+    "n": 48
+  },
+  "ball": {
+    "color": 11,
+    "size": 11,
+    "both": 10,
+    "final": 12,
+    "n": 12
+  },
+  "card": {
+    "color": 12,
+    "size": 10,
+    "both": 10,
+    "final": 12,
+    "n": 12
+  },
+  "color": {
+    "color": 24,
+    "size": 17,
+    "both": 17,
+    "final": 23,
+    "n": 24
+  },
+  "plate": {
+    "color": 12,
+    "size": 6,
+    "both": 6,
+    "final": 12,
+    "n": 12
+  },
+  "ring": {
+    "color": 10,
+    "size": 9,
+    "both": 7,
+    "final": 10,
+    "n": 12
+  },
+  "size": {
+    "size": 19,
+    "color": 21,
+    "both": 16,
+    "final": 23,
+    "n": 24
+  }
+}
